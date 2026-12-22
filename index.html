@@ -4,26 +4,168 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tumblepawns: Card Ludo Race</title>
-<meta name="description" content="Race your pawns home with cards instead of dice. Swap, bomb, shield and push your luck. A free Android game by Grounded Studio.">
+<meta name="description" content="Race your pawns home with cards instead of dice. Swap places, drop bombs, raise shields and push your luck. A free board game for Android by Grounded Studio.">
+<link rel="canonical" href="https://tumblepawns.com/">
 <link rel="icon" href="icon.png">
-<style>
-  body { margin:0; min-height:100vh; display:flex; align-items:center; justify-content:center; text-align:center;
-         font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:#fff;
-         background:linear-gradient(180deg,#56c6ff,#1d62d6); padding:24px; box-sizing:border-box; }
-  img { width:140px; height:140px; border-radius:34px; box-shadow:0 12px 32px rgba(0,30,90,.3); }
-  h1 { font-size:44px; margin:18px 0 4px; } h1 span { color:#ffd34d; }
-  p { font-size:19px; max-width:520px; margin:8px auto; opacity:.95; }
-  .soon { display:inline-block; margin-top:18px; background:#fff; color:#1d62d6; font-weight:800; padding:14px 26px; border-radius:40px; }
-  footer { margin-top:28px; font-size:14px; } a { color:#fff; }
-</style>
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#1d62d6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Tumblepawns: Card Ludo Race">
+<meta property="og:description" content="Race your pawns home with cards! Swap, bomb and push your luck.">
+<meta property="og:url" content="https://tumblepawns.com/">
+<meta property="og:image" content="https://tumblepawns.com/img/og.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/Baloo2.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script>
+  // Language: saved choice, otherwise the browser language (Dutch → nl, everything else → en).
+  (function () {
+    var l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
+    document.documentElement.lang = l;
+  })();
+</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"MobileApplication","name":"Tumblepawns: Card Ludo Race",
+ "operatingSystem":"Android","applicationCategory":"GameApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"EUR"},
+ "image":"https://tumblepawns.com/img/og.png","url":"https://tumblepawns.com/",
+ "author":{"@type":"Organization","name":"Grounded Studio","url":"https://grounded-studio.app"}}
+</script>
 </head>
 <body>
-<div>
-  <img src="icon.png" alt="Tumblepawns">
-  <h1>Tumble<span>pawns</span></h1>
-  <p>Race your pawns home with cards instead of dice. Swap places, drop bombs, raise shields and push your luck.</p>
-  <span class="soon">Coming soon to Google Play</span>
-  <footer><a href="privacy.html">Privacy Policy</a> · <a href="mailto:contact@grounded-studio.app">Contact</a> · © 2026 Grounded Studio</footer>
-</div>
+
+<header class="bar">
+  <a class="brand" href="#top"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
+  <nav>
+    <a class="hide-sm" href="#features"><span class="en">Features</span><span class="nl">Functies</span></a>
+    <a class="hide-sm" href="#how"><span class="en">How to play</span><span class="nl">Hoe speel je</span></a>
+    <a class="hide-sm" href="#faq">FAQ</a>
+    <span class="lang" role="group" aria-label="Language">
+      <button type="button" data-l="en">EN</button><button type="button" data-l="nl">NL</button>
+    </span>
+  </nav>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div>
+      <span class="chip"><span class="en">Free board game for Android</span><span class="nl">Gratis bordspel voor Android</span></span>
+      <h1>Tumble<span>pawns</span></h1>
+      <div class="tag"><span class="en">Race home with cards!</span><span class="nl">Race naar huis met kaarten!</span></div>
+      <p>
+        <span class="en">The classic pawn race, but with a deck of cards instead of dice. Swap places, drop bombs, raise shields and push your luck: every turn is a choice.</span>
+        <span class="nl">De klassieke pionnenrace, maar met een stapel kaarten in plaats van een dobbelsteen. Ruil van plek, gooi bommen, zet schilden op en pak door: elke beurt is een keuze.</span>
+      </p>
+      <div class="cta">
+        <a class="play soon" id="play" href="#" aria-label="Google Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#fbbc04" d="m16.7 8.7-3.3 3.3 3.3 3.3 3.8-2.1c1.1-.6 1.1-1.8 0-2.4z"/><path fill="#ea4335" d="M3.6 22.2 13.4 12l3.3 3.3L5 21.9c-.5.3-1 .4-1.4.3z"/><path fill="#4285f4" d="M3.6 1.8c.4-.1.9 0 1.4.3l11.7 6.6-3.3 3.3z"/></svg>
+          <span><small class="when"><span class="en">Coming soon to</span><span class="nl">Binnenkort op</span></small><b>Google Play</b></span>
+        </a>
+        <span class="chip">⭐ <span class="en">No account needed</span><span class="nl">Geen account nodig</span></span>
+      </div>
+    </div>
+    <div class="phones">
+      <img src="img/shot1.webp" width="540" height="960" alt="Tumblepawns game board">
+      <img src="img/shot2.webp" width="540" height="960" alt="Power cards in Tumblepawns">
+    </div>
+  </div>
+
+  <section id="features">
+    <h2 class="section-title"><span class="en">Why you'll love it</span><span class="nl">Waarom je het leuk vindt</span></h2>
+    <p class="section-sub"><span class="en">Easy to learn in one game, full of little decisions you'll keep thinking about.</span><span class="nl">In één potje geleerd, vol kleine keuzes waar je over blijft nadenken.</span></p>
+    <div class="grid">
+      <div class="card"><div class="icon i-blue">🃏</div>
+        <h3><span class="en">Cards, not dice</span><span class="nl">Kaarten, geen dobbelsteen</span></h3>
+        <p><span class="en">Move 1 to 6, bring a new pawn in, swap places or jump 3 back right in front of home. Your own colour? Go again!</span><span class="nl">Loop 1 tot 6, zet een nieuwe pion op, ruil van plek of ga 3 terug vlak voor je huis. Je eigen kleur? Nog een keer!</span></p></div>
+      <div class="card"><div class="icon i-green">🍀</div>
+        <h3><span class="en">Push your luck</span><span class="nl">Doorpakken</span></h3>
+        <p><span class="en">Draw again: same colour or number adds up to a giant move. Anything else and your turn is gone.</span><span class="nl">Pak nog een kaart: zelfde kleur of getal telt op tot een reuzenzet. Anders ben je je beurt kwijt.</span></p></div>
+      <div class="card"><div class="icon i-red">💥</div>
+        <h3><span class="en">Power cards</span><span class="nl">Powerkaarten</span></h3>
+        <p><span class="en">Shields, bombs and magnets, plus tunnels and traps on the board. Knock rivals back to the start.</span><span class="nl">Schilden, bommen en magneten, plus tunnels en valkuilen op het bord. Sla tegenstanders terug naar het begin.</span></p></div>
+      <div class="card"><div class="icon i-purple">🌍</div>
+        <h3><span class="en">World tour</span><span class="nl">Wereldtour</span></h3>
+        <p><span class="en">From Amsterdam to Paris and Tokyo. Beat each city's boss, each with their own house rule.</span><span class="nl">Van Amsterdam naar Parijs en Tokio. Versla de baas van elke stad, elk met een eigen huisregel.</span></p></div>
+      <div class="card"><div class="icon i-yellow">📅</div>
+        <h3><span class="en">Daily challenge</span><span class="nl">Dagelijkse uitdaging</span></h3>
+        <p><span class="en">A new puzzle every day, the same for everyone. Earn up to 3 stars and keep your streak alive.</span><span class="nl">Elke dag een nieuwe puzzel, voor iedereen hetzelfde. Verdien tot 3 sterren en houd je reeks vast.</span></p></div>
+      <div class="card"><div class="icon i-gold">🏆</div>
+        <h3><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></h3>
+        <p><span class="en">Climb from Bronze to Legend, unlock achievements, gem, robot and ghost pawns, boards and card backs.</span><span class="nl">Klim van Brons naar Legende, speel prestaties, edelsteen-, robot- en spookpionnen, borden en kaartruggen vrij.</span></p></div>
+    </div>
+  </section>
+
+  <section id="how">
+    <h2 class="section-title"><span class="en">How to play</span><span class="nl">Zo speel je</span></h2>
+    <p class="section-sub"><span class="en">2 to 4 players, against the computer or together on one phone.</span><span class="nl">2 tot 4 spelers, tegen de computer of samen op één telefoon.</span></p>
+    <div class="steps">
+      <div class="step"><h3><span class="en">Draw a card</span><span class="nl">Pak een kaart</span></h3><p><span class="en">Tap the deck. The card tells you what you can do this turn.</span><span class="nl">Tik op de stapel. De kaart vertelt wat je deze beurt mag doen.</span></p></div>
+      <div class="step"><h3><span class="en">Pick your pawn</span><span class="nl">Kies je pion</span></h3><p><span class="en">Choose which pawn moves. Land on a rival to send them back home.</span><span class="nl">Kies welke pion gaat. Land op een tegenstander en stuur hem terug.</span></p></div>
+      <div class="step"><h3><span class="en">Dare or stop</span><span class="nl">Durf of stop</span></h3><p><span class="en">Push your luck for a bigger move, or play it safe.</span><span class="nl">Pak door voor een grotere zet, of speel op safe.</span></p></div>
+      <div class="step"><h3><span class="en">Bring them home</span><span class="nl">Breng ze thuis</span></h3><p><span class="en">The first to get all pawns into the centre wins.</span><span class="nl">Wie als eerste alle pionnen in het midden heeft, wint.</span></p></div>
+    </div>
+  </section>
+
+  <section id="screens">
+    <h2 class="section-title"><span class="en">Take a look</span><span class="nl">Neem een kijkje</span></h2>
+    <div class="gallery">
+      <img src="img/shot1.webp" width="540" height="960" loading="lazy" alt="Race home with cards">
+      <img src="img/shot2.webp" width="540" height="960" loading="lazy" alt="Swap, bomb and push your luck">
+      <img src="img/shot3.webp" width="540" height="960" loading="lazy" alt="World tour with city bosses">
+      <img src="img/shot4.webp" width="540" height="960" loading="lazy" alt="Daily challenge">
+      <img src="img/shot5.webp" width="540" height="960" loading="lazy" alt="Shop with pawn skins">
+      <img src="img/shot6.webp" width="540" height="960" loading="lazy" alt="Profile with ranks">
+    </div>
+  </section>
+
+  <section id="faq">
+    <h2 class="section-title">FAQ</h2>
+    <div class="faq">
+      <details><summary><span class="en">Is Tumblepawns free?</span><span class="nl">Is Tumblepawns gratis?</span></summary>
+        <p><span class="en">Yes. The game is free with ads between some games. Optional purchases give extra coins or remove the ads.</span><span class="nl">Ja. De game is gratis met reclame tussen sommige potjes. Optionele aankopen geven extra munten of halen de reclame weg.</span></p></details>
+      <details><summary><span class="en">Do I need an account or internet?</span><span class="nl">Heb ik een account of internet nodig?</span></summary>
+        <p><span class="en">No account at all. You can play offline; ads and purchases simply need a connection.</span><span class="nl">Helemaal geen account. Je kunt offline spelen; alleen reclame en aankopen hebben internet nodig.</span></p></details>
+      <details><summary><span class="en">Can we play together?</span><span class="nl">Kunnen we samen spelen?</span></summary>
+        <p><span class="en">Yes: 2 to 4 players can share one phone. Great for family nights and trips.</span><span class="nl">Ja: 2 tot 4 spelers op één telefoon. Ideaal voor spelletjesavonden en onderweg.</span></p></details>
+      <details><summary><span class="en">I bought something on a new phone. How do I get it back?</span><span class="nl">Ik kocht iets op een andere telefoon. Hoe krijg ik het terug?</span></summary>
+        <p><span class="en">Open Settings in the game and tap <em>Restore purchases</em> while signed in with the same Google account.</span><span class="nl">Open Instellingen in de game en tik op <em>Aankopen herstellen</em>, ingelogd met hetzelfde Google-account.</span></p></details>
+      <details><summary><span class="en">How do I delete my data?</span><span class="nl">Hoe verwijder ik mijn gegevens?</span></summary>
+        <p><span class="en">See <a href="delete-data.html">Delete your data</a>. In short: Settings → Reset progress, or uninstall the app.</span><span class="nl">Zie <a href="delete-data.html">Gegevens verwijderen</a>. Kort: Instellingen → Voortgang wissen, of verwijder de app.</span></p></details>
+      <details><summary><span class="en">I found a bug or have an idea.</span><span class="nl">Ik vond een fout of heb een idee.</span></summary>
+        <p><span class="en">We'd love to hear it: <a href="mailto:contact@grounded-studio.app?subject=Tumblepawns">contact@grounded-studio.app</a>.</span><span class="nl">Laat het ons weten: <a href="mailto:contact@grounded-studio.app?subject=Tumblepawns">contact@grounded-studio.app</a>.</span></p></details>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div>
+    <a href="privacy.html"><span class="en">Privacy</span><span class="nl">Privacy</span></a>
+    <a href="terms.html"><span class="en">Terms</span><span class="nl">Voorwaarden</span></a>
+    <a href="delete-data.html"><span class="en">Delete data</span><span class="nl">Gegevens verwijderen</span></a>
+    <a href="mailto:contact@grounded-studio.app">Contact</a>
+  </div>
+  <div class="small">© 2026 Grounded Studio · KvK 69162956 · Eindhoven, Nederland<br>
+    <span class="en">Google Play and the Google Play logo are trademarks of Google LLC.</span><span class="nl">Google Play en het Google Play-logo zijn handelsmerken van Google LLC.</span></div>
+</footer>
+
+<script>
+  // Flip to true once the app is public on Google Play.
+  var LIVE = false;
+  var PLAY = "https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns";
+  var btn = document.getElementById("play");
+  if (LIVE) {
+    btn.href = PLAY; btn.classList.remove("soon"); btn.rel = "noopener";
+    btn.querySelector(".when").innerHTML = '<span class="en">Get it on</span><span class="nl">Ontdek het op</span>';
+  } else {
+    btn.addEventListener("click", function (e) { e.preventDefault(); });
+  }
+  document.querySelectorAll(".lang button").forEach(function (b) {
+    b.addEventListener("click", function () {
+      document.documentElement.lang = b.dataset.l;
+      localStorage.setItem("lang", b.dataset.l);
+    });
+  });
+</script>
 </body>
 </html>
