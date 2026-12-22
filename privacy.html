@@ -7,35 +7,52 @@
 <meta name="description" content="Privacy policy of Tumblepawns: Card Ludo Race by Grounded Studio.">
 <link rel="canonical" href="https://tumblepawns.com/privacy.html">
 <link rel="icon" href="icon.png">
-<style>
-  :root { --ink:#1d3557; --muted:#5a6b88; --sky1:#56c6ff; --sky2:#1d62d6; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; color:var(--ink);
-         background:linear-gradient(180deg,var(--sky1),var(--sky2)) fixed; line-height:1.6; }
-  header { text-align:center; padding:40px 20px 24px; color:#fff; }
-  header img { width:88px; height:88px; border-radius:22px; box-shadow:0 8px 24px rgba(0,30,90,.25); }
-  header h1 { margin:14px 0 0; font-size:34px; letter-spacing:.5px; }
-  header p { margin:4px 0 0; opacity:.9; }
-  main { max-width:760px; margin:0 auto 48px; background:#fff; border-radius:28px; padding:32px 28px;
-         box-shadow:0 12px 40px rgba(0,30,90,.25); }
-  h2 { font-size:21px; margin:28px 0 6px; }
-  h2:first-of-type { margin-top:8px; }
-  p, li { color:#33435f; }
-  .tldr { background:#f1f6fd; border-radius:18px; padding:16px 18px; margin:0 0 8px; }
-  .lang { text-align:right; font-size:14px; }
-  a { color:#1f6fe0; }
-  footer { text-align:center; color:#e6f3ff; padding:0 20px 40px; font-size:14px; }
-  footer a { color:#fff; }
-</style>
+<link rel="apple-touch-icon" href="icon.png">
+<meta name="theme-color" content="#1d62d6">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Tumblepawns">
+<meta property="og:title" content="Privacy Policy — Tumblepawns">
+<meta property="og:description" content="Privacy policy of Tumblepawns: Card Ludo Race by Grounded Studio.">
+<meta property="og:url" content="https://tumblepawns.com/privacy.html">
+<meta property="og:image" content="https://tumblepawns.com/img/og.png">
+<meta property="og:image:width" content="1024">
+<meta property="og:image:height" content="500">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="fonts/Baloo2.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="site.css">
+<script>
+  (function () {
+    var l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
+    document.documentElement.lang = l;
+  })();
+</script>
+<script src="site.js" defer></script>
 </head>
-<body>
-<header>
-  <img src="icon.png" alt="Tumblepawns">
-  <h1>Tumblepawns</h1>
-  <p>Privacy Policy</p>
+<body data-page="privacy">
+
+<header class="bar">
+  <a class="brand" href="index.html"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
+  <nav class="links" id="menu" aria-label="Main">
+    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
+    <a href="cards.html" data-p="cards"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
+    <a href="modes.html" data-p="modes"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
+    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
+    <a href="news.html" data-p="news"><span class="en">News</span><span class="nl">Nieuws</span></a>
+    <a href="faq.html" data-p="faq">FAQ</a>
+    <a class="menu-play" href="index.html#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
+  </nav>
+  <div class="bar-right">
+    <span class="lang" role="group" aria-label="Language">
+      <button type="button" data-l="en">EN</button><button type="button" data-l="nl">NL</button>
+    </span>
+    <button class="burger" type="button" aria-label="Menu" aria-controls="menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
 </header>
-<main>
-  <p class="lang"><a href="#nl">Nederlands ↓</a></p>
+<main class="doc">
+  <h1>Privacy Policy</h1>
+  <p class="jump"><a href="#nl">Nederlands ↓</a></p>
   <p class="tldr"><strong>In short:</strong> your progress stays on your phone. We don't ask for an account, email or location.
   To keep the game free it shows ads from Google AdMob (after asking for your consent where the law requires it),
   and Google Play handles purchases. We never sell your data.</p>
@@ -108,6 +125,34 @@
   <p>De game is niet bedoeld voor kinderen onder de 13. Je kunt ons altijd vragen om inzage of verwijdering, en een
   klacht indienen bij de Autoriteit Persoonsgegevens.</p>
 </main>
-<footer>© 2026 Grounded Studio · <a href="index.html">Tumblepawns</a> · <a href="terms.html">Terms</a> · <a href="mailto:contact@grounded-studio.app">contact</a></footer>
+
+<footer class="foot">
+  <div class="foot-grid">
+    <div class="foot-brand">
+      <a class="brand" href="index.html"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
+      <p><span class="en">Race your pawns home with cards instead of dice.</span><span class="nl">Race je pionnen naar huis met kaarten in plaats van een dobbelsteen.</span></p>
+    </div>
+    <div>
+      <h4><span class="en">Game</span><span class="nl">Spel</span></h4>
+      <a href="how-to-play.html"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
+      <a href="cards.html"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
+      <a href="modes.html"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
+      <a href="collect.html"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
+    </div>
+    <div>
+      <h4><span class="en">More</span><span class="nl">Meer</span></h4>
+      <a href="news.html"><span class="en">News</span><span class="nl">Nieuws</span></a>
+      <a href="faq.html">FAQ</a>
+      <a href="press.html"><span class="en">Press kit</span><span class="nl">Pers</span></a>
+      <a href="mailto:contact@grounded-studio.app">Contact</a>
+    </div>
+    <div>
+      <h4><span class="en">Legal</span><span class="nl">Juridisch</span></h4>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html"><span class="en">Terms</span><span class="nl">Voorwaarden</span></a>
+    </div>
+  </div>
+  <div class="small">© 2026 Grounded Studio</div>
+</footer>
 </body>
 </html>
