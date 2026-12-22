@@ -15,7 +15,7 @@
   });
 
   // current page in the menu
-  var page = document.body.dataset.page;
+  var page = document.body.dataset.page.replace(/^blog-.*/, "blog");
   document.querySelectorAll(".links a[data-p]").forEach(function (a) {
     if (a.dataset.p === page) a.classList.add("on");
   });
