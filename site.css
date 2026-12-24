@@ -347,3 +347,10 @@ video { display: block; width: 100%; height: auto; background: #0b1c4a; }
 @media (max-width: 620px) { .parade { display: grid; grid-template-columns: repeat(4, 1fr); justify-items: center; max-width: 360px; margin-left: auto; margin-right: auto; } }
 .two > .panel + .panel { margin-top: 0; }
 @media (max-width: 560px) { .phones { height: 112vw; } }
+/* breadcrumbs */
+.crumbs { max-width: 1160px; margin: 0 auto; padding: 16px clamp(18px, 4vw, 40px) 0; color: #fff; font-size: 14px; font-weight: 700; }
+.crumbs ol { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 0; margin: 0; padding: 0; }
+.crumbs li + li::before { content: "›"; margin: 0 9px; opacity: .7; }
+.crumbs a { color: #fff; opacity: .9; text-decoration: none; }
+.crumbs a:hover { text-decoration: underline; opacity: 1; }
+.crumbs + main > .page-head { padding-top: clamp(20px, 4vw, 44px); }
