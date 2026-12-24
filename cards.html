@@ -19,28 +19,29 @@
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/Baloo2.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261222c">
+<link rel="stylesheet" href="site.css?v=20261224a">
 <script>
   (function () {
     var l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
     document.documentElement.lang = l;
   })();
 </script>
-<script src="site.js?v=20261222c" defer></script>
+<script src="site.js?v=20261224a" defer></script>
 </head>
 <body data-page="cards">
 
 <header class="bar">
-  <a class="brand" href="index.html"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
+  <a class="brand" href="/"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
   <nav class="links" id="menu" aria-label="Main">
     <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
     <a href="cards.html" data-p="cards"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
     <a href="modes.html" data-p="modes"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
     <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
+    <a href="video.html" data-p="video"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
     <a href="news.html" data-p="news"><span class="en">News</span><span class="nl">Nieuws</span></a>
     <a href="blog.html" data-p="blog">Blog</a>
     <a href="faq.html" data-p="faq">FAQ</a>
-    <a class="menu-play" href="index.html#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
+    <a class="menu-play" href="/#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
   </nav>
   <div class="bar-right">
     <span class="lang" role="group" aria-label="Language">
@@ -106,17 +107,22 @@
         <p><span class="en">Pull a rival pawn 4 squares back. Great against the pawn that's almost home.</span><span class="nl">Trek een pion van een tegenstander 4 vakjes terug. Ideaal tegen de pion die bijna thuis is.</span></p>
         <span class="count"><span class="en">2 cards (4 in Tokyo)</span><span class="nl">2 kaarten (4 in Tokio)</span></span></div></div>
     </div>
-    <p class="section-sub" style="margin-top:22px"><span class="en">Classic mode plays without power cards and without special squares.</span><span class="nl">Klassiek speel je zonder powerkaarten en zonder speciale vakjes.</span></p>
+    <p class="section-sub" style="margin-top:22px"><span class="en">Classic mode plays without power cards and without special squares. In <a href="modes.html" style="color:#ffd34d">Chaos</a> it's the other way round: 6 of every power card and 8 Jokers.</span><span class="nl">Klassiek speel je zonder powerkaarten en zonder speciale vakjes. In <a href="modes.html" style="color:#ffd34d">Chaos</a> is het andersom: 6 van elke powerkaart en 8 Jokers.</span></p>
 
     <h2 class="group-title"><span class="en">Card backs</span><span class="nl">Kaartruggen</span></h2>
     <div class="panel">
       <p><span class="en">Give your deck a new look in the shop.</span><span class="nl">Geef je stapel een nieuwe look in de winkel.</span></p>
-      <div class="skins">
+      <div class="skins four">
         <div class="skin"><img src="img/cards/back_red.webp" alt="" loading="lazy"><b><span class="en">Red</span><span class="nl">Rood</span></b><span><span class="en">free</span><span class="nl">gratis</span></span></div>
-        <div class="skin"><img src="img/cards/back_blue.webp" alt="" loading="lazy"><b><span class="en">Blue</span><span class="nl">Blauw</span></b><span><i class="coin"></i>200</span></div>
-        <div class="skin"><img src="img/cards/back_gold.webp" alt="" loading="lazy"><b><span class="en">Gold</span><span class="nl">Goud</span></b><span><i class="coin"></i>500</span></div>
-        <div class="skin"><img src="img/cards/back_rainbow.webp" alt="" loading="lazy"><b><span class="en">Rainbow</span><span class="nl">Regenboog</span></b><span><i class="coin"></i>900</span></div>
+        <div class="skin"><img src="img/cards/back_blue.webp" alt="" loading="lazy"><b><span class="en">Blue</span><span class="nl">Blauw</span></b><span><i class="coin"></i><span class="en">200</span><span class="nl">200</span></span></div>
+        <div class="skin"><img src="img/cards/back_gold.webp" alt="" loading="lazy"><b><span class="en">Gold</span><span class="nl">Goud</span></b><span><i class="coin"></i><span class="en">500</span><span class="nl">500</span></span></div>
+        <div class="skin"><img src="img/cards/back_hearts.webp" alt="" loading="lazy"><b><span class="en">Hearts</span><span class="nl">Hartjes</span></b><span><i class="coin"></i><span class="en">700</span><span class="nl">700</span></span></div>
+        <div class="skin"><img src="img/cards/back_rainbow.webp" alt="" loading="lazy"><b><span class="en">Rainbow</span><span class="nl">Regenboog</span></b><span><i class="coin"></i><span class="en">900</span><span class="nl">900</span></span></div>
+        <div class="skin"><img src="img/cards/back_stars.webp" alt="" loading="lazy"><b><span class="en">Stars</span><span class="nl">Sterren</span></b><span><i class="coin"></i><span class="en">1,200</span><span class="nl">1.200</span></span></div>
+        <div class="skin"><img src="img/cards/back_pirate.webp" alt="" loading="lazy"><b><span class="en">Pirate flag</span><span class="nl">Piratenvlag</span></b><span><span class="en">Pirate set</span><span class="nl">Piratenset</span></span></div>
+        <div class="skin"><img src="img/cards/back_xmas.webp" alt="" loading="lazy"><b><span class="en">Christmas tree</span><span class="nl">Kerstboom</span></b><span><span class="en">Christmas set</span><span class="nl">Kerstset</span></span></div>
       </div>
+      <p style="margin-top:18px"><a href="collect.html#sets"><span class="en">More about the sets →</span><span class="nl">Meer over de sets →</span></a></p>
     </div>
   </section>
 </main>
@@ -124,7 +130,7 @@
 <footer class="foot">
   <div class="foot-grid">
     <div class="foot-brand">
-      <a class="brand" href="index.html"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
+      <a class="brand" href="/"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
       <p><span class="en">Race your pawns home with cards instead of dice.</span><span class="nl">Race je pionnen naar huis met kaarten in plaats van een dobbelsteen.</span></p>
     </div>
     <div>
@@ -136,6 +142,7 @@
     </div>
     <div>
       <h4><span class="en">More</span><span class="nl">Meer</span></h4>
+      <a href="video.html"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
       <a href="news.html"><span class="en">News</span><span class="nl">Nieuws</span></a>
       <a href="blog.html">Blog</a>
       <a href="faq.html">FAQ</a>

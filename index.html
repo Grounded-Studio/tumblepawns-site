@@ -19,28 +19,29 @@
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/Baloo2.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261222c">
+<link rel="stylesheet" href="site.css?v=20261224a">
 <script>
   (function () {
     var l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
     document.documentElement.lang = l;
   })();
 </script>
-<script src="site.js?v=20261222c" defer></script>
+<script src="site.js?v=20261224a" defer></script>
 </head>
 <body data-page="index">
 
 <header class="bar">
-  <a class="brand" href="index.html"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
+  <a class="brand" href="/"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
   <nav class="links" id="menu" aria-label="Main">
     <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
     <a href="cards.html" data-p="cards"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
     <a href="modes.html" data-p="modes"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
     <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
+    <a href="video.html" data-p="video"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
     <a href="news.html" data-p="news"><span class="en">News</span><span class="nl">Nieuws</span></a>
     <a href="blog.html" data-p="blog">Blog</a>
     <a href="faq.html" data-p="faq">FAQ</a>
-    <a class="menu-play" href="index.html#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
+    <a class="menu-play" href="/#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
   </nav>
   <div class="bar-right">
     <span class="lang" role="group" aria-label="Language">
@@ -62,18 +63,57 @@
         <span class="nl">De klassieke pionnenrace, maar met een stapel kaarten in plaats van een dobbelsteen. Ruil van plek, gooi bommen, zet schilden op en pak door: elke beurt is een keuze.</span>
       </p>
       <div class="cta">
-        <a class="play soon" href="#" aria-label="Google Play">
+        <a class="play" href="https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns" rel="noopener" aria-label="Google Play">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#fbbc04" d="m16.7 8.7-3.3 3.3 3.3 3.3 3.8-2.1c1.1-.6 1.1-1.8 0-2.4z"/><path fill="#ea4335" d="M3.6 22.2 13.4 12l3.3 3.3L5 21.9c-.5.3-1 .4-1.4.3z"/><path fill="#4285f4" d="M3.6 1.8c.4-.1.9 0 1.4.3l11.7 6.6-3.3 3.3z"/></svg>
-          <span><small class="when"><span class="en">Coming soon to</span><span class="nl">Binnenkort op</span></small><b>Google Play</b></span>
+          <span><small><span class="en">Get it on</span><span class="nl">Ontdek het op</span></small><b>Google Play</b></span>
         </a>
-        <a class="chip" href="how-to-play.html" style="text-decoration:none">▶ <span class="en">How to play</span><span class="nl">Zo speel je</span></a>
+        <a class="chip big" href="video.html">▶ <span class="en">Watch the trailer</span><span class="nl">Bekijk de trailer</span></a>
       </div>
     </div>
     <div class="phones">
-      <img src="img/shot1.webp" width="540" height="960" alt="Tumblepawns game board">
-      <img src="img/shot2.webp" width="540" height="960" alt="Power cards in Tumblepawns">
+      <img src="img/new-pirate.webp" width="540" height="960" alt="The pirate set: a cannon shot on the treasure map board">
+      <img src="img/new-chaos.webp" width="540" height="960" alt="A bomb in Chaos mode, with dragon pawns">
     </div>
   </div>
+
+  <section>
+    <h2 class="section-title"><span class="en">New: the big update</span><span class="nl">Nieuw: de grote update</span></h2>
+    <p class="section-sub"><span class="en">Dragons, pirates and a whole lot of bombs. Everything here is in the game right now.</span><span class="nl">Draken, piraten en heel veel bommen. Alles hier zit nu al in de game.</span></p>
+    <div class="parade" aria-hidden="true"><img src="img/skins/pawn_duck.webp" alt="" loading="lazy"><img src="img/skins/pawn_ninja.webp" alt="" loading="lazy"><img src="img/skins/pawn_dragon.webp" alt="" loading="lazy"><img src="img/skins/pawn_pirate.webp" alt="" loading="lazy"><img src="img/skins/pawn_unicorn.webp" alt="" loading="lazy"><img src="img/skins/pawn_wizard.webp" alt="" loading="lazy"><img src="img/skins/pawn_cat.webp" alt="" loading="lazy"><img src="img/skins/pawn_gold.webp" alt="" loading="lazy"></div>
+    <div class="grid">
+      <div class="card"><div class="icon i-red">💣</div>
+        <h3><span class="en">Chaos mode</span><span class="nl">Chaos modus</span></h3>
+        <p><span class="en">A deck full of bombs, magnets, shields and Jokers, and every 6 gives you another turn. Unlock it once with coins.</span><span class="nl">Een stapel vol bommen, magneten, schilden en Jokers, en elke 6 geeft je nog een beurt. Speel hem één keer vrij met munten.</span></p></div>
+      <div class="card"><div class="icon i-yellow">🐉</div>
+        <h3><span class="en">New pawns</span><span class="nl">Nieuwe pionnen</span></h3>
+        <p><span class="en">Cat, duck, ninja, unicorn, dragon, wizard, pirate and the golden pawn. Everyone at the table plays with your look.</span><span class="nl">Kat, eend, ninja, eenhoorn, draak, tovenaar, piraat en de gouden pion. Iedereen aan tafel speelt met jouw pionnen.</span></p></div>
+      <div class="card"><div class="icon i-blue">🎨</div>
+        <h3><span class="en">New boards and cards</span><span class="nl">Nieuwe borden en kaarten</span></h3>
+        <p><span class="en">Race through the snow, across the palace floor or over a treasure map, with hearts or stars on your cards.</span><span class="nl">Race door de sneeuw, over de paleisvloer of over een schatkaart, met hartjes of sterren op je kaarten.</span></p></div>
+      <div class="card"><div class="icon i-gold">🏴‍☠️</div>
+        <h3><span class="en">Pirate set</span><span class="nl">Piratenset</span></h3>
+        <p><span class="en">Pirate pawns, a treasure map and a real cannon shot with every hit. Play one game with it for free first.</span><span class="nl">Piraten, een schatkaart en een echt kanonschot bij elke klap. Speel er eerst gratis een potje mee.</span></p></div>
+      <div class="card"><div class="icon i-purple">🏆</div>
+        <h3><span class="en">World leaderboards</span><span class="nl">Wereldranglijsten</span></h3>
+        <p><span class="en">Most XP, best streak this week and best streak ever, with Google Play Games. Coins never count.</span><span class="nl">Meeste XP, beste reeks van de week en beste reeks ooit, met Google Play Games. Munten tellen nooit mee.</span></p></div>
+      <div class="card"><div class="icon i-green">🎄</div>
+        <h3><span class="en">Free Christmas set</span><span class="nl">Gratis kerstset</span></h3>
+        <p><span class="en">Every year from December 1 to January 6: a board with lights and Santa hats. Pick it up once and it's yours forever.</span><span class="nl">Elk jaar van 1 december t/m 6 januari: een bord met lampjes en kerstmutsen. Eén keer ophalen en hij is voor altijd van jou.</span></p></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="panel">
+      <div class="two wide">
+        <a class="vthumb" href="video.html" aria-label="Video"><img class="en" src="img/video-en.jpg" width="1280" height="720" loading="lazy" alt="Tumblepawns trailer"><img class="nl" src="img/video-nl.jpg" width="1280" height="720" loading="lazy" alt="Trailer van Tumblepawns"><i></i></a>
+        <div>
+          <h2><span class="en">See it in action</span><span class="nl">Zie het in actie</span></h2>
+          <p><span class="en">One minute of cannon fire, dragons and photo finishes. All of it filmed in the real game.</span><span class="nl">Eén minuut kanonschoten, draken en spannende finishes. Alles gefilmd in de echte game.</span></p>
+          <a class="btn green" href="video.html">▶ <span class="en">Watch the videos</span><span class="nl">Bekijk de video's</span></a>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <section>
     <h2 class="section-title"><span class="en">Why you'll love it</span><span class="nl">Waarom je het leuk vindt</span></h2>
@@ -114,9 +154,13 @@
     <div class="gallery">
       <img src="img/shot1.webp" width="540" height="960" loading="lazy" alt="Race home with cards">
       <img src="img/shot2.webp" width="540" height="960" loading="lazy" alt="Swap, bomb and push your luck">
+      <img src="img/new-chaos.webp" width="540" height="960" loading="lazy" alt="A bomb in Chaos mode">
+      <img src="img/new-pirate.webp" width="540" height="960" loading="lazy" alt="Cannon shot with the pirate set">
+      <img src="img/new-royal.webp" width="540" height="960" loading="lazy" alt="Unicorns on the palace board">
+      <img src="img/new-winter.webp" width="540" height="960" loading="lazy" alt="Dragons on the winter board">
       <img src="img/shot3.webp" width="540" height="960" loading="lazy" alt="World tour with city bosses">
       <img src="img/shot4.webp" width="540" height="960" loading="lazy" alt="Daily challenge">
-      <img src="img/shot5.webp" width="540" height="960" loading="lazy" alt="Shop with pawn skins">
+      <img src="img/new-xmas.webp" width="540" height="960" loading="lazy" alt="The Christmas set">
       <img src="img/shot6.webp" width="540" height="960" loading="lazy" alt="Profile with ranks">
       <img src="img/shot7.webp" width="540" height="960" loading="lazy" alt="Multiplayer on wifi">
     </div>
@@ -136,7 +180,7 @@
         <span class="go"><span class="en">See the deck →</span><span class="nl">Bekijk de stapel →</span></span></a>
       <a class="tile" href="modes.html"><div class="icon i-purple">🎮</div>
         <h3><span class="en">Game modes</span><span class="nl">Spelmodi</span></h3>
-        <p><span class="en">World tour, daily challenge, play together, classic and more.</span><span class="nl">Wereldtour, dagelijkse uitdaging, samen spelen, klassiek en meer.</span></p>
+        <p><span class="en">World tour, daily challenge, Chaos, play together, classic and more.</span><span class="nl">Wereldtour, dagelijkse uitdaging, Chaos, samen spelen, klassiek en meer.</span></p>
         <span class="go"><span class="en">Pick a mode →</span><span class="nl">Kies een modus →</span></span></a>
       <a class="tile" href="collect.html"><div class="icon i-gold">👑</div>
         <h3><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></h3>
@@ -164,13 +208,13 @@
 
   <div class="strip">
     <h2><span class="en">Play together on wifi</span><span class="nl">Samen spelen via wifi</span></h2>
-    <p><span class="en">2 to 4 players, each on their own phone. Just be on the same wifi network: no internet or account needed. Online play is coming soon.</span><span class="nl">2 tot 4 spelers, ieder op zijn eigen telefoon. Zit gewoon op hetzelfde wifi-netwerk: geen internet of account nodig. Online spelen komt binnenkort.</span></p>
+    <p><span class="en">2 to 4 players, each on their own phone and with their own pawns. Just be on the same wifi network: no internet or account needed. Online play is coming soon.</span><span class="nl">2 tot 4 spelers, ieder op zijn eigen telefoon en met zijn eigen pionnen. Zit gewoon op hetzelfde wifi-netwerk: geen internet of account nodig. Online spelen komt binnenkort.</span></p>
     <a class="btn" href="modes.html"><span class="en">How it works</span><span class="nl">Zo werkt het</span></a>
   </div>
 
   <div class="strip">
     <h2><span class="en">Follow us</span><span class="nl">Volg ons</span></h2>
-    <p><span class="en">Gameplay, tips and news about Tumblepawns. Follow along and don't miss the launch.</span><span class="nl">Gameplay, tips en nieuws over Tumblepawns. Volg ons en mis de lancering niet.</span></p>
+    <p><span class="en">Gameplay, tips and news about Tumblepawns. Follow along and be the first to see what's next.</span><span class="nl">Gameplay, tips en nieuws over Tumblepawns. Volg ons en zie als eerste wat er komt.</span></p>
     <div class="social">
       <a class="btn yt" href="https://www.youtube.com/@Tumblepawns" target="_blank" rel="noopener"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="6" fill="#f03"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>YouTube</a>
       <a class="btn fb" href="https://www.facebook.com/profile.php?id=61597657452465" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path d="M13.4 24v-9h3l.5-3.6h-3.5V9.2c0-1 .5-1.9 2-1.9h1.6V4.2s-1.4-.2-2.8-.2c-2.9 0-4.7 1.7-4.7 4.9v2.5H6.4V15h3.1v9z" fill="#fff"/></svg>Facebook</a>
@@ -181,7 +225,7 @@
 <footer class="foot">
   <div class="foot-grid">
     <div class="foot-brand">
-      <a class="brand" href="index.html"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
+      <a class="brand" href="/"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
       <p><span class="en">Race your pawns home with cards instead of dice.</span><span class="nl">Race je pionnen naar huis met kaarten in plaats van een dobbelsteen.</span></p>
     </div>
     <div>
@@ -193,6 +237,7 @@
     </div>
     <div>
       <h4><span class="en">More</span><span class="nl">Meer</span></h4>
+      <a href="video.html"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
       <a href="news.html"><span class="en">News</span><span class="nl">Nieuws</span></a>
       <a href="blog.html">Blog</a>
       <a href="faq.html">FAQ</a>

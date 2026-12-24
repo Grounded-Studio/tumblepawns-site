@@ -19,28 +19,29 @@
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/Baloo2.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261222c">
+<link rel="stylesheet" href="site.css?v=20261224a">
 <script>
   (function () {
     var l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
     document.documentElement.lang = l;
   })();
 </script>
-<script src="site.js?v=20261222c" defer></script>
+<script src="site.js?v=20261224a" defer></script>
 </head>
 <body data-page="how-to-play">
 
 <header class="bar">
-  <a class="brand" href="index.html"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
+  <a class="brand" href="/"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
   <nav class="links" id="menu" aria-label="Main">
     <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
     <a href="cards.html" data-p="cards"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
     <a href="modes.html" data-p="modes"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
     <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
+    <a href="video.html" data-p="video"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
     <a href="news.html" data-p="news"><span class="en">News</span><span class="nl">Nieuws</span></a>
     <a href="blog.html" data-p="blog">Blog</a>
     <a href="faq.html" data-p="faq">FAQ</a>
-    <a class="menu-play" href="index.html#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
+    <a class="menu-play" href="/#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
   </nav>
   <div class="bar-right">
     <span class="lang" role="group" aria-label="Language">
@@ -105,7 +106,7 @@
           <h2><span class="en">Keep a card for later</span><span class="nl">Bewaar een kaart voor later</span></h2>
           <p><span class="en">Drew a great card at the wrong moment? <b>Keep it.</b> It goes face up on the corner of your deck, but it costs you this turn. At the start of a later turn you choose: draw a new card, or play the one you kept. You can only hold one card at a time, and the computer players use this trick too.</span>
              <span class="nl">Een topkaart op het verkeerde moment? <b>Bewaar hem.</b> Hij komt op de hoek van je stapel te liggen, maar het kost je deze beurt. Aan het begin van een latere beurt kies je: een nieuwe kaart pakken, of je bewaarde kaart spelen. Je kunt er maar één tegelijk hebben, en de computerspelers gebruiken deze truc ook.</span></p>
-          <p class="tip">💡 <b>Tip:</b> <span class="en">tap the kept card once to lift it, tap again to play it. No accidental plays.</span><span class="nl">tik één keer op de bewaarde kaart om hem op te tillen, nog een keer om hem te spelen. Zo speel je hem nooit per ongeluk.</span></p>
+          <p class="tip">💡 <b>Tip:</b> <span class="en">tap the kept card once to lift it, tap again to play it. Changed your mind right after keeping it? Put it back and carry on with your turn.</span><span class="nl">tik één keer op de bewaarde kaart om hem op te tillen, nog een keer om hem te spelen. Meteen spijt van het bewaren? Leg hem terug en ga verder met je beurt.</span></p>
           <p style="font-size:14px;color:var(--muted)"><span class="en">Not in Classic and not in the daily challenge.</span><span class="nl">Niet in Klassiek en niet in de dagelijkse uitdaging.</span></p>
         </div>
         <div class="cards" style="grid-template-columns:1fr">
@@ -119,12 +120,13 @@
     <div class="panel">
       <h2><span class="en">Help while you play</span><span class="nl">Hulp tijdens het spelen</span></h2>
       <div class="legend">
-        <div class="sq"><i style="background:#ffb81c">👻</i><div><b><span class="en">Ghost pawns</span><span class="nl">Spookpionnen</span></b><span><span class="en">See where every move lands, and whether you'll hit someone, take a tunnel or fall in a trap.</span><span class="nl">Zie waar elke zet landt, en of je iemand slaat, een tunnel pakt of in een valkuil valt.</span></span></div></div>
+        <div class="sq"><i style="background:#ffb81c">👻</i><div><b><span class="en">Ghost pawns</span><span class="nl">Spookpionnen</span></b><span><span class="en">See where every move lands, and whether you'll hit someone, take a tunnel or fall in a trap. Tap the ghost to move there.</span><span class="nl">Zie waar elke zet landt, en of je iemand slaat, een tunnel pakt of in een valkuil valt. Tik op het spookje om de zet te doen.</span></span></div></div>
         <div class="sq"><i style="background:#ff3b4e">⚠</i><div><b><span class="en">Danger marks</span><span class="nl">Gevaar-markering</span></b><span><span class="en">A red ring shows which of your pawns can be knocked back next turn.</span><span class="nl">Een rode ring laat zien welke van je pionnen de volgende beurt geslagen kunnen worden.</span></span></div></div>
         <div class="sq"><i style="background:#1fcf6a">💡</i><div><b><span class="en">Tip button</span><span class="nl">Tip-knop</span></b><span><span class="en">Stuck? The bulb lights up a good move. 3 tips per game.</span><span class="nl">Twijfel je? Het lampje laat een goede zet zien. 3 tips per potje.</span></span></div></div>
         <div class="sq"><i style="background:#22c7b8">👁</i><div><b><span class="en">Colour-blind mode</span><span class="nl">Kleurenblind-modus</span></b><span><span class="en">Adds ▲ ● ■ ◆ symbols to pawns and cards. Turn it on in Settings.</span><span class="nl">Zet ▲ ● ■ ◆ symbolen op pionnen en kaarten. Aan te zetten in Instellingen.</span></span></div></div>
       </div>
-      <p style="margin-top:14px"><span class="en">Ghost pawns and danger marks are part of "Move help" in Settings, on by default.</span><span class="nl">Spookpionnen en gevaar-markering vallen onder "Zethulp" in Instellingen, standaard aan.</span></p>
+      <p style="margin-top:14px"><span class="en"><b>On a tablet?</b> Hold it sideways and the board moves to the left, with your cards next to it.</span><span class="nl"><b>Op een tablet?</b> Houd hem liggend en het bord schuift naar links, met je kaarten ernaast.</span></p>
+      <p><span class="en">Ghost pawns and danger marks are part of "Move help" in Settings, on by default.</span><span class="nl">Spookpionnen en gevaar-markering vallen onder "Zethulp" in Instellingen, standaard aan.</span></p>
     </div>
   </section>
 
@@ -157,7 +159,7 @@
 <footer class="foot">
   <div class="foot-grid">
     <div class="foot-brand">
-      <a class="brand" href="index.html"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
+      <a class="brand" href="/"><img src="icon.png" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
       <p><span class="en">Race your pawns home with cards instead of dice.</span><span class="nl">Race je pionnen naar huis met kaarten in plaats van een dobbelsteen.</span></p>
     </div>
     <div>
@@ -169,6 +171,7 @@
     </div>
     <div>
       <h4><span class="en">More</span><span class="nl">Meer</span></h4>
+      <a href="video.html"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
       <a href="news.html"><span class="en">News</span><span class="nl">Nieuws</span></a>
       <a href="blog.html">Blog</a>
       <a href="faq.html">FAQ</a>

@@ -1,9 +1,5 @@
-// Tumblepawns site: language switch, mobile menu, Google Play button.
+// Tumblepawns site: language switch, mobile menu, videos.
 (function () {
-  // Flip to true once the app is public on Google Play.
-  var LIVE = false;
-  var PLAY = "https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns";
-
   var root = document.documentElement;
 
   // EN / NL
@@ -31,18 +27,12 @@
     burger.addEventListener("click", function () { setOpen(!document.body.classList.contains("menu-open")); });
     menu.querySelectorAll("a").forEach(function (a) { a.addEventListener("click", function () { setOpen(false); }); });
     document.addEventListener("keydown", function (e) { if (e.key === "Escape") setOpen(false); });
-    window.addEventListener("resize", function () { if (window.innerWidth > 980) setOpen(false); });
+    window.addEventListener("resize", function () { if (window.innerWidth > 1100) setOpen(false); });
   }
 
-  // Google Play buttons
-  document.querySelectorAll(".play").forEach(function (btn) {
-    if (btn.classList.contains("plain")) return;
-    if (LIVE) {
-      btn.href = PLAY; btn.rel = "noopener"; btn.classList.remove("soon");
-      var w = btn.querySelector(".when");
-      if (w) w.innerHTML = '<span class="en">Get it on</span><span class="nl">Ontdek het op</span>';
-    } else {
-      btn.addEventListener("click", function (e) { e.preventDefault(); });
-    }
-  });
+  // videos: one at a time, and stop when the language changes
+  var vids = document.querySelectorAll("video");
+  function stopOthers(keep) { vids.forEach(function (v) { if (v !== keep) v.pause(); }); }
+  vids.forEach(function (v) { v.addEventListener("play", function () { stopOthers(v); }); });
+  document.querySelectorAll(".lang button").forEach(function (b) { b.addEventListener("click", function () { stopOthers(null); }); });
 })();
