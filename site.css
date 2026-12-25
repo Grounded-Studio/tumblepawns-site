@@ -357,3 +357,35 @@ video { display: block; width: 100%; height: auto; background: #0b1c4a; }
 .crumbs a { color: #fff; opacity: .9; text-decoration: none; }
 .crumbs a:hover { text-decoration: underline; opacity: 1; }
 .crumbs + main > .page-head { padding-top: clamp(20px, 4vw, 44px); }
+
+/* contact page */
+.contact { display: grid; grid-template-columns: 1.65fr 1fr; gap: 22px; align-items: start; }
+.contact aside { display: grid; gap: 22px; }
+.contact .panel + .panel { margin-top: 0; }
+.contact .side { display: block; padding: 24px; text-decoration: none; color: var(--ink); }
+.contact a.side { transition: transform .15s ease; }
+.contact a.side:hover { transform: translateY(-3px); }
+.contact .side h3 { margin: 12px 0 4px; }
+.contact .side p { margin: 0; overflow-wrap: anywhere; }
+.contact .side p + p { margin-top: 6px; }
+.contact form { display: grid; gap: 18px; margin-top: 18px; }
+.contact .pair { display: grid; grid-template-columns: 1fr 1fr; gap: 18px; }
+.field label { display: block; font-weight: 800; margin-bottom: 6px; }
+.field small { font-weight: 600; color: var(--muted); }
+.field input, .field select, .field textarea { width: 100%; font: 600 16px/1.5 "Manrope", sans-serif; color: var(--ink); background: #f4f8ff;
+  border: 2px solid #d5e3f8; border-radius: 16px; padding: 12px 16px; }
+.field textarea { resize: vertical; min-height: 150px; }
+.field input::placeholder { color: #7a89a3; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: 3px solid rgba(58, 139, 255, .35); border-color: var(--sky2); background: #fff; }
+.field .bad { border-color: var(--red); }
+.field[hidden] { display: none; }
+.hp { position: absolute; left: -9999px; }
+.form-status { display: none; border-radius: 16px; padding: 14px 18px; font-weight: 700; }
+.form-status.ok { display: block; background: #d9f6e7; color: #10583a; }
+.form-status.err { display: block; background: #ffe1e4; color: #8d1a28; }
+.form-foot { display: flex; align-items: center; justify-content: space-between; gap: 18px; }
+.form-foot p { margin: 0; font-size: 14px; }
+.form-foot .btn { flex: 0 0 auto; border: 0; cursor: pointer; font-family: "Baloo", sans-serif; }
+.form-foot .btn:disabled { opacity: .6; cursor: wait; }
+@media (max-width: 860px) { .contact { grid-template-columns: 1fr; } }
+@media (max-width: 560px) { .contact .pair { grid-template-columns: 1fr; } .form-foot { flex-direction: column; align-items: stretch; text-align: center; } }
