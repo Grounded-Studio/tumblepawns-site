@@ -37,6 +37,26 @@
   document.querySelectorAll(".lang button").forEach(function (b) { b.addEventListener("click", function () { stopOthers(null); }); });
 })();
 
+// visitors from an ad (?utm_source=...): tell Google Play which campaign it was. Nothing is stored; the tag travels in the links.
+(function () {
+  var here = new URLSearchParams(location.search), tags = new URLSearchParams();
+  ["utm_source", "utm_medium", "utm_campaign"].forEach(function (k) {
+    var v = here.get(k);
+    if (v && /^[\w.-]{1,60}$/.test(v)) tags.set(k, v);
+  });
+  if (!tags.get("utm_source")) return;
+  document.querySelectorAll("a[href]").forEach(function (a) {
+    var u;
+    try { u = new URL(a.href); } catch (e) { return; }
+    if (u.hostname === "play.google.com" && u.searchParams.get("id") === "app.groundedstudio.tumblepawns") {
+      u.searchParams.set("referrer", tags.toString());
+    } else if (u.origin === location.origin && (u.pathname === "/" || /\.html$/.test(u.pathname)) && u.pathname !== location.pathname) {
+      tags.forEach(function (v, k) { u.searchParams.set(k, v); });
+    } else return;
+    a.href = u.href;
+  });
+})();
+
 // contact form -> the shared Grounded Studio mail endpoint (same as the other app sites)
 (function () {
   var form = document.getElementById("contactForm");
