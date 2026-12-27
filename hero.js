@@ -117,7 +117,7 @@
   // ---------------------------------------------------------------- the path of board squares
   var trail = document.createElement("div"); trail.className = "trail"; trail.setAttribute("aria-hidden", "true"); main.appendChild(trail);
   var P = [], TU = [], BO = 0, tile = 46, mainTop = 0, bombEl = null, bombAlive = true;
-  var gaps = [].slice.call(document.querySelectorAll(".run-gap"));
+  var gaps = [].slice.call(document.querySelectorAll(".run-gap:not(.slim)")), slim = document.querySelector(".run-gap.slim");
 
   function layout() {
     var W = main.clientWidth, m = main.getBoundingClientRect(); mainTop = m.top + scrollY;
@@ -130,6 +130,10 @@
     if (strips) {
       var ly = B.y + 6;
       seg = [[[R, mid[0]], [L, mid[0]]], [[L, mid[1]], [R, mid[1]]], [[R, mid[2]], [L, mid[2]]], [[R, ly], [Math.min(R - step * 2, hx + 130 * B.k), ly]]];
+      if (slim && slim.offsetHeight) {   // one more line above the screenshots; the blog line then runs the other way
+        var my = top(slim) + slim.offsetHeight / 2 + 14;
+        seg.splice(2, 1, [[R, my], [L, my]], [[L, mid[2]], [R, mid[2]]]);
+      }
     } else {
       var why = main.querySelector("[data-run=why]"), see = main.querySelector("[data-run=look]");
       seg = [[[Math.min(R - 120, A.x + 390 * A.k), mid[0]], [L, mid[0]], [L, mid[1]], [R, mid[1]], [R, top(why) + 430]],

@@ -435,3 +435,4 @@ main:has(.stage) { position: relative; }
   .home .stage { width: 100%; margin: 24px auto 0; }
 }
 @media (max-width: 699px) { .live .run-gap { height: 110px; } }
+@media (min-width: 861px) { .live .run-gap.slim { display: none; } }   /* the extra line above the screenshots: phones and small tablets */
