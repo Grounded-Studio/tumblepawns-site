@@ -19,14 +19,14 @@
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/Baloo2.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261226a">
+<link rel="stylesheet" href="site.css?v=20261227a">
 <script>
   (function () {
     var l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
     document.documentElement.lang = l;
   })();
 </script>
-<script src="site.js?v=20261226a" defer></script>
+<script src="site.js?v=20261227a" defer></script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Organization", "@id": "https://tumblepawns.com/#studio", "name": "Grounded Studio", "url": "https://grounded-studio.app/", "email": "contact@grounded-studio.app"}, {"@type": "WebSite", "@id": "https://tumblepawns.com/#site", "name": "Tumblepawns", "url": "https://tumblepawns.com/", "inLanguage": ["en", "nl"], "publisher": {"@id": "https://tumblepawns.com/#studio"}}, {"@type": ["VideoGame", "MobileApplication"], "@id": "https://tumblepawns.com/#game", "name": "Tumblepawns: Card Ludo Race", "alternateName": "Tumblepawns", "url": "https://tumblepawns.com/", "description": "Race your pawns home with cards instead of dice. Swap places, drop bombs, raise shields and push your luck. A free board game for Android.", "image": "https://tumblepawns.com/icon.png", "screenshot": ["https://tumblepawns.com/img/phone-chaos.webp", "https://tumblepawns.com/img/phone-pirate.webp", "https://tumblepawns.com/img/shot1.webp"], "operatingSystem": "Android", "applicationCategory": "GameApplication", "gamePlatform": "Android", "genre": ["Board game", "Card game", "Family game"], "playMode": ["SinglePlayer", "MultiPlayer"], "numberOfPlayers": {"@type": "QuantitativeValue", "minValue": 1, "maxValue": 4}, "inLanguage": ["en", "nl"], "datePublished": "2026-12", "installUrl": "https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns", "sameAs": ["https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns", "https://www.youtube.com/@Tumblepawns", "https://www.facebook.com/profile.php?id=61597657452465"], "author": {"@id": "https://tumblepawns.com/#studio"}, "publisher": {"@id": "https://tumblepawns.com/#studio"}, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR", "availability": "https://schema.org/InStock", "url": "https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns"}}]}</script>
 </head>
 <body data-page="index">
@@ -54,6 +54,7 @@
   </div>
 </header>
 <main>
+  <script>if (!matchMedia("(prefers-reduced-motion: reduce)").matches) document.documentElement.classList.add("live");</script>
   <div class="hero" id="get">
     <div>
       <span class="chip"><span class="en">Free board game for Android</span><span class="nl">Gratis bordspel voor Android</span></span>
@@ -71,11 +72,13 @@
         <a class="chip big" href="video.html">▶ <span class="en">Watch the trailer</span><span class="nl">Bekijk de trailer</span></a>
       </div>
     </div>
-    <div class="phones">
-      <img src="img/phone-pirate.webp?v=3" width="600" height="1252" alt="The pirate set on the treasure map board">
-      <img src="img/phone-chaos.webp?v=3" width="600" height="1252" alt="A bomb in Chaos mode, with dragon pawns">
+    <div class="stage" id="stage">
+      <img src="img/hero/stage.webp?v=1" width="700" height="712" alt="Four 3D pawns on a round game board, with a Bomb, Swap, Joker and number card floating above them" fetchpriority="high">
+      <canvas aria-hidden="true"></canvas>
     </div>
   </div>
+
+  <div class="run-gap" aria-hidden="true"></div>
 
   <section>
     <h2 class="section-title"><span class="en">New: the big update</span><span class="nl">Nieuw: de grote update</span></h2>
@@ -103,6 +106,8 @@
     </div>
   </section>
 
+  <div class="run-gap" aria-hidden="true"></div>
+
   <section>
     <div class="panel">
       <div class="two wide">
@@ -116,7 +121,7 @@
     </div>
   </section>
 
-  <section>
+  <section data-run="why">
     <h2 class="section-title"><span class="en">Why you'll love it</span><span class="nl">Waarom je het leuk vindt</span></h2>
     <p class="section-sub"><span class="en">Easy to learn in one game, full of little decisions you'll keep thinking about.</span><span class="nl">In één potje geleerd, vol kleine keuzes waar je over blijft nadenken.</span></p>
     <div class="grid">
@@ -150,7 +155,7 @@
     </div>
   </section>
 
-  <section>
+  <section data-run="look">
     <h2 class="section-title"><span class="en">Take a look</span><span class="nl">Neem een kijkje</span></h2>
     <div class="gallery">
       <img class="en" src="img/shot1.webp?v=5" width="540" height="960" loading="lazy" alt="Race home with cards"><img class="nl" src="img/shot1-nl.webp?v=5" width="540" height="960" loading="lazy" alt="Race naar huis met kaarten">
@@ -187,6 +192,8 @@
     </div>
   </section>
 
+  <div class="run-gap" aria-hidden="true"></div>
+
   <section>
     <h2 class="section-title"><span class="en">From the blog</span><span class="nl">Uit de blog</span></h2>
     <p class="section-sub"><span class="en">Tips to win more often, and the story behind the cards.</span><span class="nl">Tips om vaker te winnen, en het verhaal achter de kaarten.</span></p>
@@ -218,7 +225,23 @@
       <a class="btn fb" href="https://www.facebook.com/profile.php?id=61597657452465" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path d="M13.4 24v-9h3l.5-3.6h-3.5V9.2c0-1 .5-1.9 2-1.9h1.6V4.2s-1.4-.2-2.8-.2c-2.9 0-4.7 1.7-4.7 4.9v2.5H6.4V15h3.1v9z" fill="#fff"/></svg>Facebook</a>
     </div>
   </div>
+
+  <section class="home" id="home">
+    <div>
+      <h2><span class="en">Your turn!</span><span class="nl">Nu jij!</span></h2>
+      <p><span class="en">Free on Android. Who gets home first?</span><span class="nl">Gratis op Android. Wie is er als eerste thuis?</span></p>
+      <a class="play" href="https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns" rel="noopener" aria-label="Google Play">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#fbbc04" d="m16.7 8.7-3.3 3.3 3.3 3.3 3.8-2.1c1.1-.6 1.1-1.8 0-2.4z"/><path fill="#ea4335" d="M3.6 22.2 13.4 12l3.3 3.3L5 21.9c-.5.3-1 .4-1.4.3z"/><path fill="#4285f4" d="M3.6 1.8c.4-.1.9 0 1.4.3l11.7 6.6-3.3 3.3z"/></svg>
+          <span><small><span class="en">Get it on</span><span class="nl">Ontdek het op</span></small><b>Google Play</b></span>
+        </a>
+    </div>
+    <div class="stage" id="home-stage">
+      <img src="img/hero/home.webp?v=1" width="640" height="456" alt="The pawns are home, on the golden board" loading="lazy">
+      <canvas aria-hidden="true"></canvas>
+    </div>
+  </section>
 </main>
+<script src="hero.js?v=20261227a" defer></script>
 
 <footer class="foot">
   <div class="foot-grid">
