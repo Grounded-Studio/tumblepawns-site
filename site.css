@@ -7,7 +7,7 @@
   --card: #ffffff; --radius: 28px;
 }
 * { box-sizing: border-box; }
-html { scroll-behavior: smooth; background: #123f9c; }
+html { scroll-behavior: smooth; scroll-padding-top: 64px; background: #123f9c; }
 body { margin: 0; font-family: "Manrope", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; color: var(--ink);
        background: linear-gradient(180deg, var(--sky1) 0, var(--sky2) 900px, var(--deep) 100%); min-height: 100vh; line-height: 1.6; }
 h1, h2, h3, .display { font-family: "Baloo", "Manrope", sans-serif; line-height: 1.1; }
