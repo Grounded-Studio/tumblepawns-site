@@ -436,3 +436,8 @@ main:has(.stage) { position: relative; }
 }
 @media (max-width: 699px) { .live .run-gap { height: 110px; } }
 @media (min-width: 861px) { .live .run-gap.slim { display: none; } }   /* the extra line above the screenshots: phones and small tablets */
+.tablewrap { overflow-x: auto; margin: 22px 0; border-radius: 18px; background: #f1f6fd; }
+.compare { width: 100%; border-collapse: collapse; font-size: 15.5px; line-height: 1.45; }
+.compare th, .compare td { padding: 11px 14px; text-align: left; vertical-align: top; color: #33435f; border-top: 1px solid #dbe6f5; }
+.compare th { border-top: 0; font: 700 17px/1.2 "Baloo", sans-serif; color: var(--sky2); }
+.compare td:first-child { font-weight: 700; }
