@@ -2,11 +2,13 @@
 (function () {
   var root = document.documentElement;
 
-  // EN / NL
+  // EN / NL: the same page in the other language
   document.querySelectorAll(".lang button").forEach(function (b) {
     b.addEventListener("click", function () {
-      root.lang = b.dataset.l;
-      localStorage.setItem("lang", b.dataset.l);
+      try { localStorage.setItem("lang", b.dataset.l); } catch (e) {}
+      if (b.dataset.l === root.lang) return;
+      var path = location.pathname.replace(/^\/nl(?=\/)/, "");
+      location.href = (b.dataset.l === "nl" ? "/nl" : "") + path + location.search + location.hash;
     });
   });
 
@@ -50,7 +52,7 @@
     try { u = new URL(a.href); } catch (e) { return; }
     if (u.hostname === "play.google.com" && u.searchParams.get("id") === "app.groundedstudio.tumblepawns") {
       u.searchParams.set("referrer", tags.toString());
-    } else if (u.origin === location.origin && (u.pathname === "/" || /\.html$/.test(u.pathname)) && u.pathname !== location.pathname) {
+    } else if (u.origin === location.origin && (/^\/(nl\/)?$/.test(u.pathname) || /\.html$/.test(u.pathname)) && u.pathname !== location.pathname) {
       tags.forEach(function (v, k) { u.searchParams.set(k, v); });
     } else return;
     a.href = u.href;

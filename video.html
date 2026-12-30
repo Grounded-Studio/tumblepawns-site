@@ -20,14 +20,20 @@
 <meta property="og:image:height" content="720">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/Baloo2.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261230a">
+<link rel="stylesheet" href="site.css?v=20261230b">
 <script>
-  (function () {
-    var l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
-    document.documentElement.lang = l;
+  (function () {   // Dutch visitors get the Dutch pages, until they choose a language themselves
+    var here = document.documentElement.lang, want = null;
+    try { want = localStorage.getItem("lang"); } catch (e) {}
+    if (!want) want = (navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : here;
+    if (want === "nl" && here === "en") location.replace("/nl" + location.pathname + location.search + location.hash);
   })();
 </script>
-<script src="site.js?v=20261228a" defer></script>
+<script src="site.js?v=20261230b" defer></script>
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="en" href="https://tumblepawns.com/video.html">
+<link rel="alternate" hreflang="nl" href="https://tumblepawns.com/nl/video.html">
+<link rel="alternate" hreflang="x-default" href="https://tumblepawns.com/video.html">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tumblepawns.com/"}, {"@type": "ListItem", "position": 2, "name": "Videos", "item": "https://tumblepawns.com/video.html"}]}</script>
 </head>
 <body data-page="video">
@@ -35,15 +41,15 @@
 <header class="bar">
   <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
   <nav class="links" id="menu" aria-label="Main">
-    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-    <a href="cards.html" data-p="cards"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-    <a href="modes.html" data-p="modes"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
-    <a href="video.html" data-p="video"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-    <a href="news.html" data-p="news"><span class="en">News</span><span class="nl">Nieuws</span></a>
+    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span></a>
+    <a href="cards.html" data-p="cards"><span class="en">Cards</span></a>
+    <a href="modes.html" data-p="modes"><span class="en">Game modes</span></a>
+    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span></a>
+    <a href="video.html" data-p="video"><span class="en">Videos</span></a>
+    <a href="news.html" data-p="news"><span class="en">News</span></a>
     <a href="blog.html" data-p="blog">Blog</a>
     <a href="faq.html" data-p="faq">FAQ</a>
-    <a class="menu-play" href="/#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
+    <a class="menu-play" href="/#get"><span class="en">Get the game</span></a>
   </nav>
   <div class="bar-right">
     <span class="lang" role="group" aria-label="Language">
@@ -54,22 +60,22 @@
     </button>
   </div>
 </header>
-<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/"><span class="en">Home</span><span class="nl">Home</span></a></li><li aria-current="page"><span class="en">Videos</span><span class="nl">Video's</span></li></ol></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Videos</li></ol></nav>
 <main>
   <div class="page-head">
-    <span class="chip crumb">🎬 <span class="en">Trailers</span><span class="nl">Trailers</span></span>
-    <h1><span class="en">Watch the <em>videos</em></span><span class="nl">Bekijk de <em>video's</em></span></h1>
-    <p><span class="en">Playing alone again? Not anymore! Everything you see is filmed in the real game.</span><span class="nl">Speel je alweer alleen? Niet meer! Alles wat je ziet is gefilmd in de echte game.</span></p>
+    <span class="chip crumb">🎬 <span class="en">Trailers</span></span>
+    <h1><span class="en">Watch the <em>videos</em></span></h1>
+    <p><span class="en">Playing alone again? Not anymore! Everything you see is filmed in the real game.</span></p>
   </div>
 
   <section class="cinema">
-    <div class="en"><video class="" controls playsinline preload="none" width="1280" height="720" poster="img/online-en.jpg"><source src="video/online-en.mp4" type="video/mp4"></video></div><div class="nl"><video class="" controls playsinline preload="none" width="1280" height="720" poster="img/online-nl.jpg"><source src="video/online-nl.mp4" type="video/mp4"></video></div>
-    <h2><span class="en">Now online, with friends</span><span class="nl">Nu online, met vrienden</span></h2>
-    <p><span class="en">Race against players from around the world, invite up to three friends and take on six city bosses. 1:08, turn your sound on.</span><span class="nl">Race tegen spelers uit de hele wereld, nodig tot drie vrienden uit en versla zes stadsbazen. 1:08, zet je geluid aan.</span></p>
+    <div class="en"><video class="" controls playsinline preload="none" width="1280" height="720" poster="img/online-en.jpg"><source src="video/online-en.mp4" type="video/mp4"></video></div>
+    <h2><span class="en">Now online, with friends</span></h2>
+    <p><span class="en">Race against players from around the world, invite up to three friends and take on six city bosses. 1:08, turn your sound on.</span></p>
     <div class="cta">
         <a class="play" href="https://play.google.com/store/apps/details?id=app.groundedstudio.tumblepawns" rel="noopener" aria-label="Google Play">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="#34a853" d="M3.6 1.8 13.4 12 3.6 22.2c-.4-.2-.6-.7-.6-1.2V3c0-.5.2-1 .6-1.2z"/><path fill="#fbbc04" d="m16.7 8.7-3.3 3.3 3.3 3.3 3.8-2.1c1.1-.6 1.1-1.8 0-2.4z"/><path fill="#ea4335" d="M3.6 22.2 13.4 12l3.3 3.3L5 21.9c-.5.3-1 .4-1.4.3z"/><path fill="#4285f4" d="M3.6 1.8c.4-.1.9 0 1.4.3l11.7 6.6-3.3 3.3z"/></svg>
-          <span><small><span class="en">Get it on</span><span class="nl">Ontdek het op</span></small><b>Google Play</b></span>
+          <span><small><span class="en">Get it on</span></small><b>Google Play</b></span>
         </a>
     </div>
   </section>
@@ -77,16 +83,16 @@
   <section>
     <div class="panel">
       <div class="two">
-        <div class="vshort"><div class="en"><video class="" controls playsinline preload="none" width="720" height="1280" poster="img/short-en.jpg"><source src="video/short-en.mp4?v=3" type="video/mp4"></video></div><div class="nl"><video class="" controls playsinline preload="none" width="720" height="1280" poster="img/short-nl.jpg"><source src="video/short-nl.mp4?v=3" type="video/mp4"></video></div></div>
+        <div class="vshort"><div class="en"><video class="" controls playsinline preload="none" width="720" height="1280" poster="img/short-en.jpg"><source src="video/short-en.mp4?v=3" type="video/mp4"></video></div></div>
         <div>
-          <h2><span class="en">The big update in 33 seconds</span><span class="nl">De grote update in 33 seconden</span></h2>
-          <p><span class="en">New pawns and boards, the pirate set and Chaos mode. Hold your phone upright and press play.</span><span class="nl">Nieuwe pionnen en borden, de piratenset en de Chaos modus. Houd je telefoon rechtop en druk op play.</span></p>
-          <h3><span class="en">Read more about what you see</span><span class="nl">Lees meer over wat je ziet</span></h3>
+          <h2><span class="en">The big update in 33 seconds</span></h2>
+          <p><span class="en">New pawns and boards, the pirate set and Chaos mode. Hold your phone upright and press play.</span></p>
+          <h3><span class="en">Read more about what you see</span></h3>
           <ul>
-            <li><a href="modes.html"><span class="en">Chaos mode and all other game modes</span><span class="nl">Chaos modus en alle andere spelmodi</span></a></li>
-            <li><a href="collect.html#sets"><span class="en">The pirate set and the free Christmas set</span><span class="nl">De piratenset en de gratis kerstset</span></a></li>
-            <li><a href="collect.html#leaderboards"><span class="en">World leaderboards and achievements</span><span class="nl">Wereldranglijsten en prestaties</span></a></li>
-            <li><a href="how-to-play.html"><span class="en">How to play</span><span class="nl">Zo speel je</span></a></li>
+            <li><a href="modes.html"><span class="en">Chaos mode and all other game modes</span></a></li>
+            <li><a href="collect.html#sets"><span class="en">The pirate set and the free Christmas set</span></a></li>
+            <li><a href="collect.html#leaderboards"><span class="en">World leaderboards and achievements</span></a></li>
+            <li><a href="how-to-play.html"><span class="en">How to play</span></a></li>
           </ul>
         </div>
       </div>
@@ -94,20 +100,20 @@
   </section>
 
   <section>
-    <h2 class="section-title"><span class="en">The big update</span><span class="nl">De grote update</span></h2>
-    <p class="section-sub"><span class="en">The long version: new pawns, Chaos mode, leaderboards and racing on wifi.</span><span class="nl">De lange versie: nieuwe pionnen, Chaos modus, ranglijsten en racen via wifi.</span></p>
-    <div class="cinema small"><div class="en"><video class="" controls playsinline preload="none" width="1280" height="720" poster="img/video-en.jpg"><source src="video/update-en.mp4?v=3" type="video/mp4"></video></div><div class="nl"><video class="" controls playsinline preload="none" width="1280" height="720" poster="img/video-nl.jpg"><source src="video/update-nl.mp4?v=3" type="video/mp4"></video></div></div>
+    <h2 class="section-title"><span class="en">The big update</span></h2>
+    <p class="section-sub"><span class="en">The long version: new pawns, Chaos mode, leaderboards and racing on wifi.</span></p>
+    <div class="cinema small"><div class="en"><video class="" controls playsinline preload="none" width="1280" height="720" poster="img/video-en.jpg"><source src="video/update-en.mp4?v=3" type="video/mp4"></video></div></div>
   </section>
 
   <section>
-    <h2 class="section-title"><span class="en">Where it all began</span><span class="nl">Waar het begon</span></h2>
-    <p class="section-sub"><span class="en">Our first trailer: forget the dice, draw a card.</span><span class="nl">Onze eerste trailer: vergeet de dobbelsteen, pak een kaart.</span></p>
-    <div class="cinema small"><div class="en"><video class="" controls playsinline preload="none" width="1280" height="720" poster="img/first-en.jpg"><source src="video/first-en.mp4" type="video/mp4"></video></div><div class="nl"><video class="" controls playsinline preload="none" width="1280" height="720" poster="img/first-nl.jpg"><source src="video/first-nl.mp4" type="video/mp4"></video></div></div>
+    <h2 class="section-title"><span class="en">Where it all began</span></h2>
+    <p class="section-sub"><span class="en">Our first trailer: forget the dice, draw a card.</span></p>
+    <div class="cinema small"><div class="en"><video class="" controls playsinline preload="none" width="1280" height="720" poster="img/first-en.jpg"><source src="video/first-en.mp4" type="video/mp4"></video></div></div>
   </section>
 
   <div class="strip">
-    <h2><span class="en">More on YouTube</span><span class="nl">Meer op YouTube</span></h2>
-    <p><span class="en">Subscribe and be the first to see new videos.</span><span class="nl">Abonneer je en zie nieuwe video's als eerste.</span></p>
+    <h2><span class="en">More on YouTube</span></h2>
+    <p><span class="en">Subscribe and be the first to see new videos.</span></p>
     <div class="social">
       <a class="btn yt" href="https://www.youtube.com/@Tumblepawns" target="_blank" rel="noopener"><svg viewBox="0 0 28 20" aria-hidden="true"><rect width="28" height="20" rx="6" fill="#f03"/><path d="M11 5.5v9l8-4.5z" fill="#fff"/></svg>YouTube</a>
     </div>
@@ -119,30 +125,30 @@
   <div class="foot-grid">
     <div class="foot-brand">
       <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
-      <p><span class="en">Race your pawns home with cards instead of dice.</span><span class="nl">Race je pionnen naar huis met kaarten in plaats van een dobbelsteen.</span></p>
+      <p><span class="en">Race your pawns home with cards instead of dice.</span></p>
     </div>
     <div>
-      <h4><span class="en">Game</span><span class="nl">Spel</span></h4>
-      <a href="how-to-play.html"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-      <a href="cards.html"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-      <a href="modes.html"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-      <a href="collect.html"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
+      <h4><span class="en">Game</span></h4>
+      <a href="how-to-play.html"><span class="en">How to play</span></a>
+      <a href="cards.html"><span class="en">Cards</span></a>
+      <a href="modes.html"><span class="en">Game modes</span></a>
+      <a href="collect.html"><span class="en">Ranks &amp; skins</span></a>
     </div>
     <div>
-      <h4><span class="en">More</span><span class="nl">Meer</span></h4>
-      <a href="video.html"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-      <a href="news.html"><span class="en">News</span><span class="nl">Nieuws</span></a>
+      <h4><span class="en">More</span></h4>
+      <a href="video.html"><span class="en">Videos</span></a>
+      <a href="news.html"><span class="en">News</span></a>
       <a href="blog.html">Blog</a>
       <a href="faq.html">FAQ</a>
-      <a href="press.html"><span class="en">Press kit</span><span class="nl">Pers</span></a>
+      <a href="press.html"><span class="en">Press kit</span></a>
       <a href="https://www.youtube.com/@Tumblepawns" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.facebook.com/profile.php?id=61597657452465" target="_blank" rel="noopener">Facebook</a>
       <a href="contact.html">Contact</a>
     </div>
     <div>
-      <h4><span class="en">Legal</span><span class="nl">Juridisch</span></h4>
+      <h4><span class="en">Legal</span></h4>
       <a href="privacy.html">Privacy</a>
-      <a href="terms.html"><span class="en">Terms</span><span class="nl">Voorwaarden</span></a>
+      <a href="terms.html"><span class="en">Terms</span></a>
     </div>
   </div>
   <div class="small">© 2026 Grounded Studio</div>

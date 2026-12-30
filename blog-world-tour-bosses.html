@@ -20,15 +20,21 @@
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/Baloo2.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261230a">
+<link rel="stylesheet" href="site.css?v=20261230b">
 <script>
-  (function () {
-    var l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
-    document.documentElement.lang = l;
+  (function () {   // Dutch visitors get the Dutch pages, until they choose a language themselves
+    var here = document.documentElement.lang, want = null;
+    try { want = localStorage.getItem("lang"); } catch (e) {}
+    if (!want) want = (navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : here;
+    if (want === "nl" && here === "en") location.replace("/nl" + location.pathname + location.search + location.hash);
   })();
 </script>
-<script src="site.js?v=20261228a" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to beat the first three bosses of the world tour", "description": "Daring Dan, Careful Vera and Joker King Jim each play in their own way. What they do, and how you use it against them.", "url": "https://tumblepawns.com/blog-world-tour-bosses.html", "image": "https://tumblepawns.com/img/og.png", "datePublished": "2026-12-25", "inLanguage": ["en", "nl"], "author": {"@type": "Organization", "@id": "https://tumblepawns.com/#studio", "name": "Grounded Studio", "url": "https://grounded-studio.app/", "email": "contact@grounded-studio.app"}, "publisher": {"@type": "Organization", "@id": "https://tumblepawns.com/#studio", "name": "Grounded Studio", "url": "https://grounded-studio.app/", "email": "contact@grounded-studio.app"}}</script>
+<script src="site.js?v=20261230b" defer></script>
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="en" href="https://tumblepawns.com/blog-world-tour-bosses.html">
+<link rel="alternate" hreflang="nl" href="https://tumblepawns.com/nl/blog-world-tour-bosses.html">
+<link rel="alternate" hreflang="x-default" href="https://tumblepawns.com/blog-world-tour-bosses.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "How to beat the first three bosses of the world tour", "description": "Daring Dan, Careful Vera and Joker King Jim each play in their own way. What they do, and how you use it against them.", "url": "https://tumblepawns.com/blog-world-tour-bosses.html", "image": "https://tumblepawns.com/img/og.png", "datePublished": "2026-12-25", "inLanguage": "en", "author": {"@type": "Organization", "@id": "https://tumblepawns.com/#studio", "name": "Grounded Studio", "url": "https://grounded-studio.app/", "email": "contact@grounded-studio.app"}, "publisher": {"@type": "Organization", "@id": "https://tumblepawns.com/#studio", "name": "Grounded Studio", "url": "https://grounded-studio.app/", "email": "contact@grounded-studio.app"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tumblepawns.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://tumblepawns.com/blog.html"}, {"@type": "ListItem", "position": 3, "name": "How to beat the first three bosses of the world tour", "item": "https://tumblepawns.com/blog-world-tour-bosses.html"}]}</script>
 </head>
 <body data-page="blog-world-tour-bosses">
@@ -36,15 +42,15 @@
 <header class="bar">
   <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
   <nav class="links" id="menu" aria-label="Main">
-    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-    <a href="cards.html" data-p="cards"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-    <a href="modes.html" data-p="modes"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
-    <a href="video.html" data-p="video"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-    <a href="news.html" data-p="news"><span class="en">News</span><span class="nl">Nieuws</span></a>
+    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span></a>
+    <a href="cards.html" data-p="cards"><span class="en">Cards</span></a>
+    <a href="modes.html" data-p="modes"><span class="en">Game modes</span></a>
+    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span></a>
+    <a href="video.html" data-p="video"><span class="en">Videos</span></a>
+    <a href="news.html" data-p="news"><span class="en">News</span></a>
     <a href="blog.html" data-p="blog">Blog</a>
     <a href="faq.html" data-p="faq">FAQ</a>
-    <a class="menu-play" href="/#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
+    <a class="menu-play" href="/#get"><span class="en">Get the game</span></a>
   </nav>
   <div class="bar-right">
     <span class="lang" role="group" aria-label="Language">
@@ -55,64 +61,64 @@
     </button>
   </div>
 </header>
-<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/"><span class="en">Home</span><span class="nl">Home</span></a></li><li><a href="blog.html"><span class="en">Blog</span><span class="nl">Blog</span></a></li><li aria-current="page"><span class="en">How to beat the first three bosses of the world tour</span><span class="nl">Zo versla je de eerste drie bazen van de wereldtour</span></li></ol></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="blog.html">Blog</a></li><li aria-current="page">How to beat the first three bosses of the world tour</li></ol></nav>
 <main>
   <div class="page-head">
-    <span class="chip crumb"><span class="en">25 December 2026</span><span class="nl">25 december 2026</span> · <span class="en">5 min read</span><span class="nl">5 min lezen</span></span>
-    <h1 class="post-title"><span class="en">How to beat the first three bosses of the world tour</span><span class="nl">Zo versla je de eerste drie bazen van de wereldtour</span></h1>
+    <span class="chip crumb"><span class="en">25 December 2026</span> · <span class="en">5 min read</span></span>
+    <h1 class="post-title"><span class="en">How to beat the first three bosses of the world tour</span></h1>
   </div>
 
   <section>
     <article class="article">
       <div class="cover gold"><span class="bc"><img src="img/cards/n6.webp" alt=""><b>6</b></span><span class="bc"><img src="img/cards/magnet.webp" alt=""><small>POWER</small></span><span class="bc"><img src="img/cards/bomb.webp" alt=""><small>POWER</small></span><span class="bc"><img src="img/cards/joker.webp" alt=""></span></div>
       <div class="body">
-        <p class="lead"><span class="en">On the world tour you play against two computer players per city, and one of them wears a crown: the boss. Finish first and the next city opens. The bosses draw from the same deck as you do. What makes them different is how they choose.</span><span class="nl">Op de wereldtour speel je per stad tegen twee computerspelers, en één daarvan draagt een kroon: de baas. Word je eerste, dan gaat de volgende stad open. De bazen pakken van dezelfde stapel als jij. Het verschil zit in de keuzes die ze maken.</span></p>
-        <img class="shot phone en" src="img/phone-tour-en.webp?v=4" width="600" height="1252" loading="lazy" alt="The world tour with its six cities"><img class="shot phone nl" src="img/phone-tour-nl.webp?v=4" width="600" height="1252" loading="lazy" alt="De wereldtour met zes steden">
+        <p class="lead"><span class="en">On the world tour you play against two computer players per city, and one of them wears a crown: the boss. Finish first and the next city opens. The bosses draw from the same deck as you do. What makes them different is how they choose.</span></p>
+        <img class="shot phone en" src="img/phone-tour-en.webp?v=4" width="600" height="1252" loading="lazy" alt="The world tour with its six cities">
 
-        <h2><span class="no">1</span><span class="en">Amsterdam: Daring Dan</span><span class="nl">Amsterdam: Durf-Daan</span></h2>
-        <p><span class="en">Dan pushes his luck almost every time he draws a 1, 2, 3 or 4. A second card matches a bit more than one in three times, so he throws away a lot of turns. When it works, he makes a big jump.</span><span class="nl">Bij een 1, 2, 3 of 4 pakt Daan bijna altijd door. Een tweede kaart past iets vaker dan één op de drie keer, dus hij gooit veel beurten weg. Lukt het wel, dan maakt hij een grote sprong.</span></p>
-        <p><span class="en">He also hardly looks behind him. His pawns often stand within reach of yours, so check every turn whether you can hit one. Play your own useful cards the normal way and let Dan do the gambling. There is no extra city rule here, which makes Amsterdam a good place to learn.</span><span class="nl">Hij kijkt ook nauwelijks achterom. Zijn pionnen staan vaak binnen jouw bereik, dus kijk elke beurt of je er een kunt slaan. Speel je eigen nuttige kaarten gewoon uit en laat het gokken aan Daan over. Er geldt hier geen extra stadsregel, en daarom is Amsterdam een goede plek om te leren.</span></p>
+        <h2><span class="no">1</span><span class="en">Amsterdam: Daring Dan</span></h2>
+        <p><span class="en">Dan pushes his luck almost every time he draws a 1, 2, 3 or 4. A second card matches a bit more than one in three times, so he throws away a lot of turns. When it works, he makes a big jump.</span></p>
+        <p><span class="en">He also hardly looks behind him. His pawns often stand within reach of yours, so check every turn whether you can hit one. Play your own useful cards the normal way and let Dan do the gambling. There is no extra city rule here, which makes Amsterdam a good place to learn.</span></p>
 
-        <h2><span class="no">2</span><span class="en">Paris: Careful Vera</span><span class="nl">Parijs: Voorzichtige Vera</span></h2>
-        <p><span class="en">Vera almost never pushes. She prefers squares where no rival stands one to six steps behind her, and that makes her hard to hit.</span><span class="nl">Vera pakt bijna nooit door. Ze staat het liefst op vakjes waar geen tegenstander één tot zes stappen achter haar staat, en daardoor is ze lastig te slaan.</span></p>
-        <p><span class="en">In Paris every 6 gives you another turn, and there are eight of them in the deck. So a 6 is worth more here than anywhere else on the tour.</span><span class="nl">In Parijs geeft elke 6 je nog een beurt, en er zitten er acht in de stapel. Een 6 is hier dus meer waard dan in de andere steden.</span></p>
-        <p class="tip">💡 <span class="en">Play a 6 on its own. If you push after a 6, you give up the extra turn, even when the cards match. A Joker that you use as a 6 doesn't give one either.</span><span class="nl">Speel een 6 los uit. Pak je door na een 6, dan ben je de extra beurt kwijt, ook als de kaarten passen. Een Joker die je als 6 gebruikt, geeft er ook geen.</span></p>
-        <p><span class="en">Hitting Vera is hard, so go for the cards that reach her from anywhere: a Swap or a Magnet. They don't work on a pawn on a blue square or with a shield.</span><span class="nl">Vera slaan is lastig, dus gebruik de kaarten die overal bij haar kunnen: Ruil of Magneet. Op een pion op een blauw vakje of met een schild werken ze niet.</span></p>
+        <h2><span class="no">2</span><span class="en">Paris: Careful Vera</span></h2>
+        <p><span class="en">Vera almost never pushes. She prefers squares where no rival stands one to six steps behind her, and that makes her hard to hit.</span></p>
+        <p><span class="en">In Paris every 6 gives you another turn, and there are eight of them in the deck. So a 6 is worth more here than anywhere else on the tour.</span></p>
+        <p class="tip">💡 <span class="en">Play a 6 on its own. If you push after a 6, you give up the extra turn, even when the cards match. A Joker that you use as a 6 doesn't give one either.</span></p>
+        <p><span class="en">Hitting Vera is hard, so go for the cards that reach her from anywhere: a Swap or a Magnet. They don't work on a pawn on a blue square or with a shield.</span></p>
 
-        <h2><span class="no">3</span><span class="en">Tokyo: Joker King Jim</span><span class="nl">Tokio: Jokerkoning Jim</span></h2>
-        <p><span class="en">Tokyo has twice as many power cards: four Bombs, four Magnets and four Shields. Jim loves Bombs and Magnets, and if he can use one, he usually does. He also enjoys hitting you more than anyone else on the tour.</span><span class="nl">In Tokio zitten twee keer zoveel powerkaarten: vier Bommen, vier Magneten en vier Schilden. Jim is gek op Bommen en Magneten, en kan hij er een gebruiken, dan doet hij dat meestal. Ook slaat hij liever dan wie ook op de tour.</span></p>
+        <h2><span class="no">3</span><span class="en">Tokyo: Joker King Jim</span></h2>
+        <p><span class="en">Tokyo has twice as many power cards: four Bombs, four Magnets and four Shields. Jim loves Bombs and Magnets, and if he can use one, he usually does. He also enjoys hitting you more than anyone else on the tour.</span></p>
         <ul>
-          <li><span class="en">A Bomb reaches 2 squares in both directions. Stay at least 3 squares away from Jim's pawns.</span><span class="nl">Een Bom reikt 2 vakjes naar beide kanten. Blijf minstens 3 vakjes bij de pionnen van Jim vandaan.</span></li>
-          <li><span class="en">Don't put two pawns close together, or one Bomb sends both of them home.</span><span class="nl">Zet geen twee pionnen dicht bij elkaar, anders stuurt één Bom ze allebei terug.</span></li>
-          <li><span class="en">Use the blue shield squares for your leading pawn. No Bomb or Magnet works there.</span><span class="nl">Gebruik de blauwe schildvakjes voor je voorste pion. Daar werkt geen Bom en geen Magneet.</span></li>
-          <li><span class="en">A Shield card protects for exactly one round. Save it for the pawn that is almost home.</span><span class="nl">Een Schildkaart beschermt precies één ronde. Bewaar hem voor de pion die bijna thuis is.</span></li>
+          <li><span class="en">A Bomb reaches 2 squares in both directions. Stay at least 3 squares away from Jim's pawns.</span></li>
+          <li><span class="en">Don't put two pawns close together, or one Bomb sends both of them home.</span></li>
+          <li><span class="en">Use the blue shield squares for your leading pawn. No Bomb or Magnet works there.</span></li>
+          <li><span class="en">A Shield card protects for exactly one round. Save it for the pawn that is almost home.</span></li>
         </ul>
 
-        <h2><span class="en">And after Tokyo?</span><span class="nl">En na Tokio?</span></h2>
-        <p><span class="en">Since version 1.0.8 the tour goes on, with three more bosses and three new city rules:</span><span class="nl">Sinds versie 1.0.8 gaat de tour verder, met nog drie bazen en drie nieuwe stadsregels:</span></p>
+        <h2><span class="en">And after Tokyo?</span></h2>
+        <p><span class="en">Since version 1.0.8 the tour goes on, with three more bosses and three new city rules:</span></p>
         <ul>
-          <li><span class="en"><b>Rio, Samba Rosa:</b> knock a pawn back and you get another turn.</span><span class="nl"><b>Rio, Samba-Rosa:</b> sla je een pion terug, dan mag je nog een keer.</span></li>
-          <li><span class="en"><b>Cairo, Pharaoh Cheops:</b> tunnels take you 16 squares ahead, traps 6 back.</span><span class="nl"><b>Caïro, Farao Cheops:</b> tunnels brengen je 16 vakjes vooruit, valkuilen 6 terug.</span></li>
-          <li><span class="en"><b>New York, Broadway Bella:</b> push your luck and make it, and you get another turn.</span><span class="nl"><b>New York, Broadway-Bella:</b> lukt doorpakken, dan mag je nog een keer.</span></li>
+          <li><span class="en"><b>Rio, Samba Rosa:</b> knock a pawn back and you get another turn.</span></li>
+          <li><span class="en"><b>Cairo, Pharaoh Cheops:</b> tunnels take you 16 squares ahead, traps 6 back.</span></li>
+          <li><span class="en"><b>New York, Broadway Bella:</b> push your luck and make it, and you get another turn.</span></li>
         </ul>
-        <p><span class="en">How to beat them? Read <a href="blog-world-tour-last-bosses.html">Rio, Cairo and New York</a>, or see all six on the <a href="modes.html">game modes</a> page.</span><span class="nl">Hoe je ze verslaat? Lees <a href="blog-world-tour-last-bosses.html">Rio, Caïro en New York</a>, of bekijk ze alle zes op de pagina <a href="modes.html">spelmodi</a>.</span></p>
+        <p><span class="en">How to beat them? Read <a href="blog-world-tour-last-bosses.html">Rio, Cairo and New York</a>, or see all six on the <a href="modes.html">game modes</a> page.</span></p>
 
-        <h2><span class="en">What you get for it</span><span class="nl">Wat het oplevert</span></h2>
+        <h2><span class="en">What you get for it</span></h2>
         <div class="numbers">
-          <div><b>150</b><span class="en">coins in Amsterdam</span><span class="nl">munten in Amsterdam</span></div>
-          <div><b>250</b><span class="en">coins in Paris</span><span class="nl">munten in Parijs</span></div>
-          <div><b>400</b><span class="en">coins in Tokyo</span><span class="nl">munten in Tokio</span></div>
+          <div><b>150</b><span class="en">coins in Amsterdam</span></div>
+          <div><b>250</b><span class="en">coins in Paris</span></div>
+          <div><b>400</b><span class="en">coins in Tokyo</span></div>
         </div>
-        <p><span class="en">Lost to a boss? You can try again right away, as often as you like. Want to practise first? Read our <a href="blog-7-tips-to-win.html">7 tips to win more games</a>.</span><span class="nl">Verloren van een baas? Je mag het meteen opnieuw proberen, zo vaak als je wilt. Eerst oefenen? Lees onze <a href="blog-7-tips-to-win.html">7 tips om vaker te winnen</a>.</span></p>
+        <p><span class="en">Lost to a boss? You can try again right away, as often as you like. Want to practise first? Read our <a href="blog-7-tips-to-win.html">7 tips to win more games</a>.</span></p>
       </div>
     </article>
     <div class="more">
-      <a class="back" href="blog.html"><span class="en">← All posts</span><span class="nl">← Alle blogs</span></a>
+      <a class="back" href="blog.html"><span class="en">← All posts</span></a>
       <a class="post" href="blog-chaos-mode-guide.html"><div class="cover"><span class="bc"><img src="img/cards/bomb.webp" alt=""><small>POWER</small></span><span class="bc"><img src="img/cards/joker.webp" alt=""></span><span class="bc"><img src="img/cards/magnet.webp" alt=""><small>POWER</small></span><span class="bc"><img src="img/cards/bomb.webp" alt=""><small>POWER</small></span></div>
-        <div class="txt"><span class="meta"><span class="en">25 December 2026</span><span class="nl">25 december 2026</span> · <span class="en">4 min read</span><span class="nl">4 min lezen</span></span>
-        <h3><span class="en">Chaos mode: how to survive 6 Bombs and 8 Jokers</span><span class="nl">Chaos-modus: zo overleef je 6 Bommen en 8 Jokers</span></h3>
-        <p><span class="en">Chaos plays with a different deck. The numbers behind it, and five habits that keep your pawns on the board.</span><span class="nl">In Chaos speel je met een andere stapel. De cijfers erachter, en vijf gewoontes die je pionnen op het bord houden.</span></p>
-        <span class="go"><span class="en">Read on →</span><span class="nl">Lees verder →</span></span></div></a>
+        <div class="txt"><span class="meta"><span class="en">25 December 2026</span> · <span class="en">4 min read</span></span>
+        <h3><span class="en">Chaos mode: how to survive 6 Bombs and 8 Jokers</span></h3>
+        <p><span class="en">Chaos plays with a different deck. The numbers behind it, and five habits that keep your pawns on the board.</span></p>
+        <span class="go"><span class="en">Read on →</span></span></div></a>
     </div>
   </section>
 </main>
@@ -121,30 +127,30 @@
   <div class="foot-grid">
     <div class="foot-brand">
       <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
-      <p><span class="en">Race your pawns home with cards instead of dice.</span><span class="nl">Race je pionnen naar huis met kaarten in plaats van een dobbelsteen.</span></p>
+      <p><span class="en">Race your pawns home with cards instead of dice.</span></p>
     </div>
     <div>
-      <h4><span class="en">Game</span><span class="nl">Spel</span></h4>
-      <a href="how-to-play.html"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-      <a href="cards.html"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-      <a href="modes.html"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-      <a href="collect.html"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
+      <h4><span class="en">Game</span></h4>
+      <a href="how-to-play.html"><span class="en">How to play</span></a>
+      <a href="cards.html"><span class="en">Cards</span></a>
+      <a href="modes.html"><span class="en">Game modes</span></a>
+      <a href="collect.html"><span class="en">Ranks &amp; skins</span></a>
     </div>
     <div>
-      <h4><span class="en">More</span><span class="nl">Meer</span></h4>
-      <a href="video.html"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-      <a href="news.html"><span class="en">News</span><span class="nl">Nieuws</span></a>
+      <h4><span class="en">More</span></h4>
+      <a href="video.html"><span class="en">Videos</span></a>
+      <a href="news.html"><span class="en">News</span></a>
       <a href="blog.html">Blog</a>
       <a href="faq.html">FAQ</a>
-      <a href="press.html"><span class="en">Press kit</span><span class="nl">Pers</span></a>
+      <a href="press.html"><span class="en">Press kit</span></a>
       <a href="https://www.youtube.com/@Tumblepawns" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.facebook.com/profile.php?id=61597657452465" target="_blank" rel="noopener">Facebook</a>
       <a href="contact.html">Contact</a>
     </div>
     <div>
-      <h4><span class="en">Legal</span><span class="nl">Juridisch</span></h4>
+      <h4><span class="en">Legal</span></h4>
       <a href="privacy.html">Privacy</a>
-      <a href="terms.html"><span class="en">Terms</span><span class="nl">Voorwaarden</span></a>
+      <a href="terms.html"><span class="en">Terms</span></a>
     </div>
   </div>
   <div class="small">© 2026 Grounded Studio</div>

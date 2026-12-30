@@ -20,15 +20,21 @@
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/Baloo2.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261230a">
+<link rel="stylesheet" href="site.css?v=20261230b">
 <script>
-  (function () {
-    var l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
-    document.documentElement.lang = l;
+  (function () {   // Dutch visitors get the Dutch pages, until they choose a language themselves
+    var here = document.documentElement.lang, want = null;
+    try { want = localStorage.getItem("lang"); } catch (e) {}
+    if (!want) want = (navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : here;
+    if (want === "nl" && here === "en") location.replace("/nl" + location.pathname + location.search + location.hash);
   })();
 </script>
-<script src="site.js?v=20261228a" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Push your luck: what the numbers say", "description": "We counted the whole deck. When a second card pays off, when it only costs you a turn, and how often a rival can really hit you.", "url": "https://tumblepawns.com/blog-push-your-luck-odds.html", "image": "https://tumblepawns.com/img/og.png", "datePublished": "2026-12-29", "inLanguage": ["en", "nl"], "author": {"@type": "Organization", "@id": "https://tumblepawns.com/#studio", "name": "Grounded Studio", "url": "https://grounded-studio.app/", "email": "contact@grounded-studio.app"}, "publisher": {"@type": "Organization", "@id": "https://tumblepawns.com/#studio", "name": "Grounded Studio", "url": "https://grounded-studio.app/", "email": "contact@grounded-studio.app"}}</script>
+<script src="site.js?v=20261230b" defer></script>
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="en" href="https://tumblepawns.com/blog-push-your-luck-odds.html">
+<link rel="alternate" hreflang="nl" href="https://tumblepawns.com/nl/blog-push-your-luck-odds.html">
+<link rel="alternate" hreflang="x-default" href="https://tumblepawns.com/blog-push-your-luck-odds.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Push your luck: what the numbers say", "description": "We counted the whole deck. When a second card pays off, when it only costs you a turn, and how often a rival can really hit you.", "url": "https://tumblepawns.com/blog-push-your-luck-odds.html", "image": "https://tumblepawns.com/img/og.png", "datePublished": "2026-12-29", "inLanguage": "en", "author": {"@type": "Organization", "@id": "https://tumblepawns.com/#studio", "name": "Grounded Studio", "url": "https://grounded-studio.app/", "email": "contact@grounded-studio.app"}, "publisher": {"@type": "Organization", "@id": "https://tumblepawns.com/#studio", "name": "Grounded Studio", "url": "https://grounded-studio.app/", "email": "contact@grounded-studio.app"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tumblepawns.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://tumblepawns.com/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Push your luck: what the numbers say", "item": "https://tumblepawns.com/blog-push-your-luck-odds.html"}]}</script>
 </head>
 <body data-page="blog-push-your-luck-odds">
@@ -36,15 +42,15 @@
 <header class="bar">
   <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
   <nav class="links" id="menu" aria-label="Main">
-    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-    <a href="cards.html" data-p="cards"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-    <a href="modes.html" data-p="modes"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
-    <a href="video.html" data-p="video"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-    <a href="news.html" data-p="news"><span class="en">News</span><span class="nl">Nieuws</span></a>
+    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span></a>
+    <a href="cards.html" data-p="cards"><span class="en">Cards</span></a>
+    <a href="modes.html" data-p="modes"><span class="en">Game modes</span></a>
+    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span></a>
+    <a href="video.html" data-p="video"><span class="en">Videos</span></a>
+    <a href="news.html" data-p="news"><span class="en">News</span></a>
     <a href="blog.html" data-p="blog">Blog</a>
     <a href="faq.html" data-p="faq">FAQ</a>
-    <a class="menu-play" href="/#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
+    <a class="menu-play" href="/#get"><span class="en">Get the game</span></a>
   </nav>
   <div class="bar-right">
     <span class="lang" role="group" aria-label="Language">
@@ -55,66 +61,66 @@
     </button>
   </div>
 </header>
-<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/"><span class="en">Home</span><span class="nl">Home</span></a></li><li><a href="blog.html"><span class="en">Blog</span><span class="nl">Blog</span></a></li><li aria-current="page"><span class="en">Push your luck: what the numbers say</span><span class="nl">Doorpakken: wat zeggen de cijfers?</span></li></ol></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="blog.html">Blog</a></li><li aria-current="page">Push your luck: what the numbers say</li></ol></nav>
 <main>
   <div class="page-head">
-    <span class="chip crumb"><span class="en">29 December 2026</span><span class="nl">29 december 2026</span> · <span class="en">5 min read</span><span class="nl">5 min lezen</span></span>
-    <h1 class="post-title"><span class="en">Push your luck: what the numbers say</span><span class="nl">Doorpakken: wat zeggen de cijfers?</span></h1>
+    <span class="chip crumb"><span class="en">29 December 2026</span> · <span class="en">5 min read</span></span>
+    <h1 class="post-title"><span class="en">Push your luck: what the numbers say</span></h1>
   </div>
 
   <section>
     <article class="article">
       <div class="cover gold"><span class="bc"><img src="img/cards/n3.webp" alt=""><b>1</b></span><span class="bc"><img src="img/cards/n3.webp" alt=""><b>3</b></span><span class="bc"><img src="img/cards/joker.webp" alt=""></span><span class="bc"><img src="img/cards/n5.webp" alt=""><b>5</b></span></div>
       <div class="body">
-        <p class="lead"><span class="en">You draw a 2. Do you walk two steps, or do you draw a second card and hope it matches? It feels like a guess, but a deck of cards can be counted. So we did.</span><span class="nl">Je pakt een 2. Loop je twee stappen, of pak je een tweede kaart en hoop je dat hij past? Het voelt als gokken, maar een stapel kaarten kun je tellen. Dus dat hebben we gedaan.</span></p>
+        <p class="lead"><span class="en">You draw a 2. Do you walk two steps, or do you draw a second card and hope it matches? It feels like a guess, but a deck of cards can be counted. So we did.</span></p>
 
-        <h2><span class="en">How often does a second card match?</span><span class="nl">Hoe vaak past een tweede kaart?</span></h2>
-        <p><span class="en">You can push after a number card. The second card has to have the same colour or the same number, and a Joker always matches. In a full, normal deck that is the case for 26 or 27 of the 73 cards that are left.</span><span class="nl">Doorpakken kan na een getalkaart. De tweede kaart moet dezelfde kleur of hetzelfde getal hebben, en een Joker past altijd. In een volle, normale stapel geldt dat voor 26 of 27 van de 73 kaarten die over zijn.</span></p>
+        <h2><span class="en">How often does a second card match?</span></h2>
+        <p><span class="en">You can push after a number card. The second card has to have the same colour or the same number, and a Joker always matches. In a full, normal deck that is the case for 26 or 27 of the 73 cards that are left.</span></p>
         <div class="numbers">
-          <div><b>36%</b><span class="en">of second cards match</span><span class="nl">van de tweede kaarten past</span></div>
-          <div><b>64%</b><span class="en">of the time you lose your turn</span><span class="nl">van de keren ben je je beurt kwijt</span></div>
-          <div><b>38%</b><span class="en">matches in Chaos</span><span class="nl">past in Chaos</span></div>
+          <div><b>36%</b><span class="en">of second cards match</span></div>
+          <div><b>64%</b><span class="en">of the time you lose your turn</span></div>
+          <div><b>38%</b><span class="en">matches in Chaos</span></div>
         </div>
 
-        <h2><span class="en">Is it worth it?</span><span class="nl">Loont het?</span></h2>
-        <p><span class="en">If the cards match, you add them up. A Joker counts as 6, and a special card in the right colour counts as 4. Put all the hits and misses together, and this is what a push gives you on average:</span><span class="nl">Passen de kaarten, dan tel je ze op. Een Joker telt als 6, en een speciale kaart in de goede kleur als 4. Tel je alle treffers en missers bij elkaar, dan levert doorpakken gemiddeld dit op:</span></p>
+        <h2><span class="en">Is it worth it?</span></h2>
+        <p><span class="en">If the cards match, you add them up. A Joker counts as 6, and a special card in the right colour counts as 4. Put all the hits and misses together, and this is what a push gives you on average:</span></p>
         <ul>
-          <li><span class="en"><b>You drew a 1:</b> pushing gives 1.6 steps on average. Better than 1.</span><span class="nl"><b>Je pakte een 1:</b> doorpakken geeft gemiddeld 1,6 stappen. Beter dan 1.</span></li>
-          <li><span class="en"><b>You drew a 2:</b> 2.1 steps. As good as equal.</span><span class="nl"><b>Je pakte een 2:</b> 2,1 stappen. Zo goed als gelijk.</span></li>
-          <li><span class="en"><b>You drew a 3:</b> 2.5 steps. Walking is better.</span><span class="nl"><b>Je pakte een 3:</b> 2,5 stappen. Lopen is beter.</span></li>
-          <li><span class="en"><b>You drew a 4, 5 or 6:</b> 2.9, 3.4 and 3.8 steps. Just walk.</span><span class="nl"><b>Je pakte een 4, 5 of 6:</b> 2,9, 3,4 en 3,8 stappen. Gewoon lopen.</span></li>
+          <li><span class="en"><b>You drew a 1:</b> pushing gives 1.6 steps on average. Better than 1.</span></li>
+          <li><span class="en"><b>You drew a 2:</b> 2.1 steps. As good as equal.</span></li>
+          <li><span class="en"><b>You drew a 3:</b> 2.5 steps. Walking is better.</span></li>
+          <li><span class="en"><b>You drew a 4, 5 or 6:</b> 2.9, 3.4 and 3.8 steps. Just walk.</span></li>
         </ul>
-        <p><span class="en">So the simple rule is: push with a 1, choose for yourself with a 2, and play the rest. Unless your card is of no use to you, because then you have nothing to lose.</span><span class="nl">De simpele regel is dus: pak door bij een 1, kies zelf bij een 2, en speel de rest. Behalve als je niets aan je kaart hebt, want dan heb je niets te verliezen.</span></p>
-        <img class="shot phone en" src="img/phone-keep-en.webp?v=4" width="600" height="1252" loading="lazy" alt="A turn in the game, with the buttons to push your luck or keep the card"><img class="shot phone nl" src="img/phone-keep-nl.webp?v=4" width="600" height="1252" loading="lazy" alt="Een beurt in het spel, met de knoppen om door te pakken of de kaart te bewaren">
+        <p><span class="en">So the simple rule is: push with a 1, choose for yourself with a 2, and play the rest. Unless your card is of no use to you, because then you have nothing to lose.</span></p>
+        <img class="shot phone en" src="img/phone-keep-en.webp?v=4" width="600" height="1252" loading="lazy" alt="A turn in the game, with the buttons to push your luck or keep the card">
 
-        <h2><span class="en">Two times not to push</span><span class="nl">Twee keer beter van niet</span></h2>
+        <h2><span class="en">Two times not to push</span></h2>
         <ul>
-          <li><span class="en"><b>A card in your own colour.</b> Played on its own it gives you another turn. If you push, that bonus is gone, even when the cards match.</span><span class="nl"><b>Een kaart in je eigen kleur.</b> Los gespeeld geeft hij je nog een beurt. Pak je door, dan is die bonus weg, ook als de kaarten passen.</span></li>
-          <li><span class="en"><b>A 6 when you want to bring in a new pawn.</b> Two cards added up never bring a pawn onto the board.</span><span class="nl"><b>Een 6 als je een nieuwe pion wilt inzetten.</b> Twee kaarten bij elkaar opgeteld brengen nooit een pion op het bord.</span></li>
+          <li><span class="en"><b>A card in your own colour.</b> Played on its own it gives you another turn. If you push, that bonus is gone, even when the cards match.</span></li>
+          <li><span class="en"><b>A 6 when you want to bring in a new pawn.</b> Two cards added up never bring a pawn onto the board.</span></li>
         </ul>
 
-        <h2><span class="en">Distance counts, not only steps</span><span class="nl">Het gaat niet alleen om stappen</span></h2>
-        <p><span class="en">Averages don't know where your pawns are. Is a rival standing exactly 4 squares ahead of you? Then an ordinary 4 is worth much more than the average says. And if you are far behind with one turn left to change things, a big jump that works one in three times can be the right choice.</span><span class="nl">Een gemiddelde weet niet waar je pionnen staan. Staat er een tegenstander precies 4 vakjes voor je? Dan is een gewone 4 veel meer waard dan het gemiddelde zegt. En sta je ver achter met nog één beurt om het te keren, dan kan een grote sprong die één op de drie keer lukt de goede keuze zijn.</span></p>
+        <h2><span class="en">Distance counts, not only steps</span></h2>
+        <p><span class="en">Averages don't know where your pawns are. Is a rival standing exactly 4 squares ahead of you? Then an ordinary 4 is worth much more than the average says. And if you are far behind with one turn left to change things, a big jump that works one in three times can be the right choice.</span></p>
 
-        <h2><span class="en">How often can they hit you?</span><span class="nl">Hoe vaak kunnen ze jou slaan?</span></h2>
-        <p><span class="en">Say one rival pawn stands 1 to 6 squares behind you. Which cards can hit you straight away? The 8 cards with that number and the 4 Jokers. That is 12 of the 74 cards.</span><span class="nl">Stel dat er één pion van een tegenstander 1 tot 6 vakjes achter je staat. Met welke kaarten kan die je meteen slaan? De 8 kaarten met dat getal en de 4 Jokers. Dat zijn 12 van de 74 kaarten.</span></p>
+        <h2><span class="en">How often can they hit you?</span></h2>
+        <p><span class="en">Say one rival pawn stands 1 to 6 squares behind you. Which cards can hit you straight away? The 8 cards with that number and the 4 Jokers. That is 12 of the 74 cards.</span></p>
         <div class="numbers">
-          <div><b>16%</b><span class="en">with one rival behind you</span><span class="nl">met één tegenstander achter je</span></div>
-          <div><b>27%</b><span class="en">with two, at different distances</span><span class="nl">met twee, op verschillende afstanden</span></div>
-          <div><b>11%</b><span class="en">with a rival 3 squares ahead: 3 back and the Joker</span><span class="nl">met een tegenstander 3 vakjes voor je: 3 terug en de Joker</span></div>
+          <div><b>16%</b><span class="en">with one rival behind you</span></div>
+          <div><b>27%</b><span class="en">with two, at different distances</span></div>
+          <div><b>11%</b><span class="en">with a rival 3 squares ahead: 3 back and the Joker</span></div>
         </div>
-        <p><span class="en">It makes no difference whether that pawn is 1 square behind you or 5: the chance is the same. The number of rivals behind you is what counts. Is there more than one? Move on, or go and stand on a blue shield square.</span><span class="nl">Of die pion nu 1 of 5 vakjes achter je staat, maakt niet uit: de kans is even groot. Het gaat om hoeveel tegenstanders er achter je staan. Is het er meer dan één? Loop dan door, of ga op een blauw schildvak staan.</span></p>
-        <p class="tip">💡 <span class="en">These numbers are for a full deck. Cards that have been played stay away until the pile is empty. If you have seen three Jokers go by, both your push and your rival's hit get a little less likely.</span><span class="nl">Deze cijfers gelden voor een volle stapel. Gespeelde kaarten blijven weg tot de stapel op is. Heb je al drie Jokers voorbij zien komen, dan wordt de kans op een passende kaart kleiner, en de kans dat je geslagen wordt ook.</span></p>
-        <p><span class="en">Want more? Read our <a href="blog-7-tips-to-win.html">7 tips to win more games</a> or look at <a href="cards.html">all the cards</a>.</span><span class="nl">Meer weten? Lees onze <a href="blog-7-tips-to-win.html">7 tips om vaker te winnen</a> of bekijk <a href="cards.html">alle kaarten</a>.</span></p>
+        <p><span class="en">It makes no difference whether that pawn is 1 square behind you or 5: the chance is the same. The number of rivals behind you is what counts. Is there more than one? Move on, or go and stand on a blue shield square.</span></p>
+        <p class="tip">💡 <span class="en">These numbers are for a full deck. Cards that have been played stay away until the pile is empty. If you have seen three Jokers go by, both your push and your rival's hit get a little less likely.</span></p>
+        <p><span class="en">Want more? Read our <a href="blog-7-tips-to-win.html">7 tips to win more games</a> or look at <a href="cards.html">all the cards</a>.</span></p>
       </div>
     </article>
     <div class="more">
-      <a class="back" href="blog.html"><span class="en">← All posts</span><span class="nl">← Alle blogs</span></a>
+      <a class="back" href="blog.html"><span class="en">← All posts</span></a>
       <a class="post" href="blog-world-tour-last-bosses.html"><div class="cover gold"><span class="bc"><img src="img/cards/swap.webp" alt=""></span><span class="bc"><img src="img/cards/n6.webp" alt=""><b>6</b></span><span class="bc"><img src="img/cards/magnet.webp" alt=""><small>POWER</small></span><span class="bc"><img src="img/cards/n2.webp" alt=""><b>2</b></span></div>
-        <div class="txt"><span class="meta"><span class="en">29 December 2026</span><span class="nl">29 december 2026</span> · <span class="en">5 min read</span><span class="nl">5 min lezen</span></span>
-        <h3><span class="en">Rio, Cairo and New York: how to beat the last three bosses</span><span class="nl">Rio, Caïro en New York: zo versla je de laatste drie bazen</span></h3>
-        <p><span class="en">Samba Rosa, Pharaoh Cheops and Broadway Bella each have their own city rule. How to use it before they do.</span><span class="nl">Samba-Rosa, Farao Cheops en Broadway-Bella hebben elk hun eigen stadsregel. Zo gebruik je die voordat zij het doen.</span></p>
-        <span class="go"><span class="en">Read on →</span><span class="nl">Lees verder →</span></span></div></a>
+        <div class="txt"><span class="meta"><span class="en">29 December 2026</span> · <span class="en">5 min read</span></span>
+        <h3><span class="en">Rio, Cairo and New York: how to beat the last three bosses</span></h3>
+        <p><span class="en">Samba Rosa, Pharaoh Cheops and Broadway Bella each have their own city rule. How to use it before they do.</span></p>
+        <span class="go"><span class="en">Read on →</span></span></div></a>
     </div>
   </section>
 </main>
@@ -123,30 +129,30 @@
   <div class="foot-grid">
     <div class="foot-brand">
       <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
-      <p><span class="en">Race your pawns home with cards instead of dice.</span><span class="nl">Race je pionnen naar huis met kaarten in plaats van een dobbelsteen.</span></p>
+      <p><span class="en">Race your pawns home with cards instead of dice.</span></p>
     </div>
     <div>
-      <h4><span class="en">Game</span><span class="nl">Spel</span></h4>
-      <a href="how-to-play.html"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-      <a href="cards.html"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-      <a href="modes.html"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-      <a href="collect.html"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
+      <h4><span class="en">Game</span></h4>
+      <a href="how-to-play.html"><span class="en">How to play</span></a>
+      <a href="cards.html"><span class="en">Cards</span></a>
+      <a href="modes.html"><span class="en">Game modes</span></a>
+      <a href="collect.html"><span class="en">Ranks &amp; skins</span></a>
     </div>
     <div>
-      <h4><span class="en">More</span><span class="nl">Meer</span></h4>
-      <a href="video.html"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-      <a href="news.html"><span class="en">News</span><span class="nl">Nieuws</span></a>
+      <h4><span class="en">More</span></h4>
+      <a href="video.html"><span class="en">Videos</span></a>
+      <a href="news.html"><span class="en">News</span></a>
       <a href="blog.html">Blog</a>
       <a href="faq.html">FAQ</a>
-      <a href="press.html"><span class="en">Press kit</span><span class="nl">Pers</span></a>
+      <a href="press.html"><span class="en">Press kit</span></a>
       <a href="https://www.youtube.com/@Tumblepawns" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.facebook.com/profile.php?id=61597657452465" target="_blank" rel="noopener">Facebook</a>
       <a href="contact.html">Contact</a>
     </div>
     <div>
-      <h4><span class="en">Legal</span><span class="nl">Juridisch</span></h4>
+      <h4><span class="en">Legal</span></h4>
       <a href="privacy.html">Privacy</a>
-      <a href="terms.html"><span class="en">Terms</span><span class="nl">Voorwaarden</span></a>
+      <a href="terms.html"><span class="en">Terms</span></a>
     </div>
   </div>
   <div class="small">© 2026 Grounded Studio</div>

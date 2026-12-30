@@ -20,14 +20,20 @@
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/Baloo2.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261230a">
+<link rel="stylesheet" href="site.css?v=20261230b">
 <script>
-  (function () {
-    var l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
-    document.documentElement.lang = l;
+  (function () {   // Dutch visitors get the Dutch pages, until they choose a language themselves
+    var here = document.documentElement.lang, want = null;
+    try { want = localStorage.getItem("lang"); } catch (e) {}
+    if (!want) want = (navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : here;
+    if (want === "nl" && here === "en") location.replace("/nl" + location.pathname + location.search + location.hash);
   })();
 </script>
-<script src="site.js?v=20261228a" defer></script>
+<script src="site.js?v=20261230b" defer></script>
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="en" href="https://tumblepawns.com/collect.html">
+<link rel="alternate" hreflang="nl" href="https://tumblepawns.com/nl/collect.html">
+<link rel="alternate" hreflang="x-default" href="https://tumblepawns.com/collect.html">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tumblepawns.com/"}, {"@type": "ListItem", "position": 2, "name": "Ranks & skins", "item": "https://tumblepawns.com/collect.html"}]}</script>
 </head>
 <body data-page="collect">
@@ -35,15 +41,15 @@
 <header class="bar">
   <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
   <nav class="links" id="menu" aria-label="Main">
-    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-    <a href="cards.html" data-p="cards"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-    <a href="modes.html" data-p="modes"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
-    <a href="video.html" data-p="video"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-    <a href="news.html" data-p="news"><span class="en">News</span><span class="nl">Nieuws</span></a>
+    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span></a>
+    <a href="cards.html" data-p="cards"><span class="en">Cards</span></a>
+    <a href="modes.html" data-p="modes"><span class="en">Game modes</span></a>
+    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span></a>
+    <a href="video.html" data-p="video"><span class="en">Videos</span></a>
+    <a href="news.html" data-p="news"><span class="en">News</span></a>
     <a href="blog.html" data-p="blog">Blog</a>
     <a href="faq.html" data-p="faq">FAQ</a>
-    <a class="menu-play" href="/#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
+    <a class="menu-play" href="/#get"><span class="en">Get the game</span></a>
   </nav>
   <div class="bar-right">
     <span class="lang" role="group" aria-label="Language">
@@ -54,24 +60,24 @@
     </button>
   </div>
 </header>
-<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/"><span class="en">Home</span><span class="nl">Home</span></a></li><li aria-current="page"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></li></ol></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Ranks &amp; skins</li></ol></nav>
 <main>
   <div class="page-head">
-    <span class="chip crumb">👑 <span class="en">Progress</span><span class="nl">Voortgang</span></span>
-    <h1><span class="en">Ranks &amp; <em>skins</em></span><span class="nl">Rangen &amp; <em>skins</em></span></h1>
-    <p><span class="en">Every game counts. Earn XP, climb the ranks, collect coins and make the game your own.</span><span class="nl">Elk potje telt. Verdien XP, klim in rang, verzamel munten en maak de game helemaal van jou.</span></p>
+    <span class="chip crumb">👑 <span class="en">Progress</span></span>
+    <h1><span class="en">Ranks &amp; <em>skins</em></span></h1>
+    <p><span class="en">Every game counts. Earn XP, climb the ranks, collect coins and make the game your own.</span></p>
   </div>
 
   <section>
-    <h2 class="section-title"><span class="en">From Bronze to Legend</span><span class="nl">Van Brons naar Legende</span></h2>
+    <h2 class="section-title"><span class="en">From Bronze to Legend</span></h2>
     <div class="ranks">
-      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#d0844a" stroke="#8a4f22" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Bronze</span><span class="nl">Brons</span></b><span>level 1</span></div>
-      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#a9bdd3" stroke="#5f7590" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Silver</span><span class="nl">Zilver</span></b><span>level 4</span></div>
-      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#ffc21a" stroke="#b27400" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Gold</span><span class="nl">Goud</span></b><span>level 8</span></div>
-      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#33d0c0" stroke="#137d74" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Platinum</span><span class="nl">Platina</span></b><span>level 13</span></div>
-      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#5aa8ff" stroke="#1c5cc0" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Diamond</span><span class="nl">Diamant</span></b><span>level 19</span></div>
-      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#a777ff" stroke="#5a35c4" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Master</span><span class="nl">Meester</span></b><span>level 26</span></div>
-      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#ff4f7b" stroke="#a8173f" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Legend</span><span class="nl">Legende</span></b><span>level 35</span></div>
+      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#d0844a" stroke="#8a4f22" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Bronze</span></b><span>level 1</span></div>
+      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#a9bdd3" stroke="#5f7590" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Silver</span></b><span>level 4</span></div>
+      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#ffc21a" stroke="#b27400" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Gold</span></b><span>level 8</span></div>
+      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#33d0c0" stroke="#137d74" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Platinum</span></b><span>level 13</span></div>
+      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#5aa8ff" stroke="#1c5cc0" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Diamond</span></b><span>level 19</span></div>
+      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#a777ff" stroke="#5a35c4" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Master</span></b><span>level 26</span></div>
+      <div class="rank"><svg viewBox="0 0 64 72"><path d="M32 3 58 12v20c0 17-11 30-26 37C17 62 6 49 6 32V12z" fill="#ff4f7b" stroke="#a8173f" stroke-width="4"/><path d="M32 12 49 18v14c0 11-7 20-17 25-10-5-17-14-17-25V18z" fill="#fff" opacity=".22"/></svg><b><span class="en">Legend</span></b><span>level 35</span></div>
     </div>
   </section>
 
@@ -79,131 +85,131 @@
     <div class="panel">
       <div class="two">
         <div>
-          <h2><span class="en">How you earn XP</span><span class="nl">Zo verdien je XP</span></h2>
+          <h2><span class="en">How you earn XP</span></h2>
           <ul>
-            <li><span class="en"><b>60 XP</b> for a win, <b>20 XP</b> for every other game</span><span class="nl"><b>60 XP</b> voor een winst, <b>20 XP</b> voor elk ander potje</span></li>
-            <li><span class="en"><b>+5 XP</b> for every pawn you knock back and every pawn you bring home</span><span class="nl"><b>+5 XP</b> voor elke pion die je terugslaat en elke pion die je thuisbrengt</span></li>
-            <li><span class="en"><b>+30 XP</b> bonus when you win a world tour game</span><span class="nl"><b>+30 XP</b> bonus als je een potje in de wereldtour wint</span></li>
-            <li><span class="en">Daily challenge: <b>20 XP + 15 per star</b></span><span class="nl">Dagelijkse uitdaging: <b>20 XP + 15 per ster</b></span></li>
+            <li><span class="en"><b>60 XP</b> for a win, <b>20 XP</b> for every other game</span></li>
+            <li><span class="en"><b>+5 XP</b> for every pawn you knock back and every pawn you bring home</span></li>
+            <li><span class="en"><b>+30 XP</b> bonus when you win a world tour game</span></li>
+            <li><span class="en">Daily challenge: <b>20 XP + 15 per star</b></span></li>
           </ul>
-          <p><span class="en">Your rank shows on your profile card, next to the name you chose. Tap it to see your stats: games, wins, hits, best streak and more.</span><span class="nl">Je rang staat op je profielkaart, naast de naam die je koos. Tik erop voor je statistieken: potjes, winst, slagen, beste reeks en meer.</span></p>
+          <p><span class="en">Your rank shows on your profile card, next to the name you chose. Tap it to see your stats: games, wins, hits, best streak and more.</span></p>
         </div>
-        <img class="shot phone en" src="img/phone-prof-en.webp?v=4" width="600" height="1252" loading="lazy" alt="Profile and rank"><img class="shot phone nl" src="img/phone-prof-nl.webp?v=4" width="600" height="1252" loading="lazy" alt="Profiel en rang">
+        <img class="shot phone en" src="img/phone-prof-en.webp?v=4" width="600" height="1252" loading="lazy" alt="Profile and rank">
       </div>
     </div>
 
     <div class="panel" id="leaderboards">
       <div class="two rev">
         <div>
-          <span class="new"><span class="en">New</span><span class="nl">Nieuw</span></span>
-          <h2><span class="en">World leaderboards</span><span class="nl">Wereldranglijsten</span></h2>
-          <p><span class="en">Where do you stand in the world? Tap the podium in the main menu.</span><span class="nl">Waar sta jij in de wereld? Tik op het podium in het hoofdmenu.</span></p>
+          <span class="new"><span class="en">New</span></span>
+          <h2><span class="en">World leaderboards</span></h2>
+          <p><span class="en">Where do you stand in the world? Tap the podium in the main menu.</span></p>
           <ul>
-            <li><span class="en"><b>Most XP</b>: the biggest players of all time</span><span class="nl"><b>Meeste XP</b>: de grootste spelers aller tijden</span></li>
-            <li><span class="en"><b>Streak this week</b>: a fresh chance every week</span><span class="nl"><b>Reeks deze week</b>: elke week een nieuwe kans</span></li>
-            <li><span class="en"><b>Best streak ever</b>: the most wins in a row</span><span class="nl"><b>Beste reeks ooit</b>: de meeste keren op rij gewonnen</span></li>
+            <li><span class="en"><b>Most XP</b>: the biggest players of all time</span></li>
+            <li><span class="en"><b>Streak this week</b>: a fresh chance every week</span></li>
+            <li><span class="en"><b>Best streak ever</b>: the most wins in a row</span></li>
           </ul>
-          <p><span class="en">Leaderboards run through Google Play Games and are optional. Coins are never on a leaderboard, so nobody can buy their way to the top.</span><span class="nl">De ranglijsten lopen via Google Play Games en zijn vrijwillig. Munten staan nooit op een ranglijst, dus niemand kan zich naar de top kopen.</span></p>
+          <p><span class="en">Leaderboards run through Google Play Games and are optional. Coins are never on a leaderboard, so nobody can buy their way to the top.</span></p>
         </div>
-        <div><img class="shot phone en" src="img/phone-ranks-en.webp?v=4" width="600" height="1252" loading="lazy" alt="World leaderboard"><img class="shot phone nl" src="img/phone-ranks-nl.webp?v=4" width="600" height="1252" loading="lazy" alt="Wereldranglijst"></div>
+        <div><img class="shot phone en" src="img/phone-ranks-en.webp?v=4" width="600" height="1252" loading="lazy" alt="World leaderboard"></div>
       </div>
     </div>
 
     <div class="panel">
-      <h2><span class="en">Achievements</span><span class="nl">Prestaties</span></h2>
-      <p><span class="en">14 achievements with a bronze, silver or gold medal and a coin reward. You can also collect them in Google Play Games. A few of them:</span><span class="nl">14 prestaties met een bronzen, zilveren of gouden medaille en een muntenbeloning. Je verzamelt ze ook in Google Play Games. Een paar daarvan:</span></p>
+      <h2><span class="en">Achievements</span></h2>
+      <p><span class="en">14 achievements with a bronze, silver or gold medal and a coin reward. You can also collect them in Google Play Games. A few of them:</span></p>
       <div class="legend">
-        <div class="sq"><i style="background:#3fd96b">🏁</i><div><b><span class="en">First win</span><span class="nl">Eerste winst</span></b><span><span class="en">Win a game</span><span class="nl">Win een potje</span> · <i class="coin"></i>75</span></div></div>
-        <div class="sq"><i style="background:#ff5468">💥</i><div><b><span class="en">Bumper car</span><span class="nl">Botsauto</span></b><span><span class="en">Knock back 10 pawns</span><span class="nl">Sla 10 pionnen terug</span> · <i class="coin"></i>100</span></div></div>
-        <div class="sq"><i style="background:#ffae2b">🔥</i><div><b><span class="en">On a roll</span><span class="nl">Op dreef</span></b><span><span class="en">Win 3 games in a row</span><span class="nl">Win 3 potjes op rij</span> · <i class="coin"></i>200</span></div></div>
-        <div class="sq"><i style="background:#9b6bff">🌍</i><div><b><span class="en">Globetrotter</span><span class="nl">Wereldreiziger</span></b><span><span class="en">Conquer every city</span><span class="nl">Verover alle steden</span> · <i class="coin"></i>300</span></div></div>
-        <div class="sq"><i style="background:#3aa5ff">📅</i><div><b><span class="en">Every day</span><span class="nl">Elke dag raak</span></b><span><span class="en">7-day challenge streak</span><span class="nl">7 dagen uitdaging op rij</span> · <i class="coin"></i>300</span></div></div>
-        <div class="sq"><i style="background:#1d3557">🏆</i><div><b><span class="en">Champion</span><span class="nl">Kampioen</span></b><span><span class="en">Win 50 games</span><span class="nl">Win 50 potjes</span> · <i class="coin"></i>500</span></div></div>
+        <div class="sq"><i style="background:#3fd96b">🏁</i><div><b><span class="en">First win</span></b><span><span class="en">Win a game</span> · <i class="coin"></i>75</span></div></div>
+        <div class="sq"><i style="background:#ff5468">💥</i><div><b><span class="en">Bumper car</span></b><span><span class="en">Knock back 10 pawns</span> · <i class="coin"></i>100</span></div></div>
+        <div class="sq"><i style="background:#ffae2b">🔥</i><div><b><span class="en">On a roll</span></b><span><span class="en">Win 3 games in a row</span> · <i class="coin"></i>200</span></div></div>
+        <div class="sq"><i style="background:#9b6bff">🌍</i><div><b><span class="en">Globetrotter</span></b><span><span class="en">Conquer every city</span> · <i class="coin"></i>300</span></div></div>
+        <div class="sq"><i style="background:#3aa5ff">📅</i><div><b><span class="en">Every day</span></b><span><span class="en">7-day challenge streak</span> · <i class="coin"></i>300</span></div></div>
+        <div class="sq"><i style="background:#1d3557">🏆</i><div><b><span class="en">Champion</span></b><span><span class="en">Win 50 games</span> · <i class="coin"></i>500</span></div></div>
       </div>
     </div>
 
     <div class="panel">
-      <h2><span class="en">Your album</span><span class="nl">Je album</span></h2>
+      <h2><span class="en">Your album</span></h2>
       <p><span class="en">Next to your achievements (the trophy in the main menu) you'll find the album. Collect a stamp for every conquered city and every weekly event you win, and fill the pages with pawns, boards and card backs. A full page gets a golden frame.</span>
-         <span class="nl">Naast je prestaties (de trofee in het hoofdmenu) vind je het album. Verzamel een stempel voor elke veroverde stad en elk gewonnen weekevent, en vul de pagina's met pionnen, borden en kaartruggen. Een volle pagina krijgt een gouden rand.</span></p>
+         </p>
       <div class="legend">
-        <div class="sq"><i style="background:#5aa8ff">🌍</i><div><b><span class="en">World tour</span><span class="nl">Wereldtour</span></b><span><span class="en">6 city stamps</span><span class="nl">6 stadsstempels</span></span></div></div>
-        <div class="sq"><i style="background:#ff6fb0">🎉</i><div><b><span class="en">Weekly events</span><span class="nl">Weekevents</span></b><span><span class="en">6 event stamps</span><span class="nl">6 eventstempels</span></span></div></div>
-        <div class="sq"><i style="background:#ffae2b">♟</i><div><b><span class="en">Skins</span><span class="nl">Skins</span></b><span><span class="en">13 pawns, 6 boards, 6 card backs</span><span class="nl">13 pionnen, 6 borden, 6 kaartruggen</span></span></div></div>
+        <div class="sq"><i style="background:#5aa8ff">🌍</i><div><b><span class="en">World tour</span></b><span><span class="en">6 city stamps</span></span></div></div>
+        <div class="sq"><i style="background:#ff6fb0">🎉</i><div><b><span class="en">Weekly events</span></b><span><span class="en">6 event stamps</span></span></div></div>
+        <div class="sq"><i style="background:#ffae2b">♟</i><div><b><span class="en">Skins</span></b><span><span class="en">13 pawns, 6 boards, 6 card backs</span></span></div></div>
       </div>
     </div>
 
     <div class="panel" id="sets">
       <div class="two">
         <div>
-          <span class="new"><span class="en">New</span><span class="nl">Nieuw</span></span>
-          <h2><span class="en">Sets</span><span class="nl">Sets</span></h2>
-          <p><span class="en">A complete look in one go. Everything in a set is for show: nothing you can buy helps you win.</span><span class="nl">Een complete look in één keer. Alles in een set is alleen voor het mooi: niets wat je kunt kopen helpt je winnen.</span></p>
+          <span class="new"><span class="en">New</span></span>
+          <h2><span class="en">Sets</span></h2>
+          <p><span class="en">A complete look in one go. Everything in a set is for show: nothing you can buy helps you win.</span></p>
           <div class="setlist">
-            <div><img src="img/skins/pawn_pirate.webp" alt=""><p><b><span class="en">Pirate set</span><span class="nl">Piratenset</span></b><span class="en">Pirate pawns, the treasure map board, the pirate flag on your cards and a cannon shot when you hit someone.</span><span class="nl">Piraten als pionnen, de schatkaart als bord, de piratenvlag op je kaarten en een kanonschot als je iemand slaat.</span></p></div>
-            <div><img src="img/skins/pawn_wizard.webp" alt=""><p><b><span class="en">Starter set</span><span class="nl">Starterset</span></b><span class="en">Wizard pawns plus 1,500 coins to spend in the shop.</span><span class="nl">Tovenaars als pionnen, plus 1.500 munten voor in de winkel.</span></p></div>
-            <div><img src="img/skins/pawn_santa.webp" alt=""><p><b><span class="en">Christmas set: free</span><span class="nl">Kerstset: gratis</span></b><span class="en">A board with lights, Santa hats and festive cards. Pick it up between December 1 and January 6 and keep it forever.</span><span class="nl">Een bord met lampjes, kerstmutsen en feestelijke kaarten. Haal hem op tussen 1 december en 6 januari en hij blijft van jou.</span></p></div>
+            <div><img src="img/skins/pawn_pirate.webp" alt=""><p><b><span class="en">Pirate set</span></b><span class="en">Pirate pawns, the treasure map board, the pirate flag on your cards and a cannon shot when you hit someone.</span></p></div>
+            <div><img src="img/skins/pawn_wizard.webp" alt=""><p><b><span class="en">Starter set</span></b><span class="en">Wizard pawns plus 1,500 coins to spend in the shop.</span></p></div>
+            <div><img src="img/skins/pawn_santa.webp" alt=""><p><b><span class="en">Christmas set: free</span></b><span class="en">A board with lights, Santa hats and festive cards. Pick it up between December 1 and January 6 and keep it forever.</span></p></div>
           </div>
-          <p class="tip">🎁 <span class="en"><b>Not sure?</b> Play one full game with each paid set for free.</span><span class="nl"><b>Twijfel je?</b> Speel met elke betaalde set eerst één heel potje gratis.</span></p>
+          <p class="tip">🎁 <span class="en"><b>Not sure?</b> Play one full game with each paid set for free.</span></p>
         </div>
         <img class="shot phone" src="img/phone-try.webp?v=4" width="600" height="1252" loading="lazy" alt="Preview of the pirate set">
       </div>
     </div>
 
     <div class="panel">
-      <h2><span class="en">Pawn skins</span><span class="nl">Pionnen</span></h2>
-      <p><span class="en">16 pawns to choose from. The other players at the table join in with the same look, each in their own colour.</span><span class="nl">Kies uit 16 pionnen. De andere spelers aan tafel doen mee in dezelfde stijl, ieder in zijn eigen kleur.</span></p>
+      <h2><span class="en">Pawn skins</span></h2>
+      <p><span class="en">16 pawns to choose from. The other players at the table join in with the same look, each in their own colour.</span></p>
       <div class="skins five">
-        <div class="skin"><img src="img/skins/pawn_classic.webp" alt="" loading="lazy"><b><span class="en">Classic</span><span class="nl">Klassiek</span></b><span><span class="en">free</span><span class="nl">gratis</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_gem.webp" alt="" loading="lazy"><b><span class="en">Gem</span><span class="nl">Edelsteen</span></b><span><i class="coin"></i><span class="en">400</span><span class="nl">400</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_robot.webp" alt="" loading="lazy"><b><span class="en">Robot</span><span class="nl">Robot</span></b><span><i class="coin"></i><span class="en">600</span><span class="nl">600</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_king.webp" alt="" loading="lazy"><b><span class="en">King</span><span class="nl">Koning</span></b><span><i class="coin"></i><span class="en">800</span><span class="nl">800</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_ghost.webp" alt="" loading="lazy"><b><span class="en">Ghost</span><span class="nl">Spookje</span></b><span><i class="coin"></i><span class="en">1,000</span><span class="nl">1.000</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_cat.webp" alt="" loading="lazy"><b><span class="en">Cat</span><span class="nl">Kat</span></b><span><i class="coin"></i><span class="en">1,200</span><span class="nl">1.200</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_star.webp" alt="" loading="lazy"><b><span class="en">Star</span><span class="nl">Ster</span></b><span><i class="coin"></i><span class="en">1,500</span><span class="nl">1.500</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_duck.webp" alt="" loading="lazy"><b><span class="en">Duck</span><span class="nl">Eend</span></b><span><i class="coin"></i><span class="en">1,500</span><span class="nl">1.500</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_ninja.webp" alt="" loading="lazy"><b><span class="en">Ninja</span><span class="nl">Ninja</span></b><span><i class="coin"></i><span class="en">2,000</span><span class="nl">2.000</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_unicorn.webp" alt="" loading="lazy"><b><span class="en">Unicorn</span><span class="nl">Eenhoorn</span></b><span><i class="coin"></i><span class="en">2,500</span><span class="nl">2.500</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_dragon.webp" alt="" loading="lazy"><b><span class="en">Dragon</span><span class="nl">Draak</span></b><span><i class="coin"></i><span class="en">3,000</span><span class="nl">3.000</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_faces.webp" alt="" loading="lazy"><b><span class="en">Funny faces</span><span class="nl">Gezichtjes</span></b><span><i class="coin"></i><span class="en">3,500</span><span class="nl">3.500</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_gold.webp" alt="" loading="lazy"><b><span class="en">Golden pawn</span><span class="nl">Gouden pion</span></b><span><i class="coin"></i><span class="en">4,000</span><span class="nl">4.000</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_pirate.webp" alt="" loading="lazy"><b><span class="en">Pirate</span><span class="nl">Piraat</span></b><span><span class="en">Pirate set</span><span class="nl">Piratenset</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_wizard.webp" alt="" loading="lazy"><b><span class="en">Wizard</span><span class="nl">Tovenaar</span></b><span><span class="en">Starter set</span><span class="nl">Starterset</span></span></div>
-        <div class="skin"><img src="img/skins/pawn_santa.webp" alt="" loading="lazy"><b><span class="en">Santa hat</span><span class="nl">Kerstmuts</span></b><span><span class="en">Christmas set</span><span class="nl">Kerstset</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_classic.webp" alt="" loading="lazy"><b><span class="en">Classic</span></b><span><span class="en">free</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_gem.webp" alt="" loading="lazy"><b><span class="en">Gem</span></b><span><i class="coin"></i><span class="en">400</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_robot.webp" alt="" loading="lazy"><b><span class="en">Robot</span></b><span><i class="coin"></i><span class="en">600</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_king.webp" alt="" loading="lazy"><b><span class="en">King</span></b><span><i class="coin"></i><span class="en">800</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_ghost.webp" alt="" loading="lazy"><b><span class="en">Ghost</span></b><span><i class="coin"></i><span class="en">1,000</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_cat.webp" alt="" loading="lazy"><b><span class="en">Cat</span></b><span><i class="coin"></i><span class="en">1,200</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_star.webp" alt="" loading="lazy"><b><span class="en">Star</span></b><span><i class="coin"></i><span class="en">1,500</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_duck.webp" alt="" loading="lazy"><b><span class="en">Duck</span></b><span><i class="coin"></i><span class="en">1,500</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_ninja.webp" alt="" loading="lazy"><b><span class="en">Ninja</span></b><span><i class="coin"></i><span class="en">2,000</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_unicorn.webp" alt="" loading="lazy"><b><span class="en">Unicorn</span></b><span><i class="coin"></i><span class="en">2,500</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_dragon.webp" alt="" loading="lazy"><b><span class="en">Dragon</span></b><span><i class="coin"></i><span class="en">3,000</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_faces.webp" alt="" loading="lazy"><b><span class="en">Funny faces</span></b><span><i class="coin"></i><span class="en">3,500</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_gold.webp" alt="" loading="lazy"><b><span class="en">Golden pawn</span></b><span><i class="coin"></i><span class="en">4,000</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_pirate.webp" alt="" loading="lazy"><b><span class="en">Pirate</span></b><span><span class="en">Pirate set</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_wizard.webp" alt="" loading="lazy"><b><span class="en">Wizard</span></b><span><span class="en">Starter set</span></span></div>
+        <div class="skin"><img src="img/skins/pawn_santa.webp" alt="" loading="lazy"><b><span class="en">Santa hat</span></b><span><span class="en">Christmas set</span></span></div>
       </div>
-      <h2 style="margin-top:28px"><span class="en">Boards</span><span class="nl">Borden</span></h2>
+      <h2 style="margin-top:28px"><span class="en">Boards</span></h2>
       <div class="skins four">
-        <div class="skin"><img src="img/skins/board_classic.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Classic</span><span class="nl">Klassiek</span></b><span><span class="en">free</span><span class="nl">gratis</span></span></div>
-        <div class="skin"><img src="img/skins/board_candy.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Candy</span><span class="nl">Snoep</span></b><span><i class="coin"></i><span class="en">500</span><span class="nl">500</span></span></div>
-        <div class="skin"><img src="img/skins/board_night.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Night</span><span class="nl">Nacht</span></b><span><i class="coin"></i><span class="en">800</span><span class="nl">800</span></span></div>
-        <div class="skin"><img src="img/skins/board_jungle.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Jungle</span><span class="nl">Jungle</span></b><span><i class="coin"></i><span class="en">1,000</span><span class="nl">1.000</span></span></div>
-        <div class="skin"><img src="img/skins/board_winter.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Winter</span><span class="nl">Winter</span></b><span><i class="coin"></i><span class="en">1,500</span><span class="nl">1.500</span></span></div>
-        <div class="skin"><img src="img/skins/board_royal.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Palace</span><span class="nl">Paleis</span></b><span><i class="coin"></i><span class="en">2,500</span><span class="nl">2.500</span></span></div>
-        <div class="skin"><img src="img/skins/board_pirate.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Treasure map</span><span class="nl">Schatkaart</span></b><span><span class="en">Pirate set</span><span class="nl">Piratenset</span></span></div>
-        <div class="skin"><img src="img/skins/board_xmas.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Christmas</span><span class="nl">Kerst</span></b><span><span class="en">Christmas set</span><span class="nl">Kerstset</span></span></div>
+        <div class="skin"><img src="img/skins/board_classic.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Classic</span></b><span><span class="en">free</span></span></div>
+        <div class="skin"><img src="img/skins/board_candy.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Candy</span></b><span><i class="coin"></i><span class="en">500</span></span></div>
+        <div class="skin"><img src="img/skins/board_night.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Night</span></b><span><i class="coin"></i><span class="en">800</span></span></div>
+        <div class="skin"><img src="img/skins/board_jungle.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Jungle</span></b><span><i class="coin"></i><span class="en">1,000</span></span></div>
+        <div class="skin"><img src="img/skins/board_winter.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Winter</span></b><span><i class="coin"></i><span class="en">1,500</span></span></div>
+        <div class="skin"><img src="img/skins/board_royal.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Palace</span></b><span><i class="coin"></i><span class="en">2,500</span></span></div>
+        <div class="skin"><img src="img/skins/board_pirate.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Treasure map</span></b><span><span class="en">Pirate set</span></span></div>
+        <div class="skin"><img src="img/skins/board_xmas.webp" alt="" loading="lazy" style="width:100%"><b><span class="en">Christmas</span></b><span><span class="en">Christmas set</span></span></div>
       </div>
-      <h2 style="margin-top:28px"><span class="en">Card backs</span><span class="nl">Kaartruggen</span></h2>
+      <h2 style="margin-top:28px"><span class="en">Card backs</span></h2>
       <div class="skins four">
-        <div class="skin"><img src="img/cards/back_red.webp" alt="" loading="lazy"><b><span class="en">Red</span><span class="nl">Rood</span></b><span><span class="en">free</span><span class="nl">gratis</span></span></div>
-        <div class="skin"><img src="img/cards/back_blue.webp" alt="" loading="lazy"><b><span class="en">Blue</span><span class="nl">Blauw</span></b><span><i class="coin"></i><span class="en">200</span><span class="nl">200</span></span></div>
-        <div class="skin"><img src="img/cards/back_gold.webp" alt="" loading="lazy"><b><span class="en">Gold</span><span class="nl">Goud</span></b><span><i class="coin"></i><span class="en">500</span><span class="nl">500</span></span></div>
-        <div class="skin"><img src="img/cards/back_hearts.webp" alt="" loading="lazy"><b><span class="en">Hearts</span><span class="nl">Hartjes</span></b><span><i class="coin"></i><span class="en">700</span><span class="nl">700</span></span></div>
-        <div class="skin"><img src="img/cards/back_rainbow.webp" alt="" loading="lazy"><b><span class="en">Rainbow</span><span class="nl">Regenboog</span></b><span><i class="coin"></i><span class="en">900</span><span class="nl">900</span></span></div>
-        <div class="skin"><img src="img/cards/back_stars.webp" alt="" loading="lazy"><b><span class="en">Stars</span><span class="nl">Sterren</span></b><span><i class="coin"></i><span class="en">1,200</span><span class="nl">1.200</span></span></div>
-        <div class="skin"><img src="img/cards/back_pirate.webp" alt="" loading="lazy"><b><span class="en">Pirate flag</span><span class="nl">Piratenvlag</span></b><span><span class="en">Pirate set</span><span class="nl">Piratenset</span></span></div>
-        <div class="skin"><img src="img/cards/back_xmas.webp" alt="" loading="lazy"><b><span class="en">Christmas tree</span><span class="nl">Kerstboom</span></b><span><span class="en">Christmas set</span><span class="nl">Kerstset</span></span></div>
+        <div class="skin"><img src="img/cards/back_red.webp" alt="" loading="lazy"><b><span class="en">Red</span></b><span><span class="en">free</span></span></div>
+        <div class="skin"><img src="img/cards/back_blue.webp" alt="" loading="lazy"><b><span class="en">Blue</span></b><span><i class="coin"></i><span class="en">200</span></span></div>
+        <div class="skin"><img src="img/cards/back_gold.webp" alt="" loading="lazy"><b><span class="en">Gold</span></b><span><i class="coin"></i><span class="en">500</span></span></div>
+        <div class="skin"><img src="img/cards/back_hearts.webp" alt="" loading="lazy"><b><span class="en">Hearts</span></b><span><i class="coin"></i><span class="en">700</span></span></div>
+        <div class="skin"><img src="img/cards/back_rainbow.webp" alt="" loading="lazy"><b><span class="en">Rainbow</span></b><span><i class="coin"></i><span class="en">900</span></span></div>
+        <div class="skin"><img src="img/cards/back_stars.webp" alt="" loading="lazy"><b><span class="en">Stars</span></b><span><i class="coin"></i><span class="en">1,200</span></span></div>
+        <div class="skin"><img src="img/cards/back_pirate.webp" alt="" loading="lazy"><b><span class="en">Pirate flag</span></b><span><span class="en">Pirate set</span></span></div>
+        <div class="skin"><img src="img/cards/back_xmas.webp" alt="" loading="lazy"><b><span class="en">Christmas tree</span></b><span><span class="en">Christmas set</span></span></div>
       </div>
-      <p class="tip">👁 <span class="en"><b>Look before you buy:</b> tap the eye in the shop and see any pawn, board or card back live on the board.</span><span class="nl"><b>Eerst kijken:</b> tik op het oog in de winkel en bekijk elke pion, elk bord en elke kaartrug live op het bord.</span></p>
+      <p class="tip">👁 <span class="en"><b>Look before you buy:</b> tap the eye in the shop and see any pawn, board or card back live on the board.</span></p>
     </div>
 
     <div class="panel">
-      <h2><span class="en">Coins</span><span class="nl">Munten</span></h2>
+      <h2><span class="en">Coins</span></h2>
       <ul>
-        <li><span class="en"><b>Daily reward:</b> come back every day for a bigger gift, from 50 up to a chest of 400 coins on day 7.</span><span class="nl"><b>Dagelijkse beloning:</b> kom elke dag terug voor een groter cadeau, van 50 tot een kist met 400 munten op dag 7.</span></li>
-        <li><span class="en"><b>Games and the world tour:</b> every game and every city you conquer pays out.</span><span class="nl"><b>Potjes en de wereldtour:</b> elk potje en elke veroverde stad levert munten op.</span></li>
-        <li><span class="en"><b>Achievements:</b> 50 to 500 coins each.</span><span class="nl"><b>Prestaties:</b> 50 tot 500 munten per stuk.</span></li>
-        <li><span class="en"><b>Bonus videos:</b> optionally watch a short video to double a reward.</span><span class="nl"><b>Bonusfilmpjes:</b> bekijk desgewenst een kort filmpje om een beloning te verdubbelen.</span></li>
-        <li><span class="en"><b>Coin packs</b> in the shop, if you want to go faster. Never needed to win.</span><span class="nl"><b>Muntpakketten</b> in de winkel, als je sneller wilt. Nooit nodig om te winnen.</span></li>
+        <li><span class="en"><b>Daily reward:</b> come back every day for a bigger gift, from 50 up to a chest of 400 coins on day 7.</span></li>
+        <li><span class="en"><b>Games and the world tour:</b> every game and every city you conquer pays out.</span></li>
+        <li><span class="en"><b>Achievements:</b> 50 to 500 coins each.</span></li>
+        <li><span class="en"><b>Bonus videos:</b> optionally watch a short video to double a reward.</span></li>
+        <li><span class="en"><b>Coin packs</b> in the shop, if you want to go faster. Never needed to win.</span></li>
       </ul>
     </div>
   </section>
@@ -213,30 +219,30 @@
   <div class="foot-grid">
     <div class="foot-brand">
       <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
-      <p><span class="en">Race your pawns home with cards instead of dice.</span><span class="nl">Race je pionnen naar huis met kaarten in plaats van een dobbelsteen.</span></p>
+      <p><span class="en">Race your pawns home with cards instead of dice.</span></p>
     </div>
     <div>
-      <h4><span class="en">Game</span><span class="nl">Spel</span></h4>
-      <a href="how-to-play.html"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-      <a href="cards.html"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-      <a href="modes.html"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-      <a href="collect.html"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
+      <h4><span class="en">Game</span></h4>
+      <a href="how-to-play.html"><span class="en">How to play</span></a>
+      <a href="cards.html"><span class="en">Cards</span></a>
+      <a href="modes.html"><span class="en">Game modes</span></a>
+      <a href="collect.html"><span class="en">Ranks &amp; skins</span></a>
     </div>
     <div>
-      <h4><span class="en">More</span><span class="nl">Meer</span></h4>
-      <a href="video.html"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-      <a href="news.html"><span class="en">News</span><span class="nl">Nieuws</span></a>
+      <h4><span class="en">More</span></h4>
+      <a href="video.html"><span class="en">Videos</span></a>
+      <a href="news.html"><span class="en">News</span></a>
       <a href="blog.html">Blog</a>
       <a href="faq.html">FAQ</a>
-      <a href="press.html"><span class="en">Press kit</span><span class="nl">Pers</span></a>
+      <a href="press.html"><span class="en">Press kit</span></a>
       <a href="https://www.youtube.com/@Tumblepawns" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.facebook.com/profile.php?id=61597657452465" target="_blank" rel="noopener">Facebook</a>
       <a href="contact.html">Contact</a>
     </div>
     <div>
-      <h4><span class="en">Legal</span><span class="nl">Juridisch</span></h4>
+      <h4><span class="en">Legal</span></h4>
       <a href="privacy.html">Privacy</a>
-      <a href="terms.html"><span class="en">Terms</span><span class="nl">Voorwaarden</span></a>
+      <a href="terms.html"><span class="en">Terms</span></a>
     </div>
   </div>
   <div class="small">© 2026 Grounded Studio</div>

@@ -20,15 +20,21 @@
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/Baloo2.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261230a">
+<link rel="stylesheet" href="site.css?v=20261230b">
 <script>
-  (function () {
-    var l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
-    document.documentElement.lang = l;
+  (function () {   // Dutch visitors get the Dutch pages, until they choose a language themselves
+    var here = document.documentElement.lang, want = null;
+    try { want = localStorage.getItem("lang"); } catch (e) {}
+    if (!want) want = (navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : here;
+    if (want === "nl" && here === "en") location.replace("/nl" + location.pathname + location.search + location.hash);
   })();
 </script>
-<script src="site.js?v=20261228a" defer></script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Ludo with cards: what changes when the dice are gone", "description": "Do you know Ludo? Then you know half of Tumblepawns already. The rules that stay the same, the ones that change, and what that does to your game.", "url": "https://tumblepawns.com/blog-ludo-with-cards.html", "image": "https://tumblepawns.com/img/og.png", "datePublished": "2026-12-30", "inLanguage": ["en", "nl"], "author": {"@type": "Organization", "@id": "https://tumblepawns.com/#studio", "name": "Grounded Studio", "url": "https://grounded-studio.app/", "email": "contact@grounded-studio.app"}, "publisher": {"@type": "Organization", "@id": "https://tumblepawns.com/#studio", "name": "Grounded Studio", "url": "https://grounded-studio.app/", "email": "contact@grounded-studio.app"}}</script>
+<script src="site.js?v=20261230b" defer></script>
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="en" href="https://tumblepawns.com/blog-ludo-with-cards.html">
+<link rel="alternate" hreflang="nl" href="https://tumblepawns.com/nl/blog-ludo-with-cards.html">
+<link rel="alternate" hreflang="x-default" href="https://tumblepawns.com/blog-ludo-with-cards.html">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BlogPosting", "headline": "Ludo with cards: what changes when the dice are gone", "description": "Do you know Ludo? Then you know half of Tumblepawns already. The rules that stay the same, the ones that change, and what that does to your game.", "url": "https://tumblepawns.com/blog-ludo-with-cards.html", "image": "https://tumblepawns.com/img/og.png", "datePublished": "2026-12-30", "inLanguage": "en", "author": {"@type": "Organization", "@id": "https://tumblepawns.com/#studio", "name": "Grounded Studio", "url": "https://grounded-studio.app/", "email": "contact@grounded-studio.app"}, "publisher": {"@type": "Organization", "@id": "https://tumblepawns.com/#studio", "name": "Grounded Studio", "url": "https://grounded-studio.app/", "email": "contact@grounded-studio.app"}}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tumblepawns.com/"}, {"@type": "ListItem", "position": 2, "name": "Blog", "item": "https://tumblepawns.com/blog.html"}, {"@type": "ListItem", "position": 3, "name": "Ludo with cards: what changes when the dice are gone", "item": "https://tumblepawns.com/blog-ludo-with-cards.html"}]}</script>
 </head>
 <body data-page="blog-ludo-with-cards">
@@ -36,15 +42,15 @@
 <header class="bar">
   <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
   <nav class="links" id="menu" aria-label="Main">
-    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-    <a href="cards.html" data-p="cards"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-    <a href="modes.html" data-p="modes"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
-    <a href="video.html" data-p="video"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-    <a href="news.html" data-p="news"><span class="en">News</span><span class="nl">Nieuws</span></a>
+    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span></a>
+    <a href="cards.html" data-p="cards"><span class="en">Cards</span></a>
+    <a href="modes.html" data-p="modes"><span class="en">Game modes</span></a>
+    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span></a>
+    <a href="video.html" data-p="video"><span class="en">Videos</span></a>
+    <a href="news.html" data-p="news"><span class="en">News</span></a>
     <a href="blog.html" data-p="blog">Blog</a>
     <a href="faq.html" data-p="faq">FAQ</a>
-    <a class="menu-play" href="/#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
+    <a class="menu-play" href="/#get"><span class="en">Get the game</span></a>
   </nav>
   <div class="bar-right">
     <span class="lang" role="group" aria-label="Language">
@@ -55,70 +61,70 @@
     </button>
   </div>
 </header>
-<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/"><span class="en">Home</span><span class="nl">Home</span></a></li><li><a href="blog.html"><span class="en">Blog</span><span class="nl">Blog</span></a></li><li aria-current="page"><span class="en">Ludo with cards: what changes when the dice are gone</span><span class="nl">Mens-erger-je-niet met kaarten: wat verandert er zonder dobbelsteen?</span></li></ol></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li><a href="blog.html">Blog</a></li><li aria-current="page">Ludo with cards: what changes when the dice are gone</li></ol></nav>
 <main>
   <div class="page-head">
-    <span class="chip crumb"><span class="en">30 December 2026</span><span class="nl">30 december 2026</span> · <span class="en">5 min read</span><span class="nl">5 min lezen</span></span>
-    <h1 class="post-title"><span class="en">Ludo with cards: what changes when the dice are gone</span><span class="nl">Mens-erger-je-niet met kaarten: wat verandert er zonder dobbelsteen?</span></h1>
+    <span class="chip crumb"><span class="en">30 December 2026</span> · <span class="en">5 min read</span></span>
+    <h1 class="post-title"><span class="en">Ludo with cards: what changes when the dice are gone</span></h1>
   </div>
 
   <section>
     <article class="article">
       <div class="cover"><span class="bc"><img src="img/cards/n6.webp" alt=""><b>6</b></span><span class="bc"><img src="img/cards/flag.webp" alt=""></span><span class="bc"><img src="img/cards/swap.webp" alt=""></span><span class="bc"><img src="img/cards/joker.webp" alt=""></span></div>
       <div class="body">
-        <p class="lead"><span class="en">Almost everybody has played Ludo: roll a six, walk your round, get knocked back one square before home. Tumblepawns starts from the same idea, but there is no dice on the table. Here is what you already know, and what you have to learn.</span><span class="nl">Bijna iedereen heeft wel eens mens-erger-je-niet gespeeld: een zes gooien, je rondje lopen, en één vakje voor huis teruggeslagen worden. Tumblepawns begint bij hetzelfde idee, maar er ligt geen dobbelsteen op tafel. Dit ken je al, en dit is nieuw.</span></p>
+        <p class="lead"><span class="en">Almost everybody has played Ludo: roll a six, walk your round, get knocked back one square before home. Tumblepawns starts from the same idea, but there is no dice on the table. Here is what you already know, and what you have to learn.</span></p>
 
-        <h2><span class="en">What stays the same</span><span class="nl">Wat hetzelfde blijft</span></h2>
+        <h2><span class="en">What stays the same</span></h2>
         <ul>
-          <li><span class="en">Your pawns wait in a corner and walk one lap around the board, into their own home lane.</span><span class="nl">Je pionnen wachten in een hoek en lopen één rondje over het bord, hun eigen thuisbaan in.</span></li>
-          <li><span class="en">Land on a rival and that pawn goes back to its corner.</span><span class="nl">Kom je op een tegenstander terecht, dan gaat die pion terug naar zijn hoek.</span></li>
-          <li><span class="en">A 6 brings a new pawn onto the board.</span><span class="nl">Met een 6 zet je een nieuwe pion op het bord.</span></li>
-          <li><span class="en">The first player with all pawns home wins.</span><span class="nl">Wie als eerste alle pionnen thuis heeft, wint.</span></li>
+          <li><span class="en">Your pawns wait in a corner and walk one lap around the board, into their own home lane.</span></li>
+          <li><span class="en">Land on a rival and that pawn goes back to its corner.</span></li>
+          <li><span class="en">A 6 brings a new pawn onto the board.</span></li>
+          <li><span class="en">The first player with all pawns home wins.</span></li>
         </ul>
 
-        <h2><span class="en">What is different</span><span class="nl">Wat er anders is</span></h2>
+        <h2><span class="en">What is different</span></h2>
         <div class="tablewrap"><table class="compare">
-          <tr><th></th><th><span class="en">Classic Ludo</span><span class="nl">Klassiek met dobbelsteen</span></th><th>Tumblepawns</th></tr>
-          <tr><td><span class="en">Your turn</span><span class="nl">Je beurt</span></td><td><span class="en">Roll a dice</span><span class="nl">Dobbelsteen gooien</span></td><td><span class="en">Draw a card from a pile of 74</span><span class="nl">Een kaart pakken van een stapel van 74</span></td></tr>
-          <tr><td><span class="en">Pawns</span><span class="nl">Pionnen</span></td><td>4</td><td><span class="en">3 in most games, 2 or 4 if you like</span><span class="nl">Meestal 3, of 2 of 4 als je wilt</span></td></tr>
-          <tr><td><span class="en">Starting a pawn</span><span class="nl">Een pion opzetten</span></td><td><span class="en">Only with a 6</span><span class="nl">Alleen met een 6</span></td><td><span class="en">A 6, a Start card or a Joker</span><span class="nl">Een 6, een Startkaart of een Joker</span></td></tr>
-          <tr><td><span class="en">Another turn</span><span class="nl">Nog een beurt</span></td><td><span class="en">After a 6</span><span class="nl">Na een 6</span></td><td><span class="en">After a card in your own colour, or an orange card square</span><span class="nl">Na een kaart in je eigen kleur, of op een oranje kaartvakje</span></td></tr>
-          <tr><td><span class="en">Bad draw?</span><span class="nl">Slechte worp?</span></td><td><span class="en">Bad luck</span><span class="nl">Pech gehad</span></td><td><span class="en">Push your luck with a second card, or keep the card for later</span><span class="nl">Doorpakken met een tweede kaart, of de kaart bewaren</span></td></tr>
+          <tr><th></th><th><span class="en">Classic Ludo</span></th><th>Tumblepawns</th></tr>
+          <tr><td><span class="en">Your turn</span></td><td><span class="en">Roll a dice</span></td><td><span class="en">Draw a card from a pile of 74</span></td></tr>
+          <tr><td><span class="en">Pawns</span></td><td>4</td><td><span class="en">3 in most games, 2 or 4 if you like</span></td></tr>
+          <tr><td><span class="en">Starting a pawn</span></td><td><span class="en">Only with a 6</span></td><td><span class="en">A 6, a Start card or a Joker</span></td></tr>
+          <tr><td><span class="en">Another turn</span></td><td><span class="en">After a 6</span></td><td><span class="en">After a card in your own colour, or an orange card square</span></td></tr>
+          <tr><td><span class="en">Bad draw?</span></td><td><span class="en">Bad luck</span></td><td><span class="en">Push your luck with a second card, or keep the card for later</span></td></tr>
         </table></div>
 
-        <h2><span class="en">You wait less for your first pawn</span><span class="nl">Je wacht minder lang op je eerste pion</span></h2>
-        <p><span class="en">Everybody knows that game where you sit in your corner for ten turns, waiting for a six. With a dice, the chance is 1 in 6. In our deck there are 8 sixes, 8 Start cards and 4 Jokers. Together that is 20 of the 74 cards.</span><span class="nl">Iedereen kent dat potje waarin je tien beurten in je hoek zit te wachten op een zes. Met een dobbelsteen is de kans 1 op 6. In onze stapel zitten 8 zessen, 8 Startkaarten en 4 Jokers. Samen zijn dat 20 van de 74 kaarten.</span></p>
+        <h2><span class="en">You wait less for your first pawn</span></h2>
+        <p><span class="en">Everybody knows that game where you sit in your corner for ten turns, waiting for a six. With a dice, the chance is 1 in 6. In our deck there are 8 sixes, 8 Start cards and 4 Jokers. Together that is 20 of the 74 cards.</span></p>
         <div class="numbers">
-          <div><b>17%</b><span class="en">chance to start with a dice</span><span class="nl">kans om te starten met een dobbelsteen</span></div>
-          <div><b>27%</b><span class="en">chance to start with a full deck</span><span class="nl">kans om te starten met een volle stapel</span></div>
-          <div><b>20</b><span class="en">cards that bring a pawn in</span><span class="nl">kaarten die een pion opzetten</span></div>
+          <div><b>17%</b><span class="en">chance to start with a dice</span></div>
+          <div><b>27%</b><span class="en">chance to start with a full deck</span></div>
+          <div><b>20</b><span class="en">cards that bring a pawn in</span></div>
         </div>
 
-        <h2><span class="en">Bad luck runs out</span><span class="nl">Pech raakt op</span></h2>
-        <p><span class="en">A dice has no memory: you can roll ten ones in a row. A pile of cards does remember. Every low card you draw is out of the pile, so the good ones that are left come closer.</span><span class="nl">Een dobbelsteen onthoudt niets: je kunt tien keer achter elkaar een één gooien. Een stapel kaarten onthoudt wel. Elke lage kaart die je pakt is uit de stapel, dus de goede die nog over zijn komen dichterbij.</span></p>
-        <img class="shot phone en" src="img/phone-game-en.webp?v=4" width="600" height="1252" loading="lazy" alt="A game of Tumblepawns: the drawn card is a 3 and dotted lines show where the pawns can go"><img class="shot phone nl" src="img/phone-game-nl.webp?v=4" width="600" height="1252" loading="lazy" alt="Een potje Tumblepawns: de getrokken kaart is een 3 en stippellijnen laten zien waar de pionnen heen kunnen">
+        <h2><span class="en">Bad luck runs out</span></h2>
+        <p><span class="en">A dice has no memory: you can roll ten ones in a row. A pile of cards does remember. Every low card you draw is out of the pile, so the good ones that are left come closer.</span></p>
+        <img class="shot phone en" src="img/phone-game-en.webp?v=4" width="600" height="1252" loading="lazy" alt="A game of Tumblepawns: the drawn card is a 3 and dotted lines show where the pawns can go">
 
-        <h2><span class="en">Cards that a dice does not have</span><span class="nl">Kaarten die een dobbelsteen niet heeft</span></h2>
+        <h2><span class="en">Cards that a dice does not have</span></h2>
         <ul>
-          <li><span class="en"><b>Swap</b> changes places with a rival. Being last can suddenly be useful.</span><span class="nl"><b>Ruil</b> wisselt van plek met een tegenstander. Achteraan staan is ineens handig.</span></li>
-          <li><span class="en"><b>3 back</b> walks backwards, often right on top of somebody.</span><span class="nl"><b>3 terug</b> loopt achteruit, vaak precies bovenop iemand.</span></li>
-          <li><span class="en"><b>Bomb, Shield and Magnet</b> are power cards. There are only 2 of each.</span><span class="nl"><b>Bom, Schild en Magneet</b> zijn powerkaarten. Er zijn er maar 2 van elk.</span></li>
-          <li><span class="en"><b>Joker</b> becomes any number, a Start, a Swap or a 3 back.</span><span class="nl"><b>Joker</b> wordt elk getal, een Start, een Ruil of een 3 terug.</span></li>
+          <li><span class="en"><b>Swap</b> changes places with a rival. Being last can suddenly be useful.</span></li>
+          <li><span class="en"><b>3 back</b> walks backwards, often right on top of somebody.</span></li>
+          <li><span class="en"><b>Bomb, Shield and Magnet</b> are power cards. There are only 2 of each.</span></li>
+          <li><span class="en"><b>Joker</b> becomes any number, a Start, a Swap or a 3 back.</span></li>
         </ul>
-        <p><span class="en">You find all of them, with how many there are, on <a href="cards.html">the cards page</a>.</span><span class="nl">Je vindt ze allemaal, met hoeveel er zijn, op <a href="cards.html">de kaartenpagina</a>.</span></p>
+        <p><span class="en">You find all of them, with how many there are, on <a href="cards.html">the cards page</a>.</span></p>
 
-        <h2><span class="en">Prefer the pure race?</span><span class="nl">Liever de pure race?</span></h2>
-        <p><span class="en">Then choose <b>Classic</b>. That game has no power cards and no special squares such as tunnels and traps. You still draw cards, but it comes closest to the board you grew up with.</span><span class="nl">Kies dan <b>Klassiek</b>. Dat potje heeft geen powerkaarten en geen speciale vakjes zoals tunnels en valkuilen. Je pakt nog steeds kaarten, maar het komt het dichtst bij het bord van vroeger.</span></p>
-        <p class="tip">💡 <span class="en">New to the game? The lesson at the start takes about 2 minutes and shows every card once.</span><span class="nl">Nieuw in het spel? De les aan het begin duurt ongeveer 2 minuten en laat je zien hoe alles werkt.</span></p>
+        <h2><span class="en">Prefer the pure race?</span></h2>
+        <p><span class="en">Then choose <b>Classic</b>. That game has no power cards and no special squares such as tunnels and traps. You still draw cards, but it comes closest to the board you grew up with.</span></p>
+        <p class="tip">💡 <span class="en">New to the game? The lesson at the start takes about 2 minutes and shows every card once.</span></p>
       </div>
     </article>
     <div class="more">
-      <a class="back" href="blog.html"><span class="en">← All posts</span><span class="nl">← Alle blogs</span></a>
+      <a class="back" href="blog.html"><span class="en">← All posts</span></a>
       <a class="post" href="blog-how-long-does-a-game-take.html"><div class="cover gold"><span class="bc"><img src="img/cards/n2.webp" alt=""><b>2</b></span><span class="bc"><img src="img/cards/n3.webp" alt=""><b>3</b></span><span class="bc"><img src="img/cards/back_rainbow.webp" alt=""></span><span class="bc"><img src="img/cards/n5.webp" alt=""><b>5</b></span></div>
-        <div class="txt"><span class="meta"><span class="en">30 December 2026</span><span class="nl">30 december 2026</span> · <span class="en">4 min read</span><span class="nl">4 min lezen</span></span>
-        <h3><span class="en">How long does a game take? Pick the right one for your break</span><span class="nl">Hoe lang duurt een potje? Kies wat past bij je pauze</span></h3>
-        <p><span class="en">Three minutes at the bus stop or half an hour on the couch: the playing time of every game mode, with 2, 3 or 4 players.</span><span class="nl">Drie minuten bij de bushalte of een half uur op de bank: de speeltijd van elke spelmodus, met 2, 3 of 4 spelers.</span></p>
-        <span class="go"><span class="en">Read on →</span><span class="nl">Lees verder →</span></span></div></a>
+        <div class="txt"><span class="meta"><span class="en">30 December 2026</span> · <span class="en">4 min read</span></span>
+        <h3><span class="en">How long does a game take? Pick the right one for your break</span></h3>
+        <p><span class="en">Three minutes at the bus stop or half an hour on the couch: the playing time of every game mode, with 2, 3 or 4 players.</span></p>
+        <span class="go"><span class="en">Read on →</span></span></div></a>
     </div>
   </section>
 </main>
@@ -127,30 +133,30 @@
   <div class="foot-grid">
     <div class="foot-brand">
       <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
-      <p><span class="en">Race your pawns home with cards instead of dice.</span><span class="nl">Race je pionnen naar huis met kaarten in plaats van een dobbelsteen.</span></p>
+      <p><span class="en">Race your pawns home with cards instead of dice.</span></p>
     </div>
     <div>
-      <h4><span class="en">Game</span><span class="nl">Spel</span></h4>
-      <a href="how-to-play.html"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-      <a href="cards.html"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-      <a href="modes.html"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-      <a href="collect.html"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
+      <h4><span class="en">Game</span></h4>
+      <a href="how-to-play.html"><span class="en">How to play</span></a>
+      <a href="cards.html"><span class="en">Cards</span></a>
+      <a href="modes.html"><span class="en">Game modes</span></a>
+      <a href="collect.html"><span class="en">Ranks &amp; skins</span></a>
     </div>
     <div>
-      <h4><span class="en">More</span><span class="nl">Meer</span></h4>
-      <a href="video.html"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-      <a href="news.html"><span class="en">News</span><span class="nl">Nieuws</span></a>
+      <h4><span class="en">More</span></h4>
+      <a href="video.html"><span class="en">Videos</span></a>
+      <a href="news.html"><span class="en">News</span></a>
       <a href="blog.html">Blog</a>
       <a href="faq.html">FAQ</a>
-      <a href="press.html"><span class="en">Press kit</span><span class="nl">Pers</span></a>
+      <a href="press.html"><span class="en">Press kit</span></a>
       <a href="https://www.youtube.com/@Tumblepawns" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.facebook.com/profile.php?id=61597657452465" target="_blank" rel="noopener">Facebook</a>
       <a href="contact.html">Contact</a>
     </div>
     <div>
-      <h4><span class="en">Legal</span><span class="nl">Juridisch</span></h4>
+      <h4><span class="en">Legal</span></h4>
       <a href="privacy.html">Privacy</a>
-      <a href="terms.html"><span class="en">Terms</span><span class="nl">Voorwaarden</span></a>
+      <a href="terms.html"><span class="en">Terms</span></a>
     </div>
   </div>
   <div class="small">© 2026 Grounded Studio</div>

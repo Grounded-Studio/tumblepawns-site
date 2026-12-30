@@ -7,7 +7,7 @@
   if (navigator.connection && navigator.connection.saveData) { root.classList.remove("live"); return; }
 
   var small = Math.min(innerWidth, screen.width) < 700, DPR = Math.min(window.devicePixelRatio || 1, 2);
-  var TAU = Math.PI * 2, DIR = "img/hero/", V = "?v=1";
+  var TAU = Math.PI * 2, DIR = "/img/hero/", V = "?v=1";
   var nl = function () { return root.lang === "nl"; };
   var cl = function (v, a, b) { return Math.max(a, Math.min(b, v)); };
   var lerp = function (a, b, t) { return a + (b - a) * t; };

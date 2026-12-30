@@ -441,3 +441,19 @@ main:has(.stage) { position: relative; }
 .compare th, .compare td { padding: 11px 14px; text-align: left; vertical-align: top; color: #33435f; border-top: 1px solid #dbe6f5; }
 .compare th { border-top: 0; font: 700 17px/1.2 "Baloo", sans-serif; color: var(--sky2); }
 .compare td:first-child { font-weight: 700; }
+
+/* invitation page (join.html) */
+.join .hero h1 { font-size: clamp(38px, 5.4vw, 64px); line-height: 1.02; }
+.join .hero h1 span { color: inherit; }
+.join .hero h1 em { display: block; }
+.ticket { display: inline-flex; flex-direction: column; align-items: center; gap: 4px; margin-top: 10px; padding: 20px 34px 26px; background: #fff; border-radius: 28px;
+  box-shadow: 0 10px 0 rgba(9, 60, 140, .28); min-width: min(360px, 100%); box-sizing: border-box; }
+.ticket[hidden], .ticket [hidden] { display: none; }
+.ticket small { color: #6b7a99; font-weight: 800; font-size: 14px; letter-spacing: .06em; text-transform: uppercase; }
+.ticket b { font: 800 60px/1.05 "Baloo", sans-serif; color: #2b86f0; letter-spacing: .06em; margin-right: -.06em; }
+.ticket .btn { margin-top: 10px; font-size: 22px; width: 100%; box-sizing: border-box; text-align: center; justify-content: center; }
+.join .hero p { margin-top: 16px; }
+.join .hero .join-pc { margin-top: 26px; font-weight: 700; }
+.join .section-title { margin-bottom: 20px; }
+.join-get { justify-content: center; margin-top: 28px; }
+.join-help { margin: 22px auto 0; }

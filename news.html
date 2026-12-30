@@ -20,14 +20,20 @@
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/Baloo2.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261230a">
+<link rel="stylesheet" href="site.css?v=20261230b">
 <script>
-  (function () {
-    var l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
-    document.documentElement.lang = l;
+  (function () {   // Dutch visitors get the Dutch pages, until they choose a language themselves
+    var here = document.documentElement.lang, want = null;
+    try { want = localStorage.getItem("lang"); } catch (e) {}
+    if (!want) want = (navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : here;
+    if (want === "nl" && here === "en") location.replace("/nl" + location.pathname + location.search + location.hash);
   })();
 </script>
-<script src="site.js?v=20261228a" defer></script>
+<script src="site.js?v=20261230b" defer></script>
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="en" href="https://tumblepawns.com/news.html">
+<link rel="alternate" hreflang="nl" href="https://tumblepawns.com/nl/news.html">
+<link rel="alternate" hreflang="x-default" href="https://tumblepawns.com/news.html">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tumblepawns.com/"}, {"@type": "ListItem", "position": 2, "name": "News", "item": "https://tumblepawns.com/news.html"}]}</script>
 </head>
 <body data-page="news">
@@ -35,15 +41,15 @@
 <header class="bar">
   <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
   <nav class="links" id="menu" aria-label="Main">
-    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-    <a href="cards.html" data-p="cards"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-    <a href="modes.html" data-p="modes"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
-    <a href="video.html" data-p="video"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-    <a href="news.html" data-p="news"><span class="en">News</span><span class="nl">Nieuws</span></a>
+    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span></a>
+    <a href="cards.html" data-p="cards"><span class="en">Cards</span></a>
+    <a href="modes.html" data-p="modes"><span class="en">Game modes</span></a>
+    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span></a>
+    <a href="video.html" data-p="video"><span class="en">Videos</span></a>
+    <a href="news.html" data-p="news"><span class="en">News</span></a>
     <a href="blog.html" data-p="blog">Blog</a>
     <a href="faq.html" data-p="faq">FAQ</a>
-    <a class="menu-play" href="/#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
+    <a class="menu-play" href="/#get"><span class="en">Get the game</span></a>
   </nav>
   <div class="bar-right">
     <span class="lang" role="group" aria-label="Language">
@@ -54,167 +60,167 @@
     </button>
   </div>
 </header>
-<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/"><span class="en">Home</span><span class="nl">Home</span></a></li><li aria-current="page"><span class="en">News</span><span class="nl">Nieuws</span></li></ol></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">News</li></ol></nav>
 <main>
   <div class="page-head">
-    <span class="chip crumb">📰 <span class="en">Updates</span><span class="nl">Updates</span></span>
-    <h1><span class="en">News &amp; <em>updates</em></span><span class="nl">Nieuws &amp; <em>updates</em></span></h1>
-    <p><span class="en">Everything that's new. The game checks for updates by itself, and you can also check in Settings.</span><span class="nl">Alles wat er nieuw is. De game zoekt zelf naar updates, en je kunt ook kijken via Instellingen.</span></p>
+    <span class="chip crumb">📰 <span class="en">Updates</span></span>
+    <h1><span class="en">News &amp; <em>updates</em></span></h1>
+    <p><span class="en">Everything that's new. The game checks for updates by itself, and you can also check in Settings.</span></p>
   </div>
 
   <section>
     <div class="timeline">
       <div class="entry">
         <div class="panel">
-          <span class="date"><span class="en">December 2026 · Version 1.4.0</span><span class="nl">December 2026 · Versie 1.4.0</span></span>
-          <h2><span class="en">One game with three friends</span><span class="nl">Eén potje met drie vrienden</span></h2>
+          <span class="date"><span class="en">December 2026 · Version 1.4.0</span></span>
+          <h2><span class="en">One game with three friends</span></h2>
           <ul>
-            <li><span class="en"><b>Pick your group</b>: your friends float around you in bubbles. Tap up to three of them and play together</span><span class="nl"><b>Kies je groepje</b>: je vrienden zweven in bubbels om je heen. Tik er hooguit drie aan en speel samen</span></li>
-            <li><span class="en"><b>A new online screen</b>: a globe turns while we look for players, and everyone flies in with their own pawn. 3, 2, 1, start!</span><span class="nl"><b>Nieuw online scherm</b>: een wereldbol draait terwijl we spelers zoeken, en iedereen vliegt binnen met de eigen pion. 3, 2, 1, start!</span></li>
-            <li><span class="en"><b>Fair play</b>: friends never end up together in a game against strangers, so nobody can team up on you</span><span class="nl"><b>Eerlijk spel</b>: vrienden komen nooit samen in een potje tegen onbekenden, dus niemand kan tegen jou samenspannen</span></li>
-            <li><span class="en"><b>The board stays big</b>: the text below it is shorter, and the rest is behind the question mark</span><span class="nl"><b>Het bord blijft groot</b>: de tekst eronder is korter, en de rest zit achter het vraagteken</span></li>
+            <li><span class="en"><b>Pick your group</b>: your friends float around you in bubbles. Tap up to three of them and play together</span></li>
+            <li><span class="en"><b>A new online screen</b>: a globe turns while we look for players, and everyone flies in with their own pawn. 3, 2, 1, start!</span></li>
+            <li><span class="en"><b>Fair play</b>: friends never end up together in a game against strangers, so nobody can team up on you</span></li>
+            <li><span class="en"><b>The board stays big</b>: the text below it is shorter, and the rest is behind the question mark</span></li>
           </ul>
-          <div class="two"><img class="shot phone en" src="img/phone-friends-en.webp?v=4" width="600" height="1252" loading="lazy" alt="The friends screen: your friends in bubbles around you, two of them are picked for a game"><img class="shot phone nl" src="img/phone-friends-nl.webp?v=4" width="600" height="1252" loading="lazy" alt="Het vriendenscherm: je vrienden in bubbels om je heen, twee zijn gekozen voor een potje"><img class="shot phone en" src="img/phone-online-en.webp?v=4" width="600" height="1252" loading="lazy" alt="Everybody is there: a globe counts down from 3 above four players"><img class="shot phone nl" src="img/phone-online-nl.webp?v=4" width="600" height="1252" loading="lazy" alt="Iedereen is er: een wereldbol telt af vanaf 3 boven vier spelers"></div>
-          <p><span class="en">This version is now on Google Play. Don't see the update yet? Open the Tumblepawns page in the Play Store and tap Update. <a href="modes.html#online">How playing with friends works</a></span><span class="nl">Deze versie staat nu in Google Play. Zie je de update nog niet? Open de pagina van Tumblepawns in de Play Store en tik op Bijwerken. <a href="modes.html#online">Zo speel je met vrienden</a></span></p>
+          <div class="two"><img class="shot phone en" src="img/phone-friends-en.webp?v=4" width="600" height="1252" loading="lazy" alt="The friends screen: your friends in bubbles around you, two of them are picked for a game"><img class="shot phone en" src="img/phone-online-en.webp?v=4" width="600" height="1252" loading="lazy" alt="Everybody is there: a globe counts down from 3 above four players"></div>
+          <p><span class="en">This version is now on Google Play. Don't see the update yet? Open the Tumblepawns page in the Play Store and tap Update. <a href="modes.html#online">How playing with friends works</a></span></p>
         </div>
       </div>
       <div class="entry">
         <div class="panel">
-          <span class="date"><span class="en">December 2026 · Version 1.3.0</span><span class="nl">December 2026 · Versie 1.3.0</span></span>
-          <h2><span class="en">Play online with your friends</span><span class="nl">Speel online met je vrienden</span></h2>
+          <span class="date"><span class="en">December 2026 · Version 1.3.0</span></span>
+          <h2><span class="en">Play online with your friends</span></h2>
           <ul>
-            <li><span class="en"><b>Online friends</b>: had a good game? Become friends and invite each other with one tap, no code needed</span><span class="nl"><b>Online vrienden</b>: leuk potje gehad? Word vrienden en nodig elkaar uit met één tik, zonder code</span></li>
-            <li><span class="en"><b>Pawns with faces</b>: new in the shop for 3,500 coins. They look around, laugh and get a fright</span><span class="nl"><b>Pionnen met gezichtjes</b>: nieuw in de winkel voor 3.500 munten. Ze kijken rond, lachen en schrikken</span></li>
-            <li><span class="en"><b>Dancing on the podium</b>: after the game the winner gets a crown and a party</span><span class="nl"><b>Dansen op het podium</b>: na het potje krijgt de winnaar een kroon en een feestje</span></li>
-            <li><span class="en"><b>German and Spanish</b>: the game now speaks four languages</span><span class="nl"><b>Duits en Spaans</b>: de game spreekt nu vier talen</span></li>
-            <li><span class="en"><b>Calmer turns</b>: you always see whose turn it is</span><span class="nl"><b>Rustiger beurten</b>: je ziet altijd wie er aan de beurt is</span></li>
+            <li><span class="en"><b>Online friends</b>: had a good game? Become friends and invite each other with one tap, no code needed</span></li>
+            <li><span class="en"><b>Pawns with faces</b>: new in the shop for 3,500 coins. They look around, laugh and get a fright</span></li>
+            <li><span class="en"><b>Dancing on the podium</b>: after the game the winner gets a crown and a party</span></li>
+            <li><span class="en"><b>German and Spanish</b>: the game now speaks four languages</span></li>
+            <li><span class="en"><b>Calmer turns</b>: you always see whose turn it is</span></li>
           </ul>
-          <img class="shot phone en" src="img/phone-podium-en.webp?v=4" width="600" height="1252" loading="lazy" alt="The podium after a game: the red pawn wins and wears a crown"><img class="shot phone nl" src="img/phone-podium-nl.webp?v=4" width="600" height="1252" loading="lazy" alt="Het podium na een potje: de rode pion wint en draagt een kroon">
+          <img class="shot phone en" src="img/phone-podium-en.webp?v=4" width="600" height="1252" loading="lazy" alt="The podium after a game: the red pawn wins and wears a crown">
         </div>
       </div>
       <div class="entry">
         <div class="panel">
-          <span class="date"><span class="en">December 2026 · Version 1.2.1</span><span class="nl">December 2026 · Versie 1.2.1</span></span>
-          <h2><span class="en">Meet the city bosses</span><span class="nl">Maak kennis met de stadsbazen</span></h2>
+          <span class="date"><span class="en">December 2026 · Version 1.2.1</span></span>
+          <h2><span class="en">Meet the city bosses</span></h2>
           <ul>
-            <li><span class="en"><b>A grand entrance</b>: every boss on the world tour now has their own show and music. <a href="modes.html">See the cities</a></span><span class="nl"><b>Een echte opkomst</b>: elke baas op de wereldtour heeft nu een eigen show en muziek. <a href="modes.html">Bekijk de steden</a></span></li>
-            <li><span class="en"><b>Music in the menu</b>: a calm tune. Prefer it quiet? Turn it off in Settings</span><span class="nl"><b>Muziek in het menu</b>: een rustig deuntje. Liever stil? Zet het uit bij Instellingen</span></li>
-            <li><span class="en"><b>Softer sounds</b>: taps, cards and hits are easier on the ears</span><span class="nl"><b>Zachtere geluiden</b>: tikken, kaarten en klappen klinken rustiger</span></li>
-          </ul>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="panel">
-          <span class="date"><span class="en">December 2026 · Version 1.2.0</span><span class="nl">December 2026 · Versie 1.2.0</span></span>
-          <h2><span class="en">Play live online</span><span class="nl">Speel live online</span></h2>
-          <p><span class="en">Race against players from all over the world, each on your own phone:</span><span class="nl">Race tegen spelers van over de hele wereld, ieder op de eigen telefoon:</span></p>
-          <ul>
-            <li><span class="en"><b>One tap, no codes</b>: the game finds players for you, and they jump in one by one</span><span class="nl"><b>Eén tik, geen codes</b>: de game zoekt spelers voor je, en ze springen er een voor een in</span></li>
-            <li><span class="en"><b>Never a long wait</b>: after about 20 seconds the computer takes the empty places and you start</span><span class="nl"><b>Nooit lang wachten</b>: na ongeveer 20 seconden vult de computer de lege plekken en begin je</span></li>
-            <li><span class="en"><b>With friends</b>: send them a short code and play together</span><span class="nl"><b>Met vrienden</b>: stuur ze een korte code en speel samen</span></li>
-            <li><span class="en"><b>Lost your connection, or pressed stop?</b> Your place is kept, so you can jump back in</span><span class="nl"><b>Verbinding kwijt, of op stop gedrukt?</b> Je plek blijft bewaard, dus je stapt zo weer in</span></li>
-          </ul>
-          <p><span class="en">You need version 1.2.0 or newer. Don't see it yet? Google Play sends out new versions step by step, so check again a little later. <a href="modes.html#online">How online play works</a></span><span class="nl">Je hebt versie 1.2.0 of nieuwer nodig. Zie je hem nog niet? Google Play verspreidt nieuwe versies stap voor stap, dus kijk wat later nog eens. <a href="modes.html#online">Zo werkt online spelen</a></span></p>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="panel">
-          <span class="date"><span class="en">December 2026 · Version 1.1.0</span><span class="nl">December 2026 · Versie 1.1.0</span></span>
-          <h2><span class="en">Fairer rules, and you choose your opponents</span><span class="nl">Eerlijkere regels, en jij kiest je tegenstanders</span></h2>
-          <ul>
-            <li><span class="en"><b>Choose 2, 3 or 4 players</b> before a Quick, Classic, Long or Chaos game</span><span class="nl"><b>Kies 2, 3 of 4 spelers</b> voor een Snel potje, Klassiek, Lang potje of Chaos</span></li>
-            <li><span class="en"><b>Just started = safe</b>: your new pawn sits in a glass bubble for one round</span><span class="nl"><b>Net gestart = veilig</b>: je nieuwe pion zit een ronde lang in een glazen bol</span></li>
-            <li><span class="en"><b>Tunnels</b> take you 6 squares ahead, and never into your home</span><span class="nl"><b>Tunnels</b> brengen je 6 vakjes vooruit, en nooit je huis in</span></li>
-            <li><span class="en"><b>No more shortcuts</b>: 3 back never goes past your own start, and Swap never brings you to the last 6 squares before your home</span><span class="nl"><b>Geen sluiproutes meer</b>: 3 terug gaat nooit voorbij je eigen start, en Ruil brengt je nooit op de laatste 6 vakjes voor je huis</span></li>
-            <li><span class="en">A Shield card lasts exactly one round</span><span class="nl">Een Schildkaart werkt precies één ronde</span></li>
-            <li><span class="en"><b>Shorter games</b>: choose 2 pawns instead of 3 in Quick and Chaos, and meet two rivals instead of three on the world tour</span><span class="nl"><b>Kortere potjes</b>: kies 2 pionnen in plaats van 3 bij Snel potje en Chaos, en op de wereldtour twee tegenstanders in plaats van drie</span></li>
-            <li><span class="en">A new tutorial with clear examples. <a href="how-to-play.html">Read the rules</a></span><span class="nl">Een nieuwe uitleg met duidelijke voorbeelden. <a href="how-to-play.html">Lees de regels</a></span></li>
+            <li><span class="en"><b>A grand entrance</b>: every boss on the world tour now has their own show and music. <a href="modes.html">See the cities</a></span></li>
+            <li><span class="en"><b>Music in the menu</b>: a calm tune. Prefer it quiet? Turn it off in Settings</span></li>
+            <li><span class="en"><b>Softer sounds</b>: taps, cards and hits are easier on the ears</span></li>
           </ul>
         </div>
       </div>
       <div class="entry">
         <div class="panel">
-          <span class="date"><span class="en">December 2026 · Version 1.0.9</span><span class="nl">December 2026 · Versie 1.0.9</span></span>
-          <h2><span class="en">Friendly reminders</span><span class="nl">Handige meldingen</span></h2>
+          <span class="date"><span class="en">December 2026 · Version 1.2.0</span></span>
+          <h2><span class="en">Play live online</span></h2>
+          <p><span class="en">Race against players from all over the world, each on your own phone:</span></p>
           <ul>
-            <li><span class="en">A reminder when your daily streak is about to end, a new weekly event starts, or a game is still waiting for you</span><span class="nl">Een melding als je dagelijkse reeks bijna afloopt, als er een nieuw weekevent is, of als je potje nog openstaat</span></li>
-            <li><span class="en">At most one a day, and never at night</span><span class="nl">Hooguit één per dag, en nooit 's nachts</span></li>
-            <li><span class="en">Only if you say yes. Switch them on or off in Settings.</span><span class="nl">Alleen als je ja zegt. Aan of uit zet je ze bij Instellingen.</span></li>
+            <li><span class="en"><b>One tap, no codes</b>: the game finds players for you, and they jump in one by one</span></li>
+            <li><span class="en"><b>Never a long wait</b>: after about 20 seconds the computer takes the empty places and you start</span></li>
+            <li><span class="en"><b>With friends</b>: send them a short code and play together</span></li>
+            <li><span class="en"><b>Lost your connection, or pressed stop?</b> Your place is kept, so you can jump back in</span></li>
+          </ul>
+          <p><span class="en">You need version 1.2.0 or newer. Don't see it yet? Google Play sends out new versions step by step, so check again a little later. <a href="modes.html#online">How online play works</a></span></p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="panel">
+          <span class="date"><span class="en">December 2026 · Version 1.1.0</span></span>
+          <h2><span class="en">Fairer rules, and you choose your opponents</span></h2>
+          <ul>
+            <li><span class="en"><b>Choose 2, 3 or 4 players</b> before a Quick, Classic, Long or Chaos game</span></li>
+            <li><span class="en"><b>Just started = safe</b>: your new pawn sits in a glass bubble for one round</span></li>
+            <li><span class="en"><b>Tunnels</b> take you 6 squares ahead, and never into your home</span></li>
+            <li><span class="en"><b>No more shortcuts</b>: 3 back never goes past your own start, and Swap never brings you to the last 6 squares before your home</span></li>
+            <li><span class="en">A Shield card lasts exactly one round</span></li>
+            <li><span class="en"><b>Shorter games</b>: choose 2 pawns instead of 3 in Quick and Chaos, and meet two rivals instead of three on the world tour</span></li>
+            <li><span class="en">A new tutorial with clear examples. <a href="how-to-play.html">Read the rules</a></span></li>
           </ul>
         </div>
       </div>
       <div class="entry">
         <div class="panel">
-          <span class="date"><span class="en">December 2026 · Version 1.0.8</span><span class="nl">December 2026 · Versie 1.0.8</span></span>
-          <h2><span class="en">Three new cities: Rio, Cairo &amp; New York</span><span class="nl">Drie nieuwe steden: Rio, Caïro &amp; New York</span></h2>
+          <span class="date"><span class="en">December 2026 · Version 1.0.9</span></span>
+          <h2><span class="en">Friendly reminders</span></h2>
           <ul>
-            <li><span class="en"><b>Rio, Cairo and New York</b> on the world tour, each with a new boss and a new city rule. <a href="modes.html">Meet the bosses</a></span><span class="nl"><b>Rio, Caïro en New York</b> op de wereldtour, elk met een nieuwe baas en een nieuwe stadsregel. <a href="modes.html">Maak kennis met de bazen</a></span></li>
-            <li><span class="en"><b>Continue your game</b>: stop halfway and pick it up again later</span><span class="nl"><b>Verder met je potje</b>: stop halverwege en ga later verder</span></li>
-            <li><span class="en"><b>Slow-motion replay</b> of your winning move</span><span class="nl"><b>Herhaling in slow motion</b> van je winnende zet</span></li>
-            <li><span class="en">Second, third and fourth place now win coins too</span><span class="nl">Ook voor de tweede, derde en vierde plek krijg je nu munten</span></li>
-            <li><span class="en">Winning a Long game now pays 150 coins</span><span class="nl">Een Lang potje winnen levert nu 150 munten op</span></li>
-            <li><span class="en">An easier start: first a short lesson, then the game modes open one by one. Already playing? Everything stays open for you.</span><span class="nl">Makkelijker beginnen: eerst een korte uitleg, daarna gaan de spelmodi één voor één open. Speel je al langer? Dan blijft alles gewoon open.</span></li>
-            <li><span class="en">Switch the start arrow and the pointing hand on or off in Settings</span><span class="nl">Zet de startpijl en het handje aan of uit bij Instellingen</span></li>
+            <li><span class="en">A reminder when your daily streak is about to end, a new weekly event starts, or a game is still waiting for you</span></li>
+            <li><span class="en">At most one a day, and never at night</span></li>
+            <li><span class="en">Only if you say yes. Switch them on or off in Settings.</span></li>
           </ul>
         </div>
       </div>
       <div class="entry">
         <div class="panel">
-          <span class="date"><span class="en">December 2026 · Version 1.0.7</span><span class="nl">December 2026 · Versie 1.0.7</span></span>
-          <h2><span class="en">Pick your own colour</span><span class="nl">Kies je eigen kleur</span></h2>
+          <span class="date"><span class="en">December 2026 · Version 1.0.8</span></span>
+          <h2><span class="en">Three new cities: Rio, Cairo &amp; New York</span></h2>
           <ul>
-            <li><span class="en">Choose the colour of your pawns in your profile</span><span class="nl">Kies in je profiel de kleur van je pionnen</span></li>
-            <li><span class="en">An arrow shows where your pawns start</span><span class="nl">Een pijl laat zien waar je pionnen beginnen</span></li>
+            <li><span class="en"><b>Rio, Cairo and New York</b> on the world tour, each with a new boss and a new city rule. <a href="modes.html">Meet the bosses</a></span></li>
+            <li><span class="en"><b>Continue your game</b>: stop halfway and pick it up again later</span></li>
+            <li><span class="en"><b>Slow-motion replay</b> of your winning move</span></li>
+            <li><span class="en">Second, third and fourth place now win coins too</span></li>
+            <li><span class="en">Winning a Long game now pays 150 coins</span></li>
+            <li><span class="en">An easier start: first a short lesson, then the game modes open one by one. Already playing? Everything stays open for you.</span></li>
+            <li><span class="en">Switch the start arrow and the pointing hand on or off in Settings</span></li>
           </ul>
         </div>
       </div>
       <div class="entry">
         <div class="panel">
-          <span class="date"><span class="en">December 2026 · Version 1.0.5</span><span class="nl">December 2026 · Versie 1.0.5</span></span>
-          <h2><span class="en">The big update</span><span class="nl">De grote update</span></h2>
+          <span class="date"><span class="en">December 2026 · Version 1.0.7</span></span>
+          <h2><span class="en">Pick your own colour</span></h2>
           <ul>
-            <li><span class="en"><b>Chaos mode</b>: power cards everywhere. <a href="modes.html">See how it works</a></span><span class="nl"><b>Chaos modus</b>: overal powerkaarten. <a href="modes.html">Zo werkt het</a></span></li>
-            <li><span class="en"><b>World leaderboards</b> and achievements with Google Play Games</span><span class="nl"><b>Wereldranglijsten</b> en prestaties met Google Play Games</span></li>
-            <li><span class="en"><b>8 new pawns</b>: cat, duck, ninja, unicorn, dragon, golden pawn, pirate and wizard</span><span class="nl"><b>8 nieuwe pionnen</b>: kat, eend, ninja, eenhoorn, draak, gouden pion, piraat en tovenaar</span></li>
-            <li><span class="en">New boards (winter, palace, treasure map) and new card backs</span><span class="nl">Nieuwe borden (winter, paleis, schatkaart) en nieuwe kaartruggen</span></li>
-            <li><span class="en"><b>Pirate set</b> and <b>Starter set</b>, with one free game to try each</span><span class="nl"><b>Piratenset</b> en <b>Starterset</b>, elk met één gratis potje om te proberen</span></li>
-            <li><span class="en"><b>Free Christmas set</b>: pick it up by January 6 and keep it forever</span><span class="nl"><b>Gratis kerstset</b>: haal hem op t/m 6 januari en hij blijft van jou</span></li>
-            <li><span class="en">See any pawn, board or card back live on the board before you choose it</span><span class="nl">Bekijk elke pion, elk bord en elke kaartrug live op het bord voordat je kiest</span></li>
-            <li><span class="en">On wifi, every player brings their own pawns</span><span class="nl">Via wifi neemt elke speler zijn eigen pionnen mee</span></li>
-            <li><span class="en">Smarter tips, and tap the ghost pawn to move there</span><span class="nl">Slimmere tips, en tik op de spookpion om de zet te doen</span></li>
-          </ul>
-          <p><a class="btn green" href="video.html">▶ <span class="en">Watch the trailer</span><span class="nl">Bekijk de trailer</span></a></p>
-        </div>
-      </div>
-      <div class="entry">
-        <div class="panel">
-          <span class="date"><span class="en">December 2026 · Versions 1.0.2 and 1.0.3</span><span class="nl">December 2026 · Versies 1.0.2 en 1.0.3</span></span>
-          <h2><span class="en">Tablets and finishing touches</span><span class="nl">Tablets en de puntjes op de i</span></h2>
-          <ul>
-            <li><span class="en">Play on a tablet held sideways, with the board on the left</span><span class="nl">Speel op een liggende tablet, met het bord links</span></li>
-            <li><span class="en">Two sound packs: Classic and warm Wood</span><span class="nl">Twee geluidspakketten: Klassiek en warm Hout</span></li>
-            <li><span class="en">Softer sounds when you draw a card</span><span class="nl">Zachtere geluiden als je een kaart pakt</span></li>
-            <li><span class="en">Changed your mind about keeping a card? Put it back without losing your turn</span><span class="nl">Toch geen kaart bewaren? Leg hem terug zonder je beurt kwijt te raken</span></li>
+            <li><span class="en">Choose the colour of your pawns in your profile</span></li>
+            <li><span class="en">An arrow shows where your pawns start</span></li>
           </ul>
         </div>
       </div>
       <div class="entry">
         <div class="panel">
-          <span class="date"><span class="en">Version 1.0</span><span class="nl">Versie 1.0</span></span>
-          <h2><span class="en">Tumblepawns is here!</span><span class="nl">Tumblepawns is er!</span></h2>
+          <span class="date"><span class="en">December 2026 · Version 1.0.5</span></span>
+          <h2><span class="en">The big update</span></h2>
           <ul>
-            <li><span class="en">Race your pawns home with cards instead of dice</span><span class="nl">Race je pionnen naar huis met kaarten in plaats van een dobbelsteen</span></li>
-            <li><span class="en">Swap, bomb, shield, magnet and push your luck</span><span class="nl">Ruilen, bommen, schilden, magneten en doorpakken</span></li>
-            <li><span class="en">World tour through Amsterdam, Paris and Tokyo</span><span class="nl">Wereldtour door Amsterdam, Parijs en Tokio</span></li>
-            <li><span class="en">A new daily challenge every day</span><span class="nl">Elke dag een nieuwe uitdaging</span></li>
-            <li><span class="en">7 ranks, 14 achievements, pawn skins, boards and card backs</span><span class="nl">7 rangen, 14 prestaties, pionnen, borden en kaartruggen</span></li>
-            <li><span class="en">2 to 4 players on one phone, or <b>multiplayer on wifi</b> with everyone on their own phone</span><span class="nl">2 tot 4 spelers op één telefoon, of <b>multiplayer via wifi</b> met ieder zijn eigen telefoon</span></li>
-            <li><span class="en"><b>Keep a card</b> for later: a twist you won't find in any other pawn race</span><span class="nl"><b>Bewaarkaart</b>: houd een kaart achter de hand, een draai die je in geen ander pionnenspel vindt</span></li>
-            <li><span class="en"><b>Weekly events</b> with a new rule every Monday, and a <b>collection album</b></span><span class="nl"><b>Weekevents</b> met elke maandag een nieuwe regel, en een <b>verzamelalbum</b></span></li>
-            <li><span class="en"><b>Move help</b>: ghost pawns, danger marks and a tip button</span><span class="nl"><b>Zethulp</b>: spookpionnen, gevaar-markering en een tip-knop</span></li>
-            <li><span class="en"><b>Colour-blind mode</b> with symbols on pawns and cards</span><span class="nl"><b>Kleurenblind-modus</b> met symbolen op pionnen en kaarten</span></li>
-            <li><span class="en">Automatic update check, and works great on tablets</span><span class="nl">Automatische update-check, en speelt fijn op tablets</span></li>
-            <li><span class="en">English and Dutch</span><span class="nl">Engels en Nederlands</span></li>
+            <li><span class="en"><b>Chaos mode</b>: power cards everywhere. <a href="modes.html">See how it works</a></span></li>
+            <li><span class="en"><b>World leaderboards</b> and achievements with Google Play Games</span></li>
+            <li><span class="en"><b>8 new pawns</b>: cat, duck, ninja, unicorn, dragon, golden pawn, pirate and wizard</span></li>
+            <li><span class="en">New boards (winter, palace, treasure map) and new card backs</span></li>
+            <li><span class="en"><b>Pirate set</b> and <b>Starter set</b>, with one free game to try each</span></li>
+            <li><span class="en"><b>Free Christmas set</b>: pick it up by January 6 and keep it forever</span></li>
+            <li><span class="en">See any pawn, board or card back live on the board before you choose it</span></li>
+            <li><span class="en">On wifi, every player brings their own pawns</span></li>
+            <li><span class="en">Smarter tips, and tap the ghost pawn to move there</span></li>
+          </ul>
+          <p><a class="btn green" href="video.html">▶ <span class="en">Watch the trailer</span></a></p>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="panel">
+          <span class="date"><span class="en">December 2026 · Versions 1.0.2 and 1.0.3</span></span>
+          <h2><span class="en">Tablets and finishing touches</span></h2>
+          <ul>
+            <li><span class="en">Play on a tablet held sideways, with the board on the left</span></li>
+            <li><span class="en">Two sound packs: Classic and warm Wood</span></li>
+            <li><span class="en">Softer sounds when you draw a card</span></li>
+            <li><span class="en">Changed your mind about keeping a card? Put it back without losing your turn</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="entry">
+        <div class="panel">
+          <span class="date"><span class="en">Version 1.0</span></span>
+          <h2><span class="en">Tumblepawns is here!</span></h2>
+          <ul>
+            <li><span class="en">Race your pawns home with cards instead of dice</span></li>
+            <li><span class="en">Swap, bomb, shield, magnet and push your luck</span></li>
+            <li><span class="en">World tour through Amsterdam, Paris and Tokyo</span></li>
+            <li><span class="en">A new daily challenge every day</span></li>
+            <li><span class="en">7 ranks, 14 achievements, pawn skins, boards and card backs</span></li>
+            <li><span class="en">2 to 4 players on one phone, or <b>multiplayer on wifi</b> with everyone on their own phone</span></li>
+            <li><span class="en"><b>Keep a card</b> for later: a twist you won't find in any other pawn race</span></li>
+            <li><span class="en"><b>Weekly events</b> with a new rule every Monday, and a <b>collection album</b></span></li>
+            <li><span class="en"><b>Move help</b>: ghost pawns, danger marks and a tip button</span></li>
+            <li><span class="en"><b>Colour-blind mode</b> with symbols on pawns and cards</span></li>
+            <li><span class="en">Automatic update check, and works great on tablets</span></li>
+            <li><span class="en">English and Dutch</span></li>
           </ul>
         </div>
       </div>
@@ -222,9 +228,9 @@
   </section>
 
   <div class="strip">
-    <h2><span class="en">Got an idea?</span><span class="nl">Heb je een idee?</span></h2>
-    <p><span class="en">Tell us what you'd like to see next. We read every message.</span><span class="nl">Vertel ons wat je graag als volgende ziet. We lezen elk bericht.</span></p>
-    <a class="btn" href="contact.html?topic=idea"><span class="en">Send an idea</span><span class="nl">Stuur een idee</span></a>
+    <h2><span class="en">Got an idea?</span></h2>
+    <p><span class="en">Tell us what you'd like to see next. We read every message.</span></p>
+    <a class="btn" href="contact.html?topic=idea"><span class="en">Send an idea</span></a>
   </div>
 </main>
 
@@ -232,30 +238,30 @@
   <div class="foot-grid">
     <div class="foot-brand">
       <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
-      <p><span class="en">Race your pawns home with cards instead of dice.</span><span class="nl">Race je pionnen naar huis met kaarten in plaats van een dobbelsteen.</span></p>
+      <p><span class="en">Race your pawns home with cards instead of dice.</span></p>
     </div>
     <div>
-      <h4><span class="en">Game</span><span class="nl">Spel</span></h4>
-      <a href="how-to-play.html"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-      <a href="cards.html"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-      <a href="modes.html"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-      <a href="collect.html"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
+      <h4><span class="en">Game</span></h4>
+      <a href="how-to-play.html"><span class="en">How to play</span></a>
+      <a href="cards.html"><span class="en">Cards</span></a>
+      <a href="modes.html"><span class="en">Game modes</span></a>
+      <a href="collect.html"><span class="en">Ranks &amp; skins</span></a>
     </div>
     <div>
-      <h4><span class="en">More</span><span class="nl">Meer</span></h4>
-      <a href="video.html"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-      <a href="news.html"><span class="en">News</span><span class="nl">Nieuws</span></a>
+      <h4><span class="en">More</span></h4>
+      <a href="video.html"><span class="en">Videos</span></a>
+      <a href="news.html"><span class="en">News</span></a>
       <a href="blog.html">Blog</a>
       <a href="faq.html">FAQ</a>
-      <a href="press.html"><span class="en">Press kit</span><span class="nl">Pers</span></a>
+      <a href="press.html"><span class="en">Press kit</span></a>
       <a href="https://www.youtube.com/@Tumblepawns" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.facebook.com/profile.php?id=61597657452465" target="_blank" rel="noopener">Facebook</a>
       <a href="contact.html">Contact</a>
     </div>
     <div>
-      <h4><span class="en">Legal</span><span class="nl">Juridisch</span></h4>
+      <h4><span class="en">Legal</span></h4>
       <a href="privacy.html">Privacy</a>
-      <a href="terms.html"><span class="en">Terms</span><span class="nl">Voorwaarden</span></a>
+      <a href="terms.html"><span class="en">Terms</span></a>
     </div>
   </div>
   <div class="small">© 2026 Grounded Studio</div>

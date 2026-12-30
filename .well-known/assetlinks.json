@@ -1,0 +1,14 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "app.groundedstudio.tumblepawns",
+      "sha256_cert_fingerprints": [
+        "66:F5:CF:73:AD:AC:3A:C5:DF:E5:C3:52:EE:57:59:B0:4D:10:82:9C:6F:B6:F7:C1:51:FC:DE:6D:F0:4C:A3:D7",
+        "6B:CA:75:9B:21:C2:7C:D2:FC:51:55:C7:4A:78:F5:8F:E6:02:7D:09:83:BA:87:87:F4:4C:D7:3D:16:99:50:BB",
+        "5F:01:68:10:17:49:C5:9A:8E:1B:5E:EF:8E:3C:CE:70:E3:74:DC:47:D7:34:0E:BC:B2:AB:5A:61:BC:09:B4:3F"
+      ]
+    }
+  }
+]

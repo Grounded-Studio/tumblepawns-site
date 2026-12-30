@@ -20,14 +20,20 @@
 <meta property="og:image:height" content="500">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preload" href="fonts/Baloo2.ttf" as="font" type="font/ttf" crossorigin>
-<link rel="stylesheet" href="site.css?v=20261230a">
+<link rel="stylesheet" href="site.css?v=20261230b">
 <script>
-  (function () {
-    var l = localStorage.getItem("lang") || ((navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : "en");
-    document.documentElement.lang = l;
+  (function () {   // Dutch visitors get the Dutch pages, until they choose a language themselves
+    var here = document.documentElement.lang, want = null;
+    try { want = localStorage.getItem("lang"); } catch (e) {}
+    if (!want) want = (navigator.language || "").toLowerCase().indexOf("nl") === 0 ? "nl" : here;
+    if (want === "nl" && here === "en") location.replace("/nl" + location.pathname + location.search + location.hash);
   })();
 </script>
-<script src="site.js?v=20261228a" defer></script>
+<script src="site.js?v=20261230b" defer></script>
+<meta property="og:locale" content="en_US">
+<link rel="alternate" hreflang="en" href="https://tumblepawns.com/how-to-play.html">
+<link rel="alternate" hreflang="nl" href="https://tumblepawns.com/nl/how-to-play.html">
+<link rel="alternate" hreflang="x-default" href="https://tumblepawns.com/how-to-play.html">
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://tumblepawns.com/"}, {"@type": "ListItem", "position": 2, "name": "How to play", "item": "https://tumblepawns.com/how-to-play.html"}]}</script>
 </head>
 <body data-page="how-to-play">
@@ -35,15 +41,15 @@
 <header class="bar">
   <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
   <nav class="links" id="menu" aria-label="Main">
-    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-    <a href="cards.html" data-p="cards"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-    <a href="modes.html" data-p="modes"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
-    <a href="video.html" data-p="video"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-    <a href="news.html" data-p="news"><span class="en">News</span><span class="nl">Nieuws</span></a>
+    <a href="how-to-play.html" data-p="how-to-play"><span class="en">How to play</span></a>
+    <a href="cards.html" data-p="cards"><span class="en">Cards</span></a>
+    <a href="modes.html" data-p="modes"><span class="en">Game modes</span></a>
+    <a href="collect.html" data-p="collect"><span class="en">Ranks &amp; skins</span></a>
+    <a href="video.html" data-p="video"><span class="en">Videos</span></a>
+    <a href="news.html" data-p="news"><span class="en">News</span></a>
     <a href="blog.html" data-p="blog">Blog</a>
     <a href="faq.html" data-p="faq">FAQ</a>
-    <a class="menu-play" href="/#get"><span class="en">Get the game</span><span class="nl">Download de game</span></a>
+    <a class="menu-play" href="/#get"><span class="en">Get the game</span></a>
   </nav>
   <div class="bar-right">
     <span class="lang" role="group" aria-label="Language">
@@ -54,24 +60,24 @@
     </button>
   </div>
 </header>
-<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/"><span class="en">Home</span><span class="nl">Home</span></a></li><li aria-current="page"><span class="en">How to play</span><span class="nl">Zo speel je</span></li></ol></nav>
+<nav class="crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">How to play</li></ol></nav>
 <main>
   <div class="page-head">
-    <span class="chip crumb">📖 <span class="en">Rules</span><span class="nl">Spelregels</span></span>
-    <h1><span class="en">How to <em>play</em></span><span class="nl">Zo <em>speel</em> je</span></h1>
-    <p><span class="en">Learn it in one game. The tutorial in the app shows you everything in 2 minutes (and gives you 100 coins).</span><span class="nl">In één potje geleerd. De uitleg in de app laat je alles zien in 2 minuten (en geeft je 100 munten).</span></p>
+    <span class="chip crumb">📖 <span class="en">Rules</span></span>
+    <h1><span class="en">How to <em>play</em></span></h1>
+    <p><span class="en">Learn it in one game. The tutorial in the app shows you everything in 2 minutes (and gives you 100 coins).</span></p>
   </div>
 
   <section>
     <div class="panel">
       <div class="two">
         <div>
-          <h2><span class="en">The goal</span><span class="nl">Het doel</span></h2>
+          <h2><span class="en">The goal</span></h2>
           <p><span class="en">Every player has 3 pawns waiting in their corner (4 in a Long game). In a Quick game and in Chaos you may choose 2. Walk them once around the board and into the coloured home lane. The first player with all pawns in the centre wins.</span>
-             <span class="nl">Elke speler heeft 3 pionnen in zijn hoek (4 in een Lang potje). Bij een Snel potje en Chaos mag je ook 2 kiezen. Loop ermee één keer rond het bord en via je eigen gekleurde baan naar huis. Wie als eerste alle pionnen in het midden heeft, wint.</span></p>
-          <h3><span class="en">The twist: no dice</span><span class="nl">Het verschil: geen dobbelsteen</span></h3>
+             </p>
+          <h3><span class="en">The twist: no dice</span></h3>
           <p><span class="en">Instead of rolling, you draw a card from the pile. The card tells you what you can do, and you choose which pawn does it. That makes every turn a small puzzle.</span>
-             <span class="nl">In plaats van te gooien pak je een kaart van de stapel. De kaart zegt wat je mag doen, en jij kiest welke pion het doet. Zo is elke beurt een kleine puzzel.</span></p>
+             </p>
         </div>
         <img class="shot" src="img/shot1.webp?v=6" width="540" height="960" loading="lazy" alt="The Tumblepawns board">
       </div>
@@ -79,12 +85,12 @@
   </section>
 
   <section>
-    <h2 class="section-title"><span class="en">A turn in 4 steps</span><span class="nl">Een beurt in 4 stappen</span></h2>
+    <h2 class="section-title"><span class="en">A turn in 4 steps</span></h2>
     <div class="steps">
-      <div class="step"><h3><span class="en">Draw a card</span><span class="nl">Pak een kaart</span></h3><p><span class="en">Tap the pile. Number cards walk 1 to 6 steps; special cards do something else.</span><span class="nl">Tik op de stapel. Getalkaarten lopen 1 tot 6 stappen; speciale kaarten doen iets anders.</span></p></div>
-      <div class="step"><h3><span class="en">Pick a pawn</span><span class="nl">Kies een pion</span></h3><p><span class="en">Pawns that can use the card light up. Tap the one you want to move.</span><span class="nl">Pionnen die de kaart kunnen gebruiken lichten op. Tik op de pion die je wilt zetten.</span></p></div>
-      <div class="step"><h3><span class="en">Hit or dodge</span><span class="nl">Slaan of ontwijken</span></h3><p><span class="en">Land on a rival and they go back to their corner. Your own pawns can't share a square.</span><span class="nl">Land je op een tegenstander, dan moet die terug naar zijn hoek. Je eigen pionnen kunnen niet op hetzelfde vakje.</span></p></div>
-      <div class="step"><h3><span class="en">Bonus turn?</span><span class="nl">Nog een beurt?</span></h3><p><span class="en">A card in your own colour, a 6 or an orange card square gives you another turn.</span><span class="nl">Een kaart in je eigen kleur, een 6 of een oranje kaartvak geeft je nog een beurt.</span></p></div>
+      <div class="step"><h3><span class="en">Draw a card</span></h3><p><span class="en">Tap the pile. Number cards walk 1 to 6 steps; special cards do something else.</span></p></div>
+      <div class="step"><h3><span class="en">Pick a pawn</span></h3><p><span class="en">Pawns that can use the card light up. Tap the one you want to move.</span></p></div>
+      <div class="step"><h3><span class="en">Hit or dodge</span></h3><p><span class="en">Land on a rival and they go back to their corner. Your own pawns can't share a square.</span></p></div>
+      <div class="step"><h3><span class="en">Bonus turn?</span></h3><p><span class="en">A card in your own colour, a 6 or an orange card square gives you another turn.</span></p></div>
     </div>
   </section>
 
@@ -92,10 +98,10 @@
     <div class="panel">
       <div class="two rev">
         <div>
-          <h2><span class="en">Push your luck</span><span class="nl">Doorpakken</span></h2>
+          <h2><span class="en">Push your luck</span></h2>
           <p><span class="en">Not happy with the card you drew? Draw a second one. If it has the same colour or the same number as the first, they add up for one big move. If not, your turn is over and nothing moves.</span>
-             <span class="nl">Niet blij met je kaart? Pak er nog een. Heeft die dezelfde kleur of hetzelfde getal als de eerste, dan tel je ze op voor één grote zet. Zo niet, dan is je beurt voorbij en gebeurt er niets.</span></p>
-          <p class="tip">💡 <b><span class="en">Tip:</span><span class="nl">Tip:</span></b> <span class="en">if the second card is a Joker, it always matches and counts as 6 steps.</span><span class="nl">is de tweede kaart een Joker, dan past die altijd en telt hij als 6 stappen.</span></p>
+             </p>
+          <p class="tip">💡 <b><span class="en">Tip:</span></b> <span class="en">if the second card is a Joker, it always matches and counts as 6 steps.</span></p>
         </div>
         <img class="shot" src="img/shot4.webp?v=6" width="540" height="960" loading="lazy" alt="Pushing your luck">
       </div>
@@ -106,58 +112,58 @@
     <div class="panel">
       <div class="two">
         <div>
-          <h2><span class="en">Keep a card for later</span><span class="nl">Bewaar een kaart voor later</span></h2>
+          <h2><span class="en">Keep a card for later</span></h2>
           <p><span class="en">Drew a great card at the wrong moment? <b>Keep it.</b> It goes face up on the corner of your deck, but it costs you this turn. At the start of a later turn you choose: draw a new card, or play the one you kept. You can only hold one card at a time, and the computer players use this trick too.</span>
-             <span class="nl">Een topkaart op het verkeerde moment? <b>Bewaar hem.</b> Hij komt op de hoek van je stapel te liggen, maar het kost je deze beurt. Aan het begin van een latere beurt kies je: een nieuwe kaart pakken, of je bewaarde kaart spelen. Je kunt er maar één tegelijk hebben, en de computerspelers gebruiken deze truc ook.</span></p>
-          <p class="tip">💡 <b>Tip:</b> <span class="en">tap the kept card once to lift it, tap again to play it. Changed your mind right after keeping it? Put it back and carry on with your turn.</span><span class="nl">tik één keer op de bewaarde kaart om hem op te tillen, nog een keer om hem te spelen. Meteen spijt van het bewaren? Leg hem terug en ga verder met je beurt.</span></p>
-          <p style="font-size:14px;color:var(--muted)"><span class="en">Not in Classic and not in the daily challenge.</span><span class="nl">Niet in Klassiek en niet in de dagelijkse uitdaging.</span></p>
+             </p>
+          <p class="tip">💡 <b>Tip:</b> <span class="en">tap the kept card once to lift it, tap again to play it. Changed your mind right after keeping it? Put it back and carry on with your turn.</span></p>
+          <p style="font-size:14px;color:var(--muted)"><span class="en">Not in Classic and not in the daily challenge.</span></p>
         </div>
         <div class="cards" style="grid-template-columns:1fr">
           <div class="pcard"><img src="img/cards/joker.webp" alt="" loading="lazy"><div>
-            <h3><span class="en">Worth keeping</span><span class="nl">Het bewaren waard</span></h3>
-            <p><span class="en">Jokers, Swaps, Bombs and Magnets are the classic cards to save for the perfect moment.</span><span class="nl">Jokers, Ruilkaarten, Bommen en Magneten bewaar je voor het perfecte moment.</span></p></div></div>
+            <h3><span class="en">Worth keeping</span></h3>
+            <p><span class="en">Jokers, Swaps, Bombs and Magnets are the classic cards to save for the perfect moment.</span></p></div></div>
         </div>
       </div>
     </div>
 
     <div class="panel">
-      <h2><span class="en">Help while you play</span><span class="nl">Hulp tijdens het spelen</span></h2>
+      <h2><span class="en">Help while you play</span></h2>
       <div class="legend">
-        <div class="sq"><i style="background:#ffb81c">👻</i><div><b><span class="en">Ghost pawns</span><span class="nl">Spookpionnen</span></b><span><span class="en">See where every move lands, and whether you'll hit someone, take a tunnel or fall in a trap. Tap the ghost to move there.</span><span class="nl">Zie waar elke zet landt, en of je iemand slaat, een tunnel pakt of in een valkuil valt. Tik op het spookje om de zet te doen.</span></span></div></div>
-        <div class="sq"><i style="background:#ff3b4e">⚠</i><div><b><span class="en">Danger marks</span><span class="nl">Gevaar-markering</span></b><span><span class="en">A red ring shows which of your pawns can be knocked back next turn.</span><span class="nl">Een rode ring laat zien welke van je pionnen de volgende beurt geslagen kunnen worden.</span></span></div></div>
-        <div class="sq"><i style="background:#1fcf6a">💡</i><div><b><span class="en">Tip button</span><span class="nl">Tip-knop</span></b><span><span class="en">Stuck? The bulb lights up a good move. 3 tips per game.</span><span class="nl">Twijfel je? Het lampje laat een goede zet zien. 3 tips per potje.</span></span></div></div>
-        <div class="sq"><i style="background:#22c7b8">👁</i><div><b><span class="en">Colour-blind mode</span><span class="nl">Kleurenblind-modus</span></b><span><span class="en">Adds ▲ ● ■ ◆ symbols to pawns and cards. Turn it on in Settings.</span><span class="nl">Zet ▲ ● ■ ◆ symbolen op pionnen en kaarten. Aan te zetten in Instellingen.</span></span></div></div>
+        <div class="sq"><i style="background:#ffb81c">👻</i><div><b><span class="en">Ghost pawns</span></b><span><span class="en">See where every move lands, and whether you'll hit someone, take a tunnel or fall in a trap. Tap the ghost to move there.</span></span></div></div>
+        <div class="sq"><i style="background:#ff3b4e">⚠</i><div><b><span class="en">Danger marks</span></b><span><span class="en">A red ring shows which of your pawns can be knocked back next turn.</span></span></div></div>
+        <div class="sq"><i style="background:#1fcf6a">💡</i><div><b><span class="en">Tip button</span></b><span><span class="en">Stuck? The bulb lights up a good move. 3 tips per game.</span></span></div></div>
+        <div class="sq"><i style="background:#22c7b8">👁</i><div><b><span class="en">Colour-blind mode</span></b><span><span class="en">Adds ▲ ● ■ ◆ symbols to pawns and cards. Turn it on in Settings.</span></span></div></div>
       </div>
-      <p style="margin-top:14px"><span class="en"><b>On a tablet?</b> Hold it sideways and the board moves to the left, with your cards next to it.</span><span class="nl"><b>Op een tablet?</b> Houd hem liggend en het bord schuift naar links, met je kaarten ernaast.</span></p>
-      <p><span class="en">Ghost pawns and danger marks are part of "Move help" in Settings, on by default.</span><span class="nl">Spookpionnen en gevaar-markering vallen onder "Zethulp" in Instellingen, standaard aan.</span></p>
+      <p style="margin-top:14px"><span class="en"><b>On a tablet?</b> Hold it sideways and the board moves to the left, with your cards next to it.</span></p>
+      <p><span class="en">Ghost pawns and danger marks are part of "Move help" in Settings, on by default.</span></p>
     </div>
   </section>
 
   <section>
     <div class="panel">
-      <h2><span class="en">The board</span><span class="nl">Het bord</span></h2>
-      <p><span class="en">The ring has 48 squares. Next to every start you'll find the same four special squares (not in Classic mode):</span><span class="nl">De ring heeft 48 vakjes. Na elke start vind je dezelfde vier speciale vakjes (niet in Klassiek):</span></p>
+      <h2><span class="en">The board</span></h2>
+      <p><span class="en">The ring has 48 squares. Next to every start you'll find the same four special squares (not in Classic mode):</span></p>
       <div class="legend">
-        <div class="sq"><i style="background:#ff9f1c">🃏</i><div><b><span class="en">Card square</span><span class="nl">Kaartvak</span></b><span><span class="en">Land here and you get another turn.</span><span class="nl">Land je hier, dan krijg je nog een beurt.</span></span></div></div>
-        <div class="sq"><i style="background:#8b5cf6">»</i><div><b>Tunnel</b><span><span class="en">Shoots you 6 squares ahead, but never into your home.</span><span class="nl">Schiet je 6 vakjes vooruit, maar nooit je huis in.</span></span></div></div>
-        <div class="sq"><i style="background:#2b86f0">🛡</i><div><b><span class="en">Shield square</span><span class="nl">Schildvak</span></b><span><span class="en">Nobody can hit you here.</span><span class="nl">Hier kan niemand je slaan.</span></span></div></div>
-        <div class="sq"><i style="background:#1d2a44">⚠</i><div><b><span class="en">Trap</span><span class="nl">Valkuil</span></b><span><span class="en">Oops: you fall 3 squares back.</span><span class="nl">Oei: je valt 3 vakjes terug.</span></span></div></div>
+        <div class="sq"><i style="background:#ff9f1c">🃏</i><div><b><span class="en">Card square</span></b><span><span class="en">Land here and you get another turn.</span></span></div></div>
+        <div class="sq"><i style="background:#8b5cf6">»</i><div><b>Tunnel</b><span><span class="en">Shoots you 6 squares ahead, but never into your home.</span></span></div></div>
+        <div class="sq"><i style="background:#2b86f0">🛡</i><div><b><span class="en">Shield square</span></b><span><span class="en">Nobody can hit you here.</span></span></div></div>
+        <div class="sq"><i style="background:#1d2a44">⚠</i><div><b><span class="en">Trap</span></b><span><span class="en">Oops: you fall 3 squares back.</span></span></div></div>
       </div>
-      <h3><span class="en">Starting and finishing</span><span class="nl">Starten en finishen</span></h3>
+      <h3><span class="en">Starting and finishing</span></h3>
       <ul>
-        <li><span class="en">A <b>6</b> or a <b>Start</b> card brings a new pawn onto your start square. It is safe there for one round.</span><span class="nl">Een <b>6</b> of een <b>Start</b>-kaart zet een nieuwe pion op je startvakje. Daar is hij een ronde lang veilig.</span></li>
-        <li><span class="en">After one lap your pawn turns into your own home lane.</span><span class="nl">Na één rondje gaat je pion je eigen thuisbaan in.</span></li>
-        <li><span class="en">A pawn in a <b>glass bubble</b> is safe: nobody can touch it.</span><span class="nl">Een pion in een <b>glazen bol</b> is veilig: niemand kan eraan komen.</span></li>
-        <li><span class="en"><b>3 back</b> never takes you past your own start, so on your start square and the 2 squares after it you can't use it.</span><span class="nl">Met <b>3 terug</b> ga je nooit voorbij je eigen start. Op je startvakje en de 2 vakjes erna kun je hem dus niet gebruiken.</span></li>
-        <li><span class="en">With <b>Swap</b> you can't land on the last 6 squares before your home.</span><span class="nl">Met <b>Ruil</b> kun je niet op de laatste 6 vakjes voor je huis komen.</span></li>
+        <li><span class="en">A <b>6</b> or a <b>Start</b> card brings a new pawn onto your start square. It is safe there for one round.</span></li>
+        <li><span class="en">After one lap your pawn turns into your own home lane.</span></li>
+        <li><span class="en">A pawn in a <b>glass bubble</b> is safe: nobody can touch it.</span></li>
+        <li><span class="en"><b>3 back</b> never takes you past your own start, so on your start square and the 2 squares after it you can't use it.</span></li>
+        <li><span class="en">With <b>Swap</b> you can't land on the last 6 squares before your home.</span></li>
       </ul>
     </div>
   </section>
 
   <div class="strip">
-    <h2><span class="en">Know your cards</span><span class="nl">Ken je kaarten</span></h2>
-    <p><span class="en">Every card in the deck, with what it does and when to play it.</span><span class="nl">Elke kaart uit de stapel, met wat hij doet en wanneer je hem speelt.</span></p>
-    <a class="btn" href="cards.html"><span class="en">See all cards</span><span class="nl">Bekijk alle kaarten</span></a>
+    <h2><span class="en">Know your cards</span></h2>
+    <p><span class="en">Every card in the deck, with what it does and when to play it.</span></p>
+    <a class="btn" href="cards.html"><span class="en">See all cards</span></a>
   </div>
 </main>
 
@@ -165,30 +171,30 @@
   <div class="foot-grid">
     <div class="foot-brand">
       <a class="brand" href="/"><img src="icon-192.png?v=2" alt=""><span class="bt">Tumble<span>pawns</span></span></a>
-      <p><span class="en">Race your pawns home with cards instead of dice.</span><span class="nl">Race je pionnen naar huis met kaarten in plaats van een dobbelsteen.</span></p>
+      <p><span class="en">Race your pawns home with cards instead of dice.</span></p>
     </div>
     <div>
-      <h4><span class="en">Game</span><span class="nl">Spel</span></h4>
-      <a href="how-to-play.html"><span class="en">How to play</span><span class="nl">Zo speel je</span></a>
-      <a href="cards.html"><span class="en">Cards</span><span class="nl">Kaarten</span></a>
-      <a href="modes.html"><span class="en">Game modes</span><span class="nl">Spelmodi</span></a>
-      <a href="collect.html"><span class="en">Ranks &amp; skins</span><span class="nl">Rangen &amp; skins</span></a>
+      <h4><span class="en">Game</span></h4>
+      <a href="how-to-play.html"><span class="en">How to play</span></a>
+      <a href="cards.html"><span class="en">Cards</span></a>
+      <a href="modes.html"><span class="en">Game modes</span></a>
+      <a href="collect.html"><span class="en">Ranks &amp; skins</span></a>
     </div>
     <div>
-      <h4><span class="en">More</span><span class="nl">Meer</span></h4>
-      <a href="video.html"><span class="en">Videos</span><span class="nl">Video&#39;s</span></a>
-      <a href="news.html"><span class="en">News</span><span class="nl">Nieuws</span></a>
+      <h4><span class="en">More</span></h4>
+      <a href="video.html"><span class="en">Videos</span></a>
+      <a href="news.html"><span class="en">News</span></a>
       <a href="blog.html">Blog</a>
       <a href="faq.html">FAQ</a>
-      <a href="press.html"><span class="en">Press kit</span><span class="nl">Pers</span></a>
+      <a href="press.html"><span class="en">Press kit</span></a>
       <a href="https://www.youtube.com/@Tumblepawns" target="_blank" rel="noopener">YouTube</a>
       <a href="https://www.facebook.com/profile.php?id=61597657452465" target="_blank" rel="noopener">Facebook</a>
       <a href="contact.html">Contact</a>
     </div>
     <div>
-      <h4><span class="en">Legal</span><span class="nl">Juridisch</span></h4>
+      <h4><span class="en">Legal</span></h4>
       <a href="privacy.html">Privacy</a>
-      <a href="terms.html"><span class="en">Terms</span><span class="nl">Voorwaarden</span></a>
+      <a href="terms.html"><span class="en">Terms</span></a>
     </div>
   </div>
   <div class="small">© 2026 Grounded Studio</div>
